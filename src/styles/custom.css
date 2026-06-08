@@ -1,0 +1,17 @@
+:root {
+  --sl-text-h1: var(--sl-text-2xl);
+  --sl-text-h2: var(--sl-text-xl);
+  --sl-text-h3: var(--sl-text-base);
+}
+
+.sl-markdown-content h1 {
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  border-bottom: 1px solid var(--sl-color-gray-5);
+  padding-bottom: 0.4em;
+}
+
+.sl-markdown-content h3 {
+  font-weight: 500;
+  color: var(--sl-color-gray-2);
+}
