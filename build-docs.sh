@@ -19,8 +19,8 @@ template: splash
 hero:
   tagline: Internal strategy, research, and planning docs for the Dashbud marketing refresh.
   actions:
-    - text: Product Reality
-      link: /dashbud/product-reality-june2026/
+    - text: Product Status
+      link: /dashbud/product-status-june2026/
       icon: right-arrow
 ---
 EOF

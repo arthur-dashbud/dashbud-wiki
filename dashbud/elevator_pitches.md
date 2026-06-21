@@ -33,6 +33,12 @@ The natural pitch leads with the legacy ERP/EMR world:
 ### Investor
 "The BI market is $30B+ but most mid-market companies can't use the tools — Power BI and Tableau require technical skills, data lakes are expensive, and AI chatbots don't understand business context. We've built a platform that combines data ingestion, AI-assisted semantic modeling, and conversational analytics. Companies upload their ERP exports or connect directly, we handle the data engineering, and their teams get self-service reporting in days, not months. We're seeing traction in the legacy ERP segment — $10M-$100M companies that are data-rich but analytics-poor."
 
+### Private Equity (operating partner, portfolio ops)
+"Your portfolio companies are sitting on legacy ERPs full of operational data that nobody can get at without consultants and spreadsheets. Every portco is a different system, a different mess. Dashbud lets you deploy analytics across a portfolio company in days — they upload their ERP exports or we connect directly, we model the data with AI assistance, and their teams can self-serve reports and dashboards immediately. No system replacement, no data team to hire, no disruption to operations. We did this with a $50M framing supplier running IBM Informix — modeled their finances and warehouse ops, then set up walled gardens so each sales team only sees their own numbers. The setup that would normally take a consulting engagement took days. And because our data model is cloneable, you could template the approach across similar portcos."
+
+### Private Equity — shorter version
+"PE firms improve ops at legacy companies but the data is always trapped in old systems. We let you get analytics out of any ERP — no rip-and-replace, no data team, deployed in days. Model the data once, then clone and filter it for different teams. We're already doing this with a mid-market manufacturer on IBM Informix."
+
 ---
 
 ## What Resonates (from Arthur's experience)

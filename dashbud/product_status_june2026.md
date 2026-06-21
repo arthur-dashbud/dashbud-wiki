@@ -1,41 +1,64 @@
-# Dashbud Product Reality — June 2026
+# Dashbud Product Status — June 2026
 
 ## Core Product
-The product delivers on the original Connect → Blueprint → Ask → Share vision. 99% of the plan from 2025 is now built and working.
+The product delivers on the original vision: 
+* Connect a data source
+* Blueprint your data - configure a semantic model
+* Ask questions, explore your data
+* Save and share data (tables, charts, dashboards, reports) for yourself and with your team
 
-## Two Use Models
+99% of the plan from 2025 is now built and working.
+
+## Three Use Models
 1. **Uploads with appends** — flat file uploads (CSV etc.), with ability to append new data over time
 2. **Direct DB connection** — connect directly to databases
+3. **Connect to API** - currently just Google Sheets, but the flow is in place:
+  - connect to API, replicate to tabular data locally, update - on demand or periodically - as needed
 
 ## Data Sources
 ### Live now
-- File uploads (CSV, etc.)
 - Direct database connections (proven with IBM Informix, likely PostgreSQL, MySQL, etc.)
-
-### Coming soon
-- Google Sheets connector
-- Excel 365 connector
-- (Cloud flat file ingestion)
+- File uploads (CSV, etc.)
+- Cloud flat file ingestion (Google Sheets, Excel to come)
 
 ### On roadmap
 - Redshift, Snowflake, BigQuery (easily within reach)
-
-### Back burner
 - SaaS API connectors
 
 ## Key Product Capabilities
-- **Semantic Models** (formerly "Blueprints"): Data Source + filtering + context for the AI
-  - Tied 1-to-1 with a Workspace
-  - Can clone, filter, and share Semantic Models
-  - Enables "walled gardens" — e.g., sales teams can't see each other's numbers
-- **Data Sources**: Can be shared resources across the org
-- **Dashboards**: Can be shared to others
-- All three layers (Data Sources, Semantic Models, Dashboards) work together with sharing/permissions
 
-## Terminology Changes from 2025 Materials
-- "Blueprint" / "Blueprint Conversation" → **Semantic Model (SM)**
-- "Query Conversation" → **Data Explorer**
-- New concept: **Workspace (WS)** — conceptually separate from SM, but in practice every WS has its own SM (which can be modified for that WS)
+### Basic features
+- **Data Sources** 
+  - Access external resources from within Dashbud
+  - **Database connections** are live and non-replicated -- data lives in remote and is queried live as needed
+  - **Files and APIs** are replicated to Dashbud's internal data storage
+  - **Smart data loading** tools make it easy to manage Data Sources of all types
+- **Semantic Models and Workspaces** (SM: formerly "Blueprints")
+  - Provides, stable, predictable, write-once-and-reuse Data Source filtering + context for the AI
+- **Data Explorer** (formerly "Query Conversations")
+  - Ask a question in plain language; DE generates **accurate** data and charts because it knows the shape and context of your data. 
+  - LLM doesn't read your data (security and privacy ++)
+  - Reports and Charts are stable and deterministic - the LLM is only involved in writing the query and the charting configuration after that it's a traditional report.
+- **Dashboards & Reports**
+  - Tables and charts can be saved for later use and integrated into Dashboards/Reports
+  - All saved reports from live data sources are live-updating or periodically updated if from API
+  - Charts/Tables configured with variables (parameters) allow for dynamic reporting out of the box
+  - Dashboards/Reports can be shared with stakeholders
+
+### Sharing
+- **Workspace and Semantic Model**
+  - Semantic Model and Workspace are 1-to-1. 
+  - A user can can clone, edit, and share a WS/SM
+  - Filtering enables "walled gardens" — e.g., different functions and teams can't see each other's numbers
+- **Data Sources**: Can be shared resources across the org
+  - Sharing a data source gives the user access to all data. 
+  - For simple data sets, output data sets, and trusted power users who may want to start an SM from scratch
+- **Dashboards & Reports**: 
+  - Share analyses with teammates and stakeholders
+  - Sharing is independent of workspace and data source sharing; you can give each user the right level of access.
+  - Some Dashbud users may be pure consumers of dashboards and reports. They may never touch the conversational capabilites, but they can have access to interactive dashboards and reports produced by others.
+
+All three layers (Data Sources, Semantic Models, Dashboards) work together with sharing/permissions
 
 ## Product Architecture (how things relate)
 - **Data Source (DS)**: foundation — where cleaned data lives (uploads→Postgres or direct DB connection)
@@ -64,7 +87,7 @@ Flow: DS (import/clean) → WS/SM (model/contextualize) → Data Explorer (query
 
 ### Dashboard composition
 - Save any Data Explorer output → it becomes an asset available for dashboards
-- Compose dashboards from saved assets
+- Compose dashboards from saved assets. Drag, drop, move, edit display configuration.
 - View, interact with (including parametrized controls), and share dashboards
 
 ## Data Ingestion (major differentiator)
@@ -73,7 +96,7 @@ Flow: DS (import/clean) → WS/SM (model/contextualize) → Data Explorer (query
 - Same casting logic used for appends — or alerts you when the cast doesn't work
 - Data cleaning UX is genuinely best-in-class — "never worked with a system that has as nice an interface"
 - **Full upload/append history**: all ingestions are tracked and can be rolled back
-- This solves a real pain point — data cleaning is tedious and error-prone everywhere else
+- This solves some significant data cleaning pain points with a stable, manageable process
 
 ## Semantic Model Clone + Filter + Share
 - SM/Workspace is where data modeling + context lives (1-to-1 relationship)
@@ -87,8 +110,8 @@ Flow: DS (import/clean) → WS/SM (model/contextualize) → Data Explorer (query
 - Each team's workspace has only the context relevant to them
 
 ### PVM Bridge Analysis example (shows full flow)
-1. **DS stage**: CEO imports order data, cleans it during ingestion (casts "$2,000.00" → numeric, string dates → dates)
-2. **WS/SM stage**: Adds general context about how the order data works to the Semantic Model → shares this base workspace to sales and ops teams
+1. **DS stage**: Project lead imports order data, cleans it during ingestion (casts "$2,000.00" → numeric, string dates → dates)
+2. **WS/SM stage**: Adds general context from CEO about how the order data works to the Semantic Model → shares this base workspace to sales and ops teams
 3. **Clone**: For his PVM bridge analysis, he clones the workspace to add PVM-specific rules to that clone's SM
 4. PVM rules don't matter for sales/ops — they live in a domain-specific workspace, not the shared one
 - Key insight: clone lets you layer specialized analytical context on top of shared foundational data modeling
