@@ -1,0 +1,248 @@
+{
+  "url": "https://www.tableau.com",
+  "scraped": "2026-06-22T10:22:29",
+  "title": "Business Intelligence and Analytics Software | Tableau",
+  "meta_description": "Tableau can help anyone see and understand their data. Connect to almost any database, drag and drop to create visualizations, and share with a click. ",
+  "og_title": "Business Intelligence and Analytics Software",
+  "og_description": "Tableau can help anyone see and understand their data. Connect to almost any database, drag and drop to create visualizations, and share with a click. ",
+  "headings": [
+    {
+      "level": 1,
+      "tag": "h1",
+      "text": "Activate agentic analytics across Tableau"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Explore the Tableau Product Portfolio"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Get the latest from Tableau"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Tableau helps people see, understand and act on data"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Create and share on Tableau Public"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Data, analytics, and trusted AI for everyone"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "DataFam Explained"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "See how Tableau customers turn insights into action"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Connect with your customers and boost your bottom line with actionable insights."
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "What is Tableau?"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Tableau Community"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Partners"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Support"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Cookie Consent Manager"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Tableau Cloud"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Tableau Server"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Tableau Next"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Tableau Desktop"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Fuel faster data, insights, and action with Tableau Next."
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Start your free trial of Tableau"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Bring agentic analytics to every corner of your organization with Tableau+"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "2025 Gartner\u00ae Magic Quadrant\u2122 Leader"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "United by data"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "The world\u2019s broadest, deepest analytics platform"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Intuitive products"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Your partner to build a Data Culture"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Threshold Analysis Two Ways"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "For Analysts"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "For Data and IT Leaders"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "For Business Leaders"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "For Developers"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Box fights cyber threats effectively by bringing strategic clarity to security data with Tableau"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Keybank empowers 10k employees with actionable insights in Tableau."
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "JLR delivers \u00a3250M in business value with Tableau."
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "M3 Insurance Sees Upsurge in Win Rates and Efficiency with AI-Powered Insights"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "General Information"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Required Cookies"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Functional Cookies"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Advertising Cookies"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Cookie List"
+    }
+  ],
+  "hero_candidates": [
+    {
+      "tag": "div",
+      "class": "headline",
+      "text": "Product needs? Pricing questions? Ask away."
+    },
+    {
+      "tag": "h1",
+      "class": "headline marquee__headline--standard",
+      "text": "Activate agentic analyticsacross Tableau"
+    }
+  ],
+  "ctas": [
+    {
+      "text": "By Industry",
+      "href": "https://www.tableau.com/solutions/industries"
+    },
+    {
+      "text": "Try for free",
+      "href": "https://www.tableau.com/products/trial"
+    },
+    {
+      "text": "Try now",
+      "href": "https://www.tableau.com/products/trial"
+    },
+    {
+      "text": "Try Tableau for free",
+      "href": "https://www.tableau.com/products/trial?icid=TABLEAU:syncFooter:TryTableauForFree"
+    },
+    {
+      "text": "Try for free",
+      "href": "/products/trial"
+    },
+    {
+      "text": "Facebook",
+      "href": "https://www.facebook.com/Tableau/"
+    }
+  ]
+}

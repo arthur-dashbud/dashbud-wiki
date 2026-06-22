@@ -24,100 +24,105 @@
 [TBD — the substantive "here's what it does" line. Something like: "Connect your data, model it through conversation, create reports and dashboards in minutes."]
 
 ### CTAs
-- Primary: "Book a demo" or "Try it free" (TBD based on product access model)
-- Secondary: "See how it works"
+- Primary: "Try Dashbud free" → signup flow (corporate email capture)
+- Secondary: "Book a demo" → Calendly
 
 ### Hero visual
-Product screenshot or animation showing the core experience (Data Explorer conversation → chart output). Not abstract — show the actual product.
+Product screenshot (TBD — need to build screenshot set). Data Explorer conversation → chart output.
 
 ---
 
-## 2. TRUST LINE (just below hero)
-Short social proof strip. When available: customer logos, a single quantified claim, or a key testimonial. For now, could be "Built for companies running on legacy systems" or similar positioning statement.
+## 2. SOCIAL PROOF LINE (just below hero)
+"Trusted by operations teams, finance leaders, and growing companies."
+(Swap in customer logos and named testimonials when available.)
 
 ---
 
-## 3. THE PROBLEM (brief — 1 section)
-Don't belabor this — the prospect already knows. But name it so they feel seen.
+## 3. FEATURE PILLARS
+Four sections following the product flow. Each combines "how it works" with the key differentiator for that stage. Each gets a headline, short copy, and a product screenshot (TBD).
 
-**Working direction:**
-Your data lives in systems that were built for operations, not analytics. ERPs, databases, spreadsheets — full of answers nobody can get at without SQL skills, expensive BI tools, or hours in Excel.
+### 3a. Connect Any Data Source
+**Headline:** Connect your data — no warehouse required
 
-(This is the "competence tax" / "fragility anxiety" framing from the offer framework, but stated as their situation, not our jargon.)
+Upload spreadsheets, connect directly to databases, or sync from cloud sources like Google Sheets. Dashbud's smart data loading handles the messy parts automatically — type casting, date parsing, currency formatting — so your data is clean and queryable from the start. Every import is versioned and can be rolled back.
+
+No data lake. No ETL pipeline. No migration project. Just connect what you have and start working.
+
+**Visual:** Data source connection screen / upload interface
+
+### 3b. Model Your Data Through Conversation
+**Headline:** Teach Dashbud what your data means
+
+Set up a Semantic Model by telling Dashbud about your data in plain language — what the columns mean, how tables relate, what the business rules are. No code, no configuration files, no query language. The AI asks questions, you answer them.
+
+Model once, then clone and customize for different teams or projects. Your sales team gets their view. Finance gets theirs. Each workspace carries only the context it needs — no clutter, no confusion.
+
+**Visual:** Semantic model conversation / workspace interface
+
+### 3c. Explore and Analyze
+**Headline:** Ask questions in plain English. Get real answers.
+
+Type a question into the Data Explorer and get back tables, charts, and insights grounded in your semantic model. Dashbud's AI writes the query, then produces a traditional, deterministic report — stable, accurate, and repeatable every time.
+
+Smart chart formatting automatically picks the right visualization, handles time series, and keeps legends readable. Need interactive controls? Just ask Dashbud to parametrize any dimension — region, product line, date range — and your report becomes a live tool.
+
+**Visual:** Data Explorer conversation with resulting chart
+
+### 3d. Share With Everyone
+**Headline:** Dashboards and reports for your whole team
+
+Save any output to a dashboard. Drag, drop, and arrange. Share with stakeholders who may never touch the conversational interface — they just see polished, live-updating reports. Control access at every level: who sees which data sources, which workspaces, which dashboards.
+
+Some users build. Some users explore. Some users just read the dashboard every Monday morning. Dashbud works for all of them.
+
+**Visual:** A polished, shared dashboard
 
 ---
 
-## 4. THE PRODUCT FLOW (replaces current "How It Works")
-Four sections following the real product architecture. Each gets a headline, 2-3 sentences, and a product visual.
+## 4. TRUST & SECURITY (brief section)
+**Headline:** Built for trust. Designed for privacy.
 
-### 4a. Connect Your Data
-- Upload files, connect databases directly, or sync from cloud sources like Google Sheets
-- Smart data loading: intelligent type casting cleans messy data on the way in ("$2,000.00" → numeric, string dates → real dates)
-- Full upload history — every import is tracked and can be rolled back
-- **Visual:** data source connection screen / upload interface
+The AI never reads your raw data — it works from your schema and semantic model to write queries, which run against your data directly. Reports are deterministic: once generated, they don't change or drift. Every data import is tracked with full version history.
 
-### 4b. Model It Once
-- Set up a Semantic Model through conversation — tell Dashbud what your data means
-- No code, no YAML, no query language. The AI asks questions, you answer them.
-- Clone, filter, and share models across teams — model once, branch for different needs
-- **Visual:** semantic model / workspace interface, or the conversation where context is added
-
-### 4c. Ask Questions, Get Answers
-- Data Explorer: ask in plain English, get tables and charts
-- Smart chart formatting — knows bar vs. line, handles time series, limits legends, picks the right visualization
-- Parametrized queries: "Show me quarterly sales by region. Let me change the region." → instant interactive controls
-- Reports are deterministic — the AI writes the query, then it's a traditional report. Stable, repeatable, trustworthy.
-- **Visual:** Data Explorer conversation with a resulting chart (our version of Hex's demo)
-
-### 4d. Share With Your Team
-- Save any output to a dashboard. Drag, drop, configure.
-- Share dashboards with stakeholders — some users may never touch the conversational interface, just consume the reports
-- Controlled access: different users get different levels (data source, workspace, dashboard)
-- Live-updating from live data sources
-- **Visual:** a polished dashboard
+Your data stays in your database (for direct connections) or in Dashbud's managed infrastructure (for uploads). We don't share your data with third parties, and we don't use it for AI training.
 
 ---
 
-## 5. KEY DIFFERENTIATORS (replaces current "Features")
-Not a feature list — a set of 3-4 value statements that address the buyer's real concerns. Each gets a short headline + 1 paragraph + optional visual.
+## 5. USE CASES / WHO IT'S FOR
+**Headline:** Built for the people who actually use the data
 
-### 5a. No warehouse. No data team. No rip-and-replace.
-Works with what you have. Upload CSVs from your ERP, connect directly to your database, or sync from Google Sheets. You don't need to centralize everything into a data lake first. You don't need to hire analysts. You don't need to change your existing systems.
+Three persona cards (following Omni/ThoughtSpot pattern):
 
-### 5b. Your AI knows what your data means.
-The Semantic Model is the difference between an AI that guesses and one that knows. You teach Dashbud your business context — what the columns mean, how the data relates, what the rules are — and every query is grounded in that understanding. No hallucinations. No guessing.
-(This is our version of Hex's "trust meets insight" — but ours is built conversationally, not in YAML.)
+**Operations & Finance Leaders**
+You run reports every week from systems that weren't built for reporting. Dashbud sits on top of your ERP, your database, your spreadsheets — and gives you answers without the manual work.
 
-### 5c. Accurate reports. Every time.
-The AI writes the query. After that, it's a traditional report — deterministic, stable, repeatable. Smart chart formatting picks the right visualization automatically. You can modify, save, parametrize, and share. These aren't AI-generated suggestions — they're real reports from real data.
+**Data-Savvy Teams**
+You know your data better than anyone. Dashbud lets you model that knowledge once and share it across the organization — so you stop fielding one-off requests and start enabling self-service.
 
-### 5d. Built for teams, not just analysts.
-Clone a workspace, filter it for a team, share it. The sales team sees their numbers. The ops team sees theirs. The CEO gets the full picture. Dashboards go to stakeholders who never need to write a query. Everyone works from the same data foundation, with the right level of access.
+**Executives & Stakeholders**
+You need the numbers, not the process. Dashbud gives you live dashboards and reports without having to ask someone to pull them. Interactive, up to date, and trustworthy.
 
 ---
 
 ## 6. SOCIAL PROOF / CASE HINT
-When we have it: named customer quotes, outcome metrics, case studies.
-For now: could be the Omega Molding story told briefly without naming them, or a "who this is for" section (companies on legacy ERPs, mid-market, PE portfolio companies).
+Placeholder for customer testimonials and case studies when available. For now, this section can be omitted or replaced with a brief "who uses Dashbud" line.
 
 ---
 
-## 7. SECURITY / TRUST NOTE (brief)
-- The LLM never reads your raw data — only the schema and semantic model
-- Data stays in your database (for direct connections) or in Dashbud's managed Postgres (for uploads)
-- Full audit trail on uploads and appends
+## 7. BOTTOM CTA
+**Headline:** Get started today
 
----
+**Sub:** Connect your data and start building reports in minutes — not months.
 
-## 8. CTA / CLOSE
-Repeat the primary CTA. Short closing line.
+- Primary: "Try Dashbud free"
+- Secondary: "Book a demo"
 
 ---
 
 ## Open Questions
-- Hero headline needs workshopping — what's our "Financial infrastructure to grow your revenue"?
-- Do we have product screenshots ready, or do we need to create them?
+- Product screenshots needed for all feature pillar sections
 - Pricing page: update needed? Current tiers may be stale.
-- "Book a demo" vs. "Try it free" — depends on current product access model
-- Do we want a "How is this different from..." section? (vs Power BI, vs Claude, vs hiring an analyst)
-- Blog post (LPBI) — link from homepage or separate revisit?
+- FAQ section before bottom CTA? (Hex and Omni both do this)
+- LPBI blog post — link from homepage or separate revisit?
+- Consider adding a "How is Dashbud different?" section (vs traditional BI, vs uploading to Claude)
+- Named AI agent? (Competitors: Hex has agents, ThoughtSpot has "Spotter," Zenlytic has "Zoe")

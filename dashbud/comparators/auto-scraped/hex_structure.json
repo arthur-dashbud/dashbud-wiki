@@ -1,0 +1,160 @@
+{
+  "url": "https://hex.tech",
+  "scraped": "2026-06-22T09:46:44",
+  "title": "AI Analytics Platform for Your Whole Team",
+  "meta_description": "Agentic notebooks, conversational self-serve, and Context Studio for governed AI answers \u2014 all in a unified platform for your whole team.",
+  "og_title": "AI Analytics Platform for Your Whole Team",
+  "og_description": "Agentic notebooks, conversational self-serve, and Context Studio for governed AI answers \u2014 all in a unified platform for your whole team.",
+  "headings": [
+    {
+      "level": 1,
+      "tag": "h1",
+      "text": "The AI Analytics Platform where trust meets insight"
+    },
+    {
+      "level": 1,
+      "tag": "h1",
+      "text": "Loved by the best data teams"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "NexaCorp revenue trends by product line"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "NexaCorp revenue trends by product line"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Trusted by leading data companies"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Trusted AI workflows for every data question"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "NexaCorp Q3 revenue trends by product line"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "NexaCorp revenue trends by product line"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "NexaCorp revenue trends by product line"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Instant integration with the whole stack"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "FAQ"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Understand and improve agent answers"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Trusted AI self-serve for the whole team"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Build beautiful, interactive data apps with just a prompt"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "The easiest place to build complex analytical flows"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Users love Hex"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Getting started is easy."
+    }
+  ],
+  "hero_candidates": [
+    {
+      "tag": "div",
+      "class": "HomeHero__TextContent-sc-186b59d8-4 fRQejZ",
+      "text": "The AI Analytics Platformwhere trust meets insightFinally \u2014 anyone can get data insights grounded in the facts of their business. Hex has a flexible approach to context that earns trust without slowing you down.Get started for freeRequest a demo"
+    },
+    {
+      "tag": "h1",
+      "class": "Heading__HeadingInternal-sc-64ec2c7c-0 Heading___StyledHeadingInternal-sc-64ec2c7c-1 cuCcWY GradientHeader-sc-b2321919-0 HomeHero__StyledHeader-sc-186b59d8-5 cARmyD kpcyzr",
+      "text": "The AI Analytics Platformwhere trust meets insight"
+    },
+    {
+      "tag": "p",
+      "class": "Text__TextWrapper-sc-bfb2086b-0 Text___StyledTextWrapper-sc-bfb2086b-1 hngRCF HomeHero__Description-sc-186b59d8-6 fQDqxJ",
+      "text": "Finally \u2014 anyone can get data insights grounded in the facts of their business. Hex has a flexible approach to context that earns trust without slowing you down."
+    },
+    {
+      "tag": "div",
+      "class": "HomeHero__Actions-sc-186b59d8-7 jMFZtd",
+      "text": "Get started for freeRequest a demo"
+    },
+    {
+      "tag": "div",
+      "class": "HomeHeroContextLayer__Wrapper-sc-a04a6dc7-0 ebnjHR",
+      "text": "SemanticmodelsRules &guidesEndorsedtablesOrganizationcontextExistinganalysisDatabasemetadataSuggestions"
+    }
+  ],
+  "ctas": [
+    {
+      "text": "Get started",
+      "href": "https://app.hex.tech/signup?source=nav"
+    },
+    {
+      "text": "Agentic notebooksPowerful, deep-dive analysis without the silos",
+      "href": "/product/notebooks/"
+    },
+    {
+      "text": "Get started for free",
+      "href": "https://app.hex.tech/signup?source=home-hero"
+    },
+    {
+      "text": "Request a demo",
+      "href": "/request-a-demo/"
+    },
+    {
+      "text": "Explore notebooks",
+      "href": "/product/notebooks/"
+    },
+    {
+      "text": "Get started for free",
+      "href": "https://app.hex.tech/signup?source=bottom-cta"
+    },
+    {
+      "text": "Notebook",
+      "href": "/product/notebooks/"
+    },
+    {
+      "text": "Agentic notebooks",
+      "href": "/product/notebooks/"
+    },
+    {
+      "text": "Request a demo",
+      "href": "/request-a-demo/"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "url": "https://www.holistics.io",
+  "scraped": "2026-06-22T10:19:47",
+  "title": "Holistics | AI Analytics Platform",
+  "meta_description": "Holistics helps data teams deliver AI-assisted self-service BI that's both powerful and reliable.",
+  "og_title": "Holistics | AI Analytics Platform",
+  "og_description": "Holistics helps data teams deliver AI-assisted self-service BI that's both powerful and reliable.",
+  "headings": [
+    {
+      "level": 1,
+      "tag": "h1",
+      "text": "Self-service AI analytics with programmable semantic layer"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Artificial intelligence that is powerful and reliable"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Powerful self-serve exploration"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Engineering-grade BI, built on a composable semantic layer"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "End-to-end semantics. That's the difference."
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Data teams that made the switch"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Holistics, built to help your business grow"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Trusted by teams worldwide"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Want to understand the complex landscape of data analytics?"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Transform your data journey with Holistics today!"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Ask hard questions. Get real answers."
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Find the right metric before you build the wrong one."
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Teach the AI your business, precisely."
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Curate datasets for self-serve analytics"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Dashboards your team actually uses."
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Explore freely. Break nothing."
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Define analytics logic in one single place"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Build models, reports & dashboards using code"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Build your BI dashboards with coding agents"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Integration with dbt"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Hands-on support"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "In the press"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Our partners"
+    }
+  ],
+  "hero_candidates": [
+    {
+      "tag": "h1",
+      "class": "text-h1 text-pretty !mb-4 bg-gradient-to-b from-white to-white/70 bg-clip-text text-transparent [&>br]:hidden lg:[&>br]:block hero-animated",
+      "text": "Self-service AI analytics withprogrammable semantic layer"
+    },
+    {
+      "tag": "p",
+      "class": "text-body-regular text-gray-on-dark-800 m-0 max-w-[60ch] mx-auto hero-animated",
+      "text": "Holistics helps data teams set upAI-assisted self-service BIsthat arepowerful and reliable."
+    },
+    {
+      "tag": "div",
+      "class": "hero-animated",
+      "text": "Book a demo"
+    },
+    {
+      "tag": "div",
+      "class": "hero-animated",
+      "text": "Start free trial"
+    },
+    {
+      "tag": "div",
+      "class": "video-overview relative mt-[calc(3rem+36px)] lg:mt-[calc(5rem+36px)] max-w-[1140px] mx-auto hero-animated",
+      "text": "Watch walkthrough"
+    }
+  ],
+  "ctas": [
+    {
+      "text": "Demo sandboxTry Holistics in your browser with sample data.",
+      "href": "https://demo4.holistics.io/demo"
+    },
+    {
+      "text": "DocumentationLearn how to get started with Holistics.",
+      "href": "https://docs.holistics.io"
+    },
+    {
+      "text": "The analytics setup guidebookBuild scalable analytics & BI stacks in the modern cloud era",
+      "href": "/books/setup-analytics/"
+    },
+    {
+      "text": "Book a demo",
+      "href": "/schedule-demo"
+    },
+    {
+      "text": "Demo sandbox",
+      "href": "https://demo4.holistics.io/demo"
+    },
+    {
+      "text": "The analytics setup guidebook",
+      "href": "/books/setup-analytics/"
+    },
+    {
+      "text": "Book a demo",
+      "href": "/schedule-demo"
+    },
+    {
+      "text": "Start free trial",
+      "href": "/request-trial"
+    },
+    {
+      "text": "Book a demo",
+      "href": "/schedule-demo"
+    },
+    {
+      "text": "Start free trial",
+      "href": "/request-trial"
+    }
+  ]
+}

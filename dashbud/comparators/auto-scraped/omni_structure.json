@@ -1,0 +1,268 @@
+{
+  "url": "https://www.omni.co",
+  "scraped": "2026-06-22T10:01:21",
+  "title": "The AI analytics platform - Omni Analytics",
+  "meta_description": "Omni Analytics turns your data into a source of truth for AI, so anyone can get answers they trust.",
+  "og_title": "The AI analytics platform - Omni Analytics",
+  "og_description": "Omni Analytics turns your data into a source of truth for AI, so anyone can get answers they trust.",
+  "headings": [
+    {
+      "level": 1,
+      "tag": "h1",
+      "text": "The AI analytics platform"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Omni turns your data into a source of truth for AI, so anyone can get answers they trust."
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Get insights without waiting in line."
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Make decisions faster with AI"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Use familiar analytics tools, all in one place"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Ship AI analytics without slowing down your roadmap"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Accelerate your AI & analytics journey"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Capture your team's knowledge in a semantic model"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Access your semantic layer from any AI platform"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Model data and generate AI context with agents"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Safely launch and scale AI in your organization"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Start analyzing with AI\u00a0immediately"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "See Omni in Action"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Hear from our customers"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Peek at what we\u2019re building"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Read more about our approach"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Try Omni today"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Closed Deals by Month (FY2026)"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Trusted by"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Ask"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Refine"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Summarize"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Follow up"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Keep exploring"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Dashboards"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Spreadsheets"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Point-and-click"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "SQL"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Data Teams"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Business teams"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Product teams"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Data security"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Branch mode"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Git & version control"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Scheduled AI Prompts Email Delivery"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Notion Integration for Blobby"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Suggestions Multi-Select"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Omni wins Databricks ISV Emerging Partner of the Year"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Introducing Omni\u2019s Dashboard Builder"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Blobby's World Cup Bracket Challenge"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Introducing AI Hub"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Omni Skills for Cortex Code"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Magic sauce after all"
+    }
+  ],
+  "hero_candidates": [],
+  "ctas": [
+    {
+      "text": "Request Demo",
+      "href": "/request-demo"
+    },
+    {
+      "text": "Engineering Demos",
+      "href": "https://docs.omni.co/demos"
+    },
+    {
+      "text": "Request Demo",
+      "href": "/request-demo"
+    },
+    {
+      "text": "Engineering Demos",
+      "href": "https://docs.omni.co/demos"
+    },
+    {
+      "text": "Get a Demo",
+      "href": "/request-demo"
+    },
+    {
+      "text": "Schedule a 1:1 Demo",
+      "href": "/request-demo"
+    },
+    {
+      "text": "See 11 More Demos from LastWeek",
+      "href": "https://docs.omni.co/demos"
+    },
+    {
+      "text": "Try for Free",
+      "href": "/demo"
+    },
+    {
+      "text": "Get a Demo",
+      "href": "/request-demo"
+    },
+    {
+      "text": "Engineering Demos",
+      "href": "https://docs.omni.co/demos"
+    }
+  ]
+}

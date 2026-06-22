@@ -1,0 +1,131 @@
+{
+  "url": "https://www.getdbt.com",
+  "scraped": "2026-06-22T10:08:58",
+  "title": "Deliver trusted data with dbt | dbt Labs",
+  "meta_description": "dbt Labs empowers data teams to build reliable, governed data pipelines\u2014accelerating analytics and AI initiatives with speed and confidence.",
+  "og_title": "Deliver trusted data with dbt | dbt Labs",
+  "og_description": "dbt Labs empowers data teams to build reliable, governed data pipelines\u2014accelerating analytics and AI initiatives with speed and confidence.",
+  "headings": [
+    {
+      "level": 1,
+      "tag": "h1",
+      "text": "The open standard for modern, AI-ready data transformation"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Fivetran and dbt are one company. Here's what that means."
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Transform data with SQL"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Interactive lineage across projects and columns"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Automatically refactor models and columns"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Interoperable by design"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Choose dbt for speed, trust, and delivering real results."
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Smarter orchestration saves  30%+ on warehouse spend"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Works with your IDEs"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Top companies use dbt to deliver real impact."
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Find dbt everywhere"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Join the largest community shaping the future of data & AI"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Footer"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Privacy Preference Center"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Powered by the brand new Fusion engine, dbt makes data teams extraordinarily productive as they build data models\u2014whether locally or in the cloud."
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Improve data quality and trust"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Drive efficiency & reduce cost"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Build better AI with higher-quality data"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Visit us at Databricks Data+AI Summit"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Biggest dbt event of the year"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Manage Consent Preferences"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Cookie List"
+    }
+  ],
+  "hero_candidates": [],
+  "ctas": [
+    {
+      "text": "Book a demo",
+      "href": "/contact"
+    },
+    {
+      "text": "Book a demo",
+      "href": "/contact"
+    }
+  ]
+}

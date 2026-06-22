@@ -1,0 +1,188 @@
+{
+  "url": "https://cloud.google.com/looker",
+  "scraped": "2026-06-22T10:24:36",
+  "title": "Looker business intelligence platform embedded analytics | Google Cloud",
+  "meta_description": "Looker is an enterprise platform for BI, data applications, and embedded analytics that helps you explore and share insights in real time.",
+  "og_title": "Looker business intelligence platform embedded analytics",
+  "og_description": "Looker is an enterprise platform for BI, data applications, and embedded analytics that helps you explore and share insights in real time.",
+  "headings": [
+    {
+      "level": 1,
+      "tag": "h1",
+      "text": "Looker"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Agentic BI platform for organizations"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Product highlights:"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Conversational Analytics: move beyond static answers to triggering downstream business actions"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "The universal semantic layer: A trusted backbone for Agentic BI"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Build custom data experiences and AI-first data apps with Looker\u2019s powerful embedded capabilities"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Simplify and secure your analytics with Looker on Google Cloud"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Empowering every user with AI-driven self-service"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Create custom data and AI applications"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "A dynamic data analytics powerhouse"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Monetize your business data"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Reduce cross-cloud spending"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Analyze marketing data"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "More productive collaboration"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Pricing Calculator"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Custom quote"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Start your proof of concept"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Request a demo"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Have a unique project or use case?"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Learn how to send and share content in Looker"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Learn how to create and edit dashboards and reports in Looker"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Learn how to use embedding and the API in Looker"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Why Google"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Products and pricing"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Solutions"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Resources"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Engage"
+    }
+  ],
+  "hero_candidates": [],
+  "ctas": [
+    {
+      "text": "Analyst reportsRead what industry analysts say about us.",
+      "href": "https://cloud.google.com/analyst-reports"
+    },
+    {
+      "text": "Industry Solutions",
+      "href": "#"
+    },
+    {
+      "text": "Industry SolutionsReduce cost, increase operational agility, and capture new market opportunities.",
+      "href": "https://cloud.google.com/solutions#industry-solutions"
+    },
+    {
+      "text": "See all industry solutions",
+      "href": "https://cloud.google.com/solutions#industry-solutions"
+    },
+    {
+      "text": "Industry Specific",
+      "href": "#"
+    },
+    {
+      "text": "Artifact RegistryPackage manager for build artifacts and dependencies.",
+      "href": "https://cloud.google.com/artifact-registry/docs"
+    },
+    {
+      "text": "Artifact RegistryUniversal package manager for build artifacts and dependencies.",
+      "href": "https://cloud.google.com/artifact-registry/docs"
+    },
+    {
+      "text": "Industry Solutions",
+      "href": "https://cloud.google.com/solutions#industry-solutions"
+    },
+    {
+      "text": "See all industry solutions",
+      "href": "https://cloud.google.com/solutions#industry-solutions"
+    },
+    {
+      "text": "Artifact Registry",
+      "href": "https://cloud.google.com/artifact-registry/docs"
+    }
+  ]
+}

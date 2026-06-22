@@ -1,0 +1,304 @@
+{
+  "url": "https://www.fivetran.com",
+  "scraped": "2026-06-22T10:10:07",
+  "title": "Fivetran | Automated data movement platform",
+  "meta_description": "Effortlessly centralize all the data you need so your team can deliver better insights, faster. Start for free.",
+  "og_title": "Fivetran | Automated data movement platform",
+  "og_description": "Effortlessly centralize all the data you need so your team can deliver better insights, faster. Start for free.",
+  "headings": [
+    {
+      "level": 1,
+      "tag": "h1",
+      "text": "Automated data for autonomous agents"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Fivetran platform overview"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Platform Capabilities"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "For operational use cases"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Industries"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "For developers"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Partners"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "TRUSTED BY leading data and ai COMPANIES"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "All the context your AI needs"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Effortlessly move data from any source to any destination"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "The Fivetran platform"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Move data reliably and securely"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Manage data in open formats"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Transform data into trusted insights"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Built to meet the standards security teams demand"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Turn data into a competitive advantage"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Fivetran by the numbers"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Enterprise-grade capabilities, built in"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Security"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Governance"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Extensibility"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Hybrid deployment"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Experience the ease and scale of Fivetran in less than 2 minutes"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Resources to build and scale your data foundation"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Start building your data foundation for AI"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Fivetran's Use of Cookies"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Platform overview"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Transformations"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Security"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Governance"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Extensibility"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Activations"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Hybrid Deployment"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Data democratization"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Infrastructure modernization"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Embedded"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Data foundation for AI"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Analytics"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "500+ GB/hr"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "9.1+ Petabytes"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "33.5M+"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "102.9M"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "156.5M+"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "2T+"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Documentation"
+    }
+  ],
+  "hero_candidates": [
+    {
+      "tag": "div",
+      "class": "dbt-banner__content-wrap",
+      "text": "Big news! \u00a0\ud83c\udf89 \u00a0Fivetran and dbt Labs have merged to deliver the data infrastructure for agents you trust"
+    },
+    {
+      "tag": "div",
+      "class": "hero__content",
+      "text": "The data foundation for AIAutomated data forautonomous agentsSecurely move, manage, and transform data to power analytics, operations, and AI at scale.Start free trial"
+    },
+    {
+      "tag": "div",
+      "class": "home-hero-v1",
+      "text": "Pfizer advances clinical trials with real-timedata, reducing processing from hours to minutes while maintaining compliance.National Australia Bank accelerates AI innovation,cutting data costs by 50% and boosting ML performance by 30%.Coke One North America powers AI and ML innovationwith real-time SAP data for ~35,000 users.Pfizer advances clinical trials with real-timedata, reducing processing from hours to minutes while maintaining compliance.Slide 2 of 4."
+    },
+    {
+      "tag": "div",
+      "class": "home-hero-slider w-slider",
+      "text": "Pfizer advances clinical trials with real-timedata, reducing processing from hours to minutes while maintaining compliance.National Australia Bank accelerates AI innovation,cutting data costs by 50% and boosting ML performance by 30%.Coke One North America powers AI and ML innovationwith real-time SAP data for ~35,000 users.Pfizer advances clinical trials with real-timedata, reducing processing from hours to minutes while maintaining compliance.Slide 2 of 4."
+    },
+    {
+      "tag": "div",
+      "class": "hero__slider-mask w-slider-mask",
+      "text": "Pfizer advances clinical trials with real-timedata, reducing processing from hours to minutes while maintaining compliance.National Australia Bank accelerates AI innovation,cutting data costs by 50% and boosting ML performance by 30%.Coke One North America powers AI and ML innovationwith real-time SAP data for ~35,000 users.Pfizer advances clinical trials with real-timedata, reducing processing from hours to minutes while maintaining compliance.Slide 2 of 4."
+    }
+  ],
+  "ctas": [
+    {
+      "text": "Data democratizationMake data accessible without compromising on compliance",
+      "href": "/use-case/operations/data-democratization"
+    },
+    {
+      "text": "See Fivetran in actionView interactive demo",
+      "href": "/resources/interactive-demo"
+    },
+    {
+      "text": "Start free",
+      "href": "https://fivetran.com/signup"
+    },
+    {
+      "text": "Start free trial",
+      "href": "https://fivetran.com/signup"
+    },
+    {
+      "text": "Facebook Ads",
+      "href": "/connectors/facebook"
+    },
+    {
+      "text": "Facebook Ads",
+      "href": "/connectors/facebook"
+    },
+    {
+      "text": "Quickbooks",
+      "href": "/connectors/quickbooks-online"
+    },
+    {
+      "text": "View the self-guided demo",
+      "href": "/resources/interactive-demo"
+    },
+    {
+      "text": "Fivetran demo: Account setup",
+      "href": "https://www.youtube.com/watch?v=Md0XbSp3VSo"
+    },
+    {
+      "text": "Get started for free",
+      "href": "https://fivetran.com/signup"
+    }
+  ]
+}

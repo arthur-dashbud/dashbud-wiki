@@ -1,0 +1,224 @@
+{
+  "url": "https://www.sigmacomputing.com",
+  "scraped": "2026-06-22T10:08:00",
+  "title": "The AI runtime for business | Sigma",
+  "meta_description": "Build and run AI apps, dashboards, and agents on governed warehouse data. Sigma lets every team build with chat, a spreadsheet, SQL, or Python.",
+  "og_title": "The AI runtime for business",
+  "og_description": "Build and run AI apps, dashboards, and agents on governed warehouse data. Sigma lets every team build with chat, a spreadsheet, SQL, or Python.",
+  "headings": [
+    {
+      "level": 1,
+      "tag": "h1",
+      "text": "AI runtime for business"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "The AI Apps platform"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Go from question to agentic workflow on governed data"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "From the hottest startups to the Fortune 100"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Apps and agents custom-fit to your business"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Everything you need to analyze, report, and act"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Discover"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Build"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Act"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Scale"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Manufacturing FP&A Portal"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Lifecycle Marketing"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Executive Briefing"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Commission Reconciliation"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Financial Reporting"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Headcount & Compensation Planning"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Promotion Pricing Management"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Budget and Variance Approvals"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Demand Planning"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "AI Apps"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Dashboards & Analysis"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Pixel-Perfect Reports"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Embedded Analytics"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Product"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Solutions"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Resources"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Compare"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Company"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Trust"
+    }
+  ],
+  "hero_candidates": [
+    {
+      "tag": "p",
+      "class": "mt-6 px-3 font-sans text-[12px] font-normal uppercase tracking-[0.18em] text-blue-500 sm:px-0 sm:text-[14px] sm:tracking-[0.3em] center-stage-hero-module__s0cRha__fadeUp",
+      "text": "Analytics \u00b7 Applications \u00b7 Agents"
+    },
+    {
+      "tag": "h1",
+      "class": "font-family-advercase mt-3 max-w-[1040px] text-[clamp(2.6rem,6.4vw,5rem)] font-normal leading-[1.12] tracking-[-0.018em] text-balance text-text-primary sm:leading-[1.09] lg:leading-[1.06] center-stage-hero-module__s0cRha__fadeUp",
+      "text": "AI runtimefor business"
+    },
+    {
+      "tag": "p",
+      "class": "mt-5 max-w-[600px] px-4 text-[1rem] leading-[1.45] text-text-secondary text-balance sm:px-0 sm:text-lg sm:leading-[1.55] lg:leading-[1.7] center-stage-hero-module__s0cRha__fadeUp",
+      "text": "Sigma is the layer to build and scaleyour analytics, apps, and agents on trusted data."
+    },
+    {
+      "tag": "div",
+      "class": "flex w-full justify-center center-stage-hero-module__s0cRha__fadeUp",
+      "text": "|"
+    },
+    {
+      "tag": "span",
+      "class": "kinetic-wall-hero-module__lRiT4W__caret",
+      "text": "|"
+    }
+  ],
+  "ctas": [
+    {
+      "text": "Get Started",
+      "href": "/go/request-a-demo"
+    },
+    {
+      "text": "Free TrialGet Started building analytics and business application",
+      "href": "/go/free-trial"
+    },
+    {
+      "text": "Request DemoSee Sigma in action",
+      "href": "/go/request-a-demo"
+    },
+    {
+      "text": "eBooks and Reports",
+      "href": "/resources/analyst-reports"
+    },
+    {
+      "text": "Sigma PublicTry It",
+      "href": "https://public.sigmacomputing.com"
+    },
+    {
+      "text": "Request a Demo",
+      "href": "/go/request-a-demo"
+    },
+    {
+      "text": "Free TrialGet Started building analytics and business application",
+      "href": "/go/free-trial"
+    },
+    {
+      "text": "Request a demo",
+      "href": "/go/request-a-demo"
+    },
+    {
+      "text": "Try Sigma for free",
+      "href": "/go/free-trial"
+    },
+    {
+      "text": "Try Sigma free",
+      "href": "/go/free-trial"
+    }
+  ]
+}

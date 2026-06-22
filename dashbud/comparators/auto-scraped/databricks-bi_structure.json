@@ -1,0 +1,220 @@
+{
+  "url": "https://www.databricks.com/product/business-intelligence",
+  "scraped": "2026-06-22T10:13:00",
+  "title": "AI-Powered Business Intelligence | Databricks",
+  "meta_description": "AI-powered business intelligence dashboards and conversational analytics, native to your data platform.",
+  "og_title": "Intelligent analytics for everyone",
+  "og_description": "Democratize analytics through AI-powered BI",
+  "headings": [
+    {
+      "level": 1,
+      "tag": "h1",
+      "text": "AI/BI"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "The next generation of analytics is here"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Native Databricks tools for business intelligence"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Built for real-world analytics"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Take the next step"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Related content"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Business Intelligence FAQ"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "We Care About Your Privacy"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Privacy Preference Center"
+    },
+    {
+      "level": 2,
+      "tag": "h2",
+      "text": "Privacy Preference Center"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "AI from day one"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Unified governance and semantics"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "No license limits"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "AI/BI Dashboards"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Genie Spaces"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Databricks Lakehouse"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Genie"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Genie Code"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Unity Catalog Business Semantics"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Monitor, analyze and visualize your business data"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Get answers fast without relying on experts"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Integrate AI/BI Dashboards with your favorite websites and apps"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Bring Genie to your business apps"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Bring AI models to your business analytics"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Get free training"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Explore AI/BI docs"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Your Privacy"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Strictly Necessary Cookies"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Performance Cookies"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Functional Cookies"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Targeting Cookies"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "TOTHR"
+    },
+    {
+      "level": 3,
+      "tag": "h3",
+      "text": "Cookie List"
+    }
+  ],
+  "hero_candidates": [
+    {
+      "tag": "div",
+      "class": "onetrust-banner-options",
+      "text": "Reject AllAccept All"
+    }
+  ],
+  "ctas": [
+    {
+      "text": "Partner SolutionsFind custom industry and migration solutions",
+      "href": "/partners/consulting-and-si/partner-solutions"
+    },
+    {
+      "text": "Demo Center",
+      "href": "/resources/demos"
+    },
+    {
+      "text": "Try Databricks",
+      "href": "https://www.databricks.com/signup?dbx_source=www&itm_data=dbx-web-nav&l=en-EN&itm_source=www&itm_category=product&itm_page=business-intelligence&itm_location=nav&itm_component=menu-area&itm_offer=signup"
+    },
+    {
+      "text": "Try AI/BI",
+      "href": "https://login.databricks.com/?dbx_source=www&intent=SIGN_UP&signup_experience_step=EXPRESS&itm=get-started-aibi&itm_source=www&itm_category=product&itm_page=business-intelligence&itm_location=body&itm_component=centered-hero-text"
+    },
+    {
+      "text": "Explore Demos",
+      "href": "/resources/demos/library?q=ai/bi&itm_source=www&itm_category=product&itm_page=business-intelligence&itm_location=body&itm_component=centered-hero-text&itm_offer=library"
+    },
+    {
+      "text": "DEMOSAccess videos and hands-on demosExplore now",
+      "href": "/resources/demos/library?q=ai/bi&itm_source=www&itm_category=product&itm_page=business-intelligence&itm_location=body&itm_component=card&itm_offer=library"
+    },
+    {
+      "text": "FREE TRAININGGet Started With SQL Analytics and BI on the Databricks PlatformExplore now",
+      "href": "/resources/learn/training/get-started-sql-analytics-and-bi?itm_source=www&itm_category=product&itm_page=business-intelligence&itm_location=body&itm_component=card&itm_offer=get-started-sql-analytics-and-bi"
+    },
+    {
+      "text": "EBOOKBusiness Intelligence Meets AI: Self-Service Analytics That Finally WorkRead now",
+      "href": "/resources/ebook/business-intelligence-meets-ai?itm_source=www&itm_category=product&itm_page=business-intelligence&itm_location=body&itm_component=card&itm_offer=business-intelligence-meets-ai"
+    },
+    {
+      "text": "Try for free",
+      "href": "https://login.databricks.com/?dbx_source=www&intent=SIGN_UP&itm_source=www&itm_category=product&itm_page=business-intelligence&itm_location=body&itm_component=choose-demo"
+    }
+  ]
+}
