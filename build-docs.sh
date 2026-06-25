@@ -21,7 +21,7 @@ hero:
   tagline: Internal strategy, research, and planning docs for the Dashbud marketing refresh.
   actions:
     - text: Product Status
-      link: /dashbud/product-status-june2026/
+      link: /dashbud/background/product-status-june2026/
       icon: right-arrow
 ---
 EOF

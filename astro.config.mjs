@@ -11,7 +11,8 @@ export default defineConfig({
 			sidebar: [
 				{
 					label: 'Dashbud',
-					items: [{ autogenerate: { directory: 'dashbud' } }],
+					collapsed: true,
+					items: [{ autogenerate: { directory: 'dashbud', collapsed: true } }],
 				},
 			],
 		}),

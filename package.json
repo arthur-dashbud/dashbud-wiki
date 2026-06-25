@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "scripts": {
     "sync": "bash build-docs.sh",
-    "dev": "bash build-docs.sh && astro dev",
+    "dev": "bash build-docs.sh && (node watch-sync.mjs &) && astro dev",
     "build": "bash build-docs.sh && astro build",
     "preview": "astro preview"
   },

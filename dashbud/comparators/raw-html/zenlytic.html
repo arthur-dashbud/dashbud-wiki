@@ -1,0 +1,2640 @@
+<!DOCTYPE html><html lang="en"><head>
+<script async="" src="https://b2bjsstore.s3.us-west-2.amazonaws.com/b/0GOYPYHVGGOX/0GOYPYHVGGOX.js.gz"></script><script>window.__visitorCountry="US";window.__visitorEEA=false;</script>
+<!-- ═══════════════════ CONSENT MODE V2 + GTM ═══════════════════ -->
+<!-- Auto-injected at build time by .eleventy.js. Do not include manually. -->
+<!-- window.__visitorEEA / __visitorCountry are set by the Netlify edge function -->
+<!-- (netlify/edge-functions/eea-detect.ts) before this script runs. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  // All non-essential storage categories default to 'denied' until the user
+  // makes an explicit choice. functionality_storage is denied too — HubSpot
+  // chat and other functional tags only load after the user accepts (via
+  // either Accept All or the Functional toggle in Manage). This prevents
+  // any cookies from being set on first paint without consent, which
+  // otherwise looks like 'auto-accept' to a user inspecting DevTools.
+  gtag('consent', 'default', {
+    'analytics_storage': 'denied',
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'functionality_storage': 'denied',
+    'security_storage': 'granted',
+    'wait_for_update': 2000
+  });
+  gtag('set', 'ads_data_redaction', true);
+</script>
+<!-- ─────────────── GOOGLE ANALYTICS 4 (loaded on page load) ─────────────── -->
+<!-- GA4 is loaded directly here, NOT inside the interaction-deferred GTM
+     container below. Rationale: GTM only loads after the first user
+     interaction (scroll/pointer/tap/key/click), so any visitor who lands and
+     leaves WITHOUT interacting — disproportionately mobile (no mousemove) and
+     fast bounces — was never measured at all. Loading GA4 on page load counts
+     every visit, which is what restored the gap vs. the old site.
+     Consent still defaults to 'denied' above, so until a visitor accepts
+     analytics, GA4 sends only cookieless, non-identifying pings (Google
+     Consent Mode "advanced"); full measurement resumes the moment they accept.
+     gtag.js for GA4 alone is far lighter than the full GTM container, so the
+     bulk of the Total-Blocking-Time win from deferring GTM is preserved.
+     Only G-260WV64E7E is configured — the current, correct property. The old
+     G-LQYW1YPXB0 property (from a prior GTM setup we no longer have access to)
+     is intentionally NOT loaded.
+     ⚠ The GA4 configuration tags MUST be removed from the GTM-MDJ28ZQS
+     container (see GA4/GTM admin runbook) so pageviews are not counted twice —
+     GTM keeps only the marketing tags (Google Ads, LinkedIn, HubSpot,
+     Intercom). Facebook/Meta is being removed entirely (no Facebook ads). -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-260WV64E7E"></script>
+<script>
+  gtag('js', new Date());
+  gtag('config', 'G-260WV64E7E');
+</script>
+<!-- Google Tag Manager (loaded on first interaction) -->
+<!-- GTM and every tag it loads (Facebook, HubSpot, Segment, LinkedIn, Intercom)
+     adds ~370 KiB of main-thread JS that dominated Total Blocking Time. We hold
+     it off the page entirely until the first genuine user interaction (scroll,
+     pointer move, tap, key, or click), which keeps it off the critical render
+     path for every session. Trade-off: a visitor who lands and leaves WITHOUT
+     any interaction is never tagged — accepted deliberately for the performance
+     win (see the marketing/attribution decision behind this). Note this is also
+     why synthetic tools that never interact (Lighthouse/PageSpeed) won't see
+     these tags load. Consent still defaults to 'denied' above, so nothing can
+     set cookies or send data until the user consents regardless. -->
+<script>(function(w,d,s,l,i){
+  w[l]=w[l]||[];
+  var loaded=false;
+  function loadGTM(){
+    if(loaded)return; loaded=true;
+    // Once fired, drop the listeners so a busy page doesn't keep calling this.
+    ['scroll','mousemove','touchstart','keydown','click'].forEach(function(e){
+      w.removeEventListener(e,loadGTM);
+    });
+    w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+    var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+    j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+    f.parentNode.insertBefore(j,f);
+  }
+  ['scroll','mousemove','touchstart','keydown','click'].forEach(function(e){
+    w.addEventListener(e,loadGTM,{once:true,passive:true});
+  });
+})(window,document,'script','dataLayer','GTM-MDJ28ZQS');</script>
+<!-- End Google Tag Manager -->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Zenlytic — The AI Data Analyst for Your Entire Org</title>
+<link rel="stylesheet" href="/assets/styles/bundle.bd96985e.css"><style>
+:root {
+  --forest: #062810;
+  --deep-teal: #09493D;
+  --sage: #7CB77F;
+  --dark-gray: #454547;
+  --medium-gray: #828287;
+  --warm-cream: #F7F3E8;
+  --soft-gold: #FFEDB2;
+  --white: #FFFFFF;
+  --cyan-glow: #05FCDF;
+  --electric-lime: #ECFFA1;
+  --card-radius: 14px;
+  --card-padding: 32px 28px;
+  --card-border: 1px solid rgba(0,0,0,0.06);
+  --glass-bg: rgba(255,255,255,0.45);
+  --glass-border: 1px solid rgba(255,255,255,0.6);
+  --glass-blur: blur(12px);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+
+/* ── LAYERED TEXTURE SYSTEM ── */
+body{
+  font-family:'Inter',Arial,sans-serif;
+  color:var(--dark-gray);
+  background:var(--warm-cream);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  position:relative;
+}
+
+/* Layer 1: Global noise overlay — BEHIND content for paper feel */
+body::after{
+  content:'';
+  position:fixed;
+  inset:0;
+  background-image:url('/assets/images/textures/noisy-texture-256x256-more-dense.png');
+  background-repeat:repeat;
+  background-size:256px 256px;
+  opacity:0.6;
+  pointer-events:none;
+  z-index:0;
+}
+
+/* (grid lines now handled by per-section .bg-* classes) */
+
+/* Everything needs z-index above the lines */
+body > *{position:relative;z-index:2;}
+
+/* Layer 3: Card-level grain (subtle, with blend mode) */
+.grain-card{position:relative;overflow:hidden;}
+.grain-card::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background-image:url('/assets/images/textures/noisy-texture-256x256-o5-d10-c-f7f3e8-t1.png');
+  background-repeat:repeat;
+  background-size:256px 256px;
+  opacity:0.4;
+  pointer-events:none;
+  mix-blend-mode:soft-light;
+  z-index:2;
+}
+
+/* Section-level diagonal stripe overlay (optional, for hero/feature sections) */
+.striped::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background-image:repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 3px,
+    rgba(9,73,61,0.025) 3px,
+    rgba(9,73,61,0.025) 5px
+  );
+  pointer-events:none;
+  z-index:1;
+}
+
+/* Animated grain for interactive cards on hover */
+@keyframes grain-drift{
+  from{background-position:0 0;}
+  to{background-position:-512px -512px;}
+}
+.grain-hover{position:relative;overflow:hidden;}
+.grain-hover::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background-image:url('/assets/images/textures/noisy-texture-256x256-o5-d10-c-f7f3e8-t1.png');
+  background-repeat:repeat;
+  background-size:256px 256px;
+  opacity:0;
+  pointer-events:none;
+  mix-blend-mode:soft-light;
+  z-index:2;
+  animation:grain-drift 8s linear infinite;
+  animation-play-state:paused;
+  transition:opacity .3s;
+}
+.grain-hover:hover::after{
+  opacity:0.5;
+  animation-play-state:running;
+}
+
+h1,h2,h3,h4{
+  font-family:'Source Serif Pro',Georgia,serif;
+  color:var(--deep-teal);
+  line-height:1.15;
+}
+p{line-height:1.65;}
+
+/* ── SECTION BACKGROUND PATTERNS ── */
+/* Two background motifs that echo the dashes/dots the hero canvas paints —
+   alternated across sections with vertical fade-in/out masks for rhythm. */
+:root{
+  --pattern-rays:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='110' viewBox='0 0 320 110'%3E %3Cg fill='%23062810' fill-opacity='0.18'%3E %3Crect x='16' y='22' width='72' height='1'/%3E%3Crect x='148' y='44' width='104' height='1'/%3E%3Crect x='258' y='70' width='52' height='1'/%3E%3Crect x='40' y='90' width='48' height='1'/%3E %3C/g%3E %3Cg fill='%237CB77F' fill-opacity='0.42'%3E %3Crect x='180' y='90' width='80' height='1'/%3E %3C/g%3E %3C/svg%3E");
+  --pattern-constellation:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='84' viewBox='0 0 140 84'%3E %3Cg fill='%23062810' fill-opacity='0.26'%3E %3Crect x='6' y='10' width='6' height='1'/%3E%3Crect x='22' y='12' width='1' height='1'/%3E%3Crect x='36' y='8' width='8' height='1'/%3E%3Crect x='54' y='14' width='4' height='1'/%3E%3Crect x='70' y='10' width='1' height='1'/%3E%3Crect x='82' y='12' width='5' height='1'/%3E%3Crect x='100' y='8' width='1' height='1'/%3E%3Crect x='112' y='14' width='7' height='1'/%3E%3Crect x='126' y='10' width='4' height='1'/%3E %3Crect x='8' y='28' width='4' height='1'/%3E%3Crect x='20' y='30' width='1' height='1'/%3E%3Crect x='32' y='26' width='6' height='1'/%3E%3Crect x='48' y='32' width='1' height='1'/%3E%3Crect x='60' y='28' width='8' height='1'/%3E%3Crect x='76' y='30' width='1' height='1'/%3E%3Crect x='88' y='26' width='5' height='1'/%3E%3Crect x='106' y='32' width='1' height='1'/%3E%3Crect x='116' y='28' width='6' height='1'/%3E %3Crect x='4' y='46' width='7' height='1'/%3E%3Crect x='20' y='42' width='1' height='1'/%3E%3Crect x='32' y='48' width='4' height='1'/%3E%3Crect x='46' y='44' width='6' height='1'/%3E%3Crect x='60' y='48' width='1' height='1'/%3E%3Crect x='72' y='42' width='8' height='1'/%3E%3Crect x='90' y='46' width='1' height='1'/%3E%3Crect x='102' y='48' width='5' height='1'/%3E%3Crect x='118' y='44' width='4' height='1'/%3E %3Crect x='10' y='64' width='5' height='1'/%3E%3Crect x='26' y='68' width='1' height='1'/%3E%3Crect x='38' y='64' width='8' height='1'/%3E%3Crect x='56' y='62' width='1' height='1'/%3E%3Crect x='68' y='68' width='4' height='1'/%3E%3Crect x='82' y='64' width='6' height='1'/%3E%3Crect x='98' y='68' width='1' height='1'/%3E%3Crect x='110' y='62' width='7' height='1'/%3E%3Crect x='126' y='66' width='4' height='1'/%3E %3C/g%3E %3Cg fill='%237CB77F' fill-opacity='0.46'%3E %3Crect x='64' y='12' width='4' height='1'/%3E%3Crect x='40' y='30' width='5' height='1'/%3E%3Crect x='86' y='46' width='4' height='1'/%3E%3Crect x='20' y='66' width='5' height='1'/%3E %3C/g%3E %3C/svg%3E");
+}
+.section-bg{
+  position:relative;
+}
+.section-bg::before{
+  content:'';
+  position:absolute;inset:0;
+  pointer-events:none;
+  z-index:0;
+  background-repeat:repeat;
+  transition:opacity .6s;
+}
+.bg-none::before{background:none;}
+
+/* Rays — sparse long horizontal lines, low-medium contrast (breathing room) */
+.bg-rays::before{
+  background-image:var(--pattern-rays);
+  background-size:320px 110px;
+  mask-image:linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 18%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.5) 82%, transparent 100%);
+  -webkit-mask-image:linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 18%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.5) 82%, transparent 100%);
+}
+
+/* Constellation — mixed dashes + dots, higher contrast (denser feel) */
+.bg-constellation::before{
+  background-image:var(--pattern-constellation);
+  background-size:140px 84px;
+  mask-image:linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.55) 12%, black 35%, black 65%, rgba(0,0,0,0.55) 88%, transparent 100%);
+  -webkit-mask-image:linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.55) 12%, black 35%, black 65%, rgba(0,0,0,0.55) 88%, transparent 100%);
+}
+
+/* Ensure content sits above the pattern */
+.section-bg > *{position:relative;z-index:1;}
+
+/* ── NAV ── */
+
+/* Grain texture on nav (#6) */
+
+/* Scroll state */
+
+/* Logo (#5) */
+
+/* Nav links with sliding underline (#4) */
+
+/* ── RESOURCES DROPDOWN ── */
+
+/* bridge gap so mouse can move from link to dropdown */
+
+/* Toggle redesign — minimal, angular (#1) */
+
+.toggle-switch-track{
+  width:40px;height:22px;border-radius:11px;
+  background:rgba(9,73,61,0.18);
+  position:relative;flex-shrink:0;
+  transition:background-color .25s ease;
+}
+.nav-toggle.nerd-mode .toggle-switch-track{background:var(--deep-teal);}
+.toggle-switch-thumb{
+  position:absolute;top:3px;left:3px;
+  width:16px;height:16px;border-radius:50%;
+  background:#fff;
+  box-shadow:0 1px 3px rgba(0,0,0,0.2);
+  transition:transform .25s cubic-bezier(0.34,1.56,0.64,1);
+}
+
+/* ── BUTTONS ── */
+.btn-demo,.btn-ghost,.btn-demo-lg{
+  display:inline-block;position:relative;
+  font-family:'Inter',sans-serif;font-weight:500;
+  text-decoration:none;
+  border:1.5px solid var(--deep-teal);
+  border-radius:4px;
+  transition:all .25s ease;
+}
+.btn-demo{
+  padding:10px 28px;
+  background:var(--deep-teal);color:var(--white);
+  font-size:14px;
+}
+.btn-demo:hover{
+  background:var(--forest);border-color:var(--forest);
+  box-shadow:4px 4px 0 rgba(9,73,61,0.15);
+  transform:translate(-1px,-1px);
+}
+.btn-ghost{
+  padding:10px 28px;
+  background:transparent;color:var(--deep-teal);
+  font-size:14px;
+}
+.btn-ghost:hover{
+  background:rgba(9,73,61,0.04);
+  box-shadow:4px 4px 0 rgba(9,73,61,0.1);
+  transform:translate(-1px,-1px);
+}
+.btn-demo-lg{
+  padding:14px 36px;
+  background:var(--deep-teal);color:var(--white);
+  font-size:15px;
+}
+.btn-demo-lg:hover{
+  background:var(--forest);border-color:var(--forest);
+  box-shadow:5px 5px 0 rgba(9,73,61,0.15);
+  transform:translate(-2px,-2px);
+}
+/* Corner bracket decorations */
+.btn-demo::before,.btn-demo::after,
+.btn-ghost::before,.btn-ghost::after,
+.btn-demo-lg::before,.btn-demo-lg::after{
+  content:'';position:absolute;
+  width:8px;height:8px;
+  border-color:rgba(9,73,61,0.3);border-style:solid;border-width:0;
+  transition:border-color .25s,opacity .25s;
+  pointer-events:none;
+}
+.btn-demo::before,.btn-ghost::before,.btn-demo-lg::before{
+  top:-4px;left:-4px;border-top-width:1.5px;border-left-width:1.5px;
+}
+.btn-demo::after,.btn-ghost::after,.btn-demo-lg::after{
+  bottom:-4px;right:-4px;border-bottom-width:1.5px;border-right-width:1.5px;
+}
+.btn-demo:hover::before,.btn-demo:hover::after{border-color:var(--deep-teal);}
+.btn-ghost:hover::before,.btn-ghost:hover::after{border-color:var(--deep-teal);}
+.btn-demo-lg:hover::before,.btn-demo-lg:hover::after{border-color:var(--deep-teal);}
+
+/* ── HERO (cream, unified with rest of page) ── */
+.hero{
+  min-height:calc(100vh - 50px);background:transparent;
+  display:flex;flex-direction:column;
+  align-items:flex-start;justify-content:center;
+  text-align:left;padding:73px 24px 48px;
+  position:relative;
+}
+.hero-content{
+  position:relative;z-index:2;
+  max-width:660px;
+  padding-right:24px;
+  margin-left:max(clamp(0px,6vw,80px), calc((100vw - 1700px) / 2));
+}
+.hero-canvas{
+  position:absolute;top:0;left:0;right:0;
+  width:100%;
+  /* Height set in JS — extends below the hero into the next section
+     so dispersing particles can drift down past the hero boundary. */
+  z-index:1;pointer-events:none;
+}
+.hero-vignette{
+  position:absolute;inset:0;
+  z-index:1;pointer-events:none;
+  background:
+    linear-gradient(to right,
+      rgba(247,243,232,0.96) 0%,
+      rgba(247,243,232,0.8) 32%,
+      rgba(247,243,232,0.3) 58%,
+      rgba(247,243,232,0) 78%),
+    linear-gradient(to bottom,
+      rgba(247,243,232,0.35) 0%,
+      rgba(247,243,232,0) 22%,
+      rgba(247,243,232,0) 72%,
+      rgba(247,243,232,0.45) 100%);
+}
+.hero-vignette::after{
+  content:'';
+  position:absolute;inset:0;
+  background-image:url('/assets/images/textures/noisy-texture-256x256-more-dense.png');
+  background-repeat:repeat;
+  background-size:256px 256px;
+  opacity:0.6;
+  pointer-events:none;
+  /* Fade out in lockstep with the cream vignette so the right-hand
+     canvas area keeps body::after's noise without stacking extra. */
+  mask-image:linear-gradient(to right,
+    black 0%,
+    black 32%,
+    rgba(0,0,0,0.35) 58%,
+    transparent 78%);
+  -webkit-mask-image:linear-gradient(to right,
+    black 0%,
+    black 32%,
+    rgba(0,0,0,0.35) 58%,
+    transparent 78%);
+}
+.hero-toggle-wrapper{display:flex;justify-content:center;margin-bottom:32px;}
+.hero-toggle{font-size:14px;padding:3px;}
+.hero-toggle span{padding:8px 20px;font-size:14px;}
+.hero .hero-headline{
+  font-family:'Source Serif Pro',Georgia,serif;
+  font-size:clamp(40px,5.4vw,74px);font-weight:700;
+  color:var(--deep-teal);margin-bottom:20px;letter-spacing:-1.2px;
+  line-height:1.15;
+  opacity:0;animation:heroIn .8s .2s forwards;
+}
+.hero .hero-headline .accent{color:var(--sage);font-weight:400;}
+.hero-subhead{
+  font-family:'Source Serif Pro',serif;
+  font-size:clamp(18px,1.9vw,26px);
+  font-weight:400;
+  font-style:italic;
+  color:var(--dark-gray);
+  letter-spacing:-0.2px;
+  line-height:1.45;
+  max-width:680px;
+  margin:0 0 36px;
+  opacity:0;animation:heroIn .8s .35s forwards;
+}
+
+.hero-bridge{
+  font-size:18px;font-weight:400;
+  color:var(--dark-gray);
+  max-width:620px;margin:0 0 44px;line-height:1.6;
+  opacity:0;animation:heroIn .8s .4s forwards;
+}
+.hero-ctas{
+  display:flex;gap:16px;justify-content:flex-start;flex-wrap:wrap;
+  opacity:0;animation:heroIn .8s .6s forwards;
+}
+.toggle-content{display:none;}
+.toggle-content.active{display:block;}
+/* Spring-physics inspired entrance */
+@keyframes heroIn{
+  0%{opacity:0;transform:translateY(32px);}
+  60%{opacity:1;transform:translateY(-4px);}
+  80%{transform:translateY(2px);}
+  100%{opacity:1;transform:translateY(0);}
+}
+
+/* Mobile: hide the canvas/vignette, revert hero to centered stack. */
+@media (max-width:900px){
+  .hero{align-items:center;text-align:center;}
+  .hero-content{
+    max-width:800px;
+    padding-left:0;padding-right:0;
+    margin-left:auto;margin-right:auto;
+  }
+  .hero .hero-headline{font-size:clamp(40px,6vw,68px);}
+  .hero-ctas{justify-content:center;}
+  .hero-bridge{margin-left:auto;margin-right:auto;}
+  .hero-canvas,.hero-vignette{display:none;}
+  .hero-subhead-break{display:none;}
+}
+
+/* Respect reduced-motion: hide canvas, keep the static hero. */
+@media (prefers-reduced-motion: reduce){
+  .hero-canvas{display:none;}
+  .hero-vignette{display:none;}
+}
+
+/* ── HERO LOGOS ── */
+.hero-logos{
+  position:absolute;bottom:40px;left:0;right:0;
+  z-index:2;
+  opacity:0;animation:heroIn .8s .8s forwards;
+}
+.hero-logos p{
+  font-size:16px;font-weight:500;color:var(--dark-gray);
+  letter-spacing:0.5px;margin-bottom:20px;text-align:center;
+}
+/* Customer logo ticker: see assets/styles/logo-ticker.css */
+
+/* ── UNIFIED SECTION (no alternating colors) ── */
+.section{padding:40px 24px;}
+.section .inner{max-width:1100px;margin:0 auto;}
+.section--flush{padding-top:0;}
+.section--tight{padding-top:36px;padding-bottom:36px;}
+.section-label{
+  font-family:'Inter',sans-serif;font-size:12px;font-weight:600;
+  letter-spacing:2px;text-transform:uppercase;
+  color:var(--medium-gray);margin-bottom:16px;
+  display:inline-flex;align-items:center;
+  position:relative;
+  padding:8px 16px;
+}
+.section-label::before,
+.section-label::after{
+  content:'';position:absolute;
+  width:12px;height:12px;
+  border-color:rgba(9,73,61,0.25);border-style:solid;border-width:0;
+  pointer-events:none;
+}
+.section-label::before{top:-2px;left:0;border-top-width:1.5px;border-left-width:1.5px;}
+.section-label::after{bottom:-2px;right:0;border-bottom-width:1.5px;border-right-width:1.5px;}
+.centered-text{text-align:center;max-width:680px;margin:0 auto 32px;}
+.centered-text .section-label,
+[style*="text-align:center"] > .section-label{justify-content:center;}
+.centered-text h2{font-size:clamp(32px,4vw,44px);margin-bottom:16px;letter-spacing:-0.5px;}
+.centered-text p{font-size:16px;color:var(--dark-gray);line-height:1.6;}
+
+/* ── CARDS (deeper shadows) ── */
+.glass-card{
+  background:rgba(255,255,255,0.4);
+  border:1px solid rgba(9,73,61,0.1);
+  backdrop-filter:var(--glass-blur);
+  -webkit-backdrop-filter:var(--glass-blur);
+  border-radius:var(--card-radius);
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 12px 36px rgba(6,40,16,0.10),0 4px 10px rgba(6,40,16,0.06);
+}
+
+/* ── ACCENT BAR ── */
+.accent-bar{
+  display:block;width:40px;height:3px;
+  background:var(--sage);border-radius:2px;
+  margin-bottom:20px;
+}
+.accent-bar--center{margin-left:auto;margin-right:auto;}
+
+/* ── SECTION ICON (abstract geometric) ── */
+.section-icon{
+  width:64px;height:64px;
+  margin-bottom:24px;
+  position:relative;
+}
+.section-icon svg{width:64px;height:64px;}
+
+/* ── SOFT OUTLINE TREATMENT (Hex-style bounding boxes) ── */
+.outline-box{
+  border:1px solid rgba(9,73,61,0.08);
+  border-radius:var(--card-radius);
+  transition:border-color .3s;
+}
+.outline-box:hover{border-color:rgba(9,73,61,0.15);}
+
+/* Section-level outlines for visual rhythm */
+.section-outlined{
+  max-width:1100px;margin:0 auto;
+  border:1px solid rgba(9,73,61,0.06);
+  border-radius:20px;
+  padding:80px 60px;
+}
+
+/* Dotted section dividers — centered, not full-width */
+.soft-divider{
+  border:none;
+  height:0;
+  border-top:1px dashed rgba(9,73,61,0.12);
+  max-width:600px;
+  margin:36px auto;
+}
+
+/* ── METRICS ── */
+.metrics{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:24px;max-width:1000px;margin:0 auto;text-align:center;
+}
+.metric-card{
+  padding:52px 32px 44px;
+  position:relative;
+  overflow:hidden;
+}
+.metric-card::after{
+  content:'';position:absolute;bottom:0;left:50%;
+  width:0;height:2px;
+  background:var(--sage);
+  transition:width .6s cubic-bezier(0.34,1.56,0.64,1),left .6s cubic-bezier(0.34,1.56,0.64,1);
+}
+.metric-card.accent-visible::after{
+  width:48px;left:calc(50% - 24px);
+}
+/* L-bracket corners to match buttons / section-labels */
+.metric-corner{
+  position:absolute;width:14px;height:14px;
+  border-color:rgba(9,73,61,0.22);border-style:solid;border-width:0;
+  pointer-events:none;transition:border-color .3s;
+  z-index:3;
+}
+.metric-corner-tl{top:10px;left:10px;border-top-width:1.5px;border-left-width:1.5px;}
+.metric-corner-br{bottom:10px;right:10px;border-bottom-width:1.5px;border-right-width:1.5px;}
+.metric-card:hover .metric-corner{border-color:var(--deep-teal);}
+/* Small sage diamond — echoes the diamond background pattern */
+.metric-diamond{
+  display:block;width:8px;height:8px;
+  background:var(--sage);
+  transform:rotate(45deg);
+  margin:0 auto 18px;
+  position:relative;z-index:3;
+  box-shadow:0 0 0 4px rgba(124,183,127,0.12);
+  transition:box-shadow .3s,transform .3s;
+}
+.metric-card:hover .metric-diamond{
+  box-shadow:0 0 0 6px rgba(124,183,127,0.18);
+  transform:rotate(45deg) scale(1.15);
+}
+/* Micro-eyebrow category label */
+.metric-eyebrow{
+  font-family:'Inter',sans-serif;font-size:11px;font-weight:600;
+  letter-spacing:1.6px;text-transform:uppercase;
+  color:var(--medium-gray);
+  margin-bottom:14px;
+  position:relative;z-index:3;
+  transition:color .3s;
+}
+.metric-card:hover .metric-eyebrow{color:var(--deep-teal);}
+.metric-card h3{
+  font-size:56px;font-weight:700;color:var(--deep-teal);
+  letter-spacing:-1.5px;margin-bottom:10px;
+  position:relative;z-index:3;
+}
+.metric-card h3 .counter{
+  display:inline-block;
+  transition:transform .3s;
+}
+.metric-card:hover h3 .counter{transform:scale(1.08);}
+.metric-card p{
+  font-size:14px;font-weight:500;color:var(--medium-gray);line-height:1.5;
+  position:relative;z-index:3;
+  max-width:220px;margin:0 auto;
+}
+
+/* ── SCREENSHOT FRAME (Hex-style) ── */
+.screenshot-frame{
+  background:transparent;
+  border-radius:16px;
+  padding:0;
+  position:relative;
+  overflow:visible;
+}
+.screenshot-inner{
+  position:relative;z-index:1;
+  background:#f8fafb;
+  border-radius:12px;
+  border:1px solid rgba(9,73,61,0.1);
+  box-shadow:0 32px 80px rgba(6,40,16,0.16),0 16px 32px rgba(6,40,16,0.1),0 4px 12px rgba(6,40,16,0.06);
+  overflow:hidden;
+  height:440px;
+  display:flex;flex-direction:column;
+}
+.screenshot-inner > div:not(.ph-ui-bar){flex:1;}
+/* Placeholder content inside screenshots */
+.screenshot-placeholder{
+  aspect-ratio:16/10;
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  padding:32px;
+  background:linear-gradient(135deg,#f8fafb 0%,#eef2f5 100%);
+}
+.screenshot-placeholder .ph-label{
+  font-family:'Inter',sans-serif;font-size:12px;font-weight:600;
+  letter-spacing:2px;text-transform:uppercase;
+  color:var(--medium-gray);margin-bottom:12px;
+}
+.screenshot-placeholder .ph-title{
+  font-family:'Source Serif Pro',serif;font-size:18px;font-weight:600;
+  color:var(--deep-teal);margin-bottom:16px;text-align:center;
+}
+.screenshot-placeholder .ph-desc{
+  font-size:12px;color:var(--medium-gray);
+  text-align:center;max-width:320px;line-height:1.5;
+}
+/* Mockup UI elements inside screenshots */
+.ph-ui-bar{
+  width:100%;height:36px;
+  background:#fff;border-bottom:1px solid #e5e7eb;
+  display:flex;align-items:center;padding:0 12px;gap:6px;
+  border-radius:10px 10px 0 0;
+}
+.ph-dot{width:8px;height:8px;border-radius:50%;background:#e5e7eb;}
+.ph-dot:nth-child(1){background:#ff5f57;}
+.ph-dot:nth-child(2){background:#febc2e;}
+.ph-dot:nth-child(3){background:#28c840;}
+.ph-ui-bar .ph-url{
+  margin-left:12px;background:#f3f4f6;border-radius:4px;
+  padding:4px 10px;font-size:10px;color:var(--medium-gray);
+  font-family:'Inter',sans-serif;flex:1;
+}
+.ph-body{padding:24px;display:flex;gap:20px;flex:1;}
+.ph-sidebar{
+  width:180px;flex-shrink:0;
+  display:flex;flex-direction:column;gap:8px;
+}
+.ph-sidebar-item{
+  height:28px;border-radius:6px;
+  background:#f3f4f6;
+}
+.ph-sidebar-item.active{background:rgba(124,183,127,0.15);border:1px solid rgba(124,183,127,0.3);}
+.ph-main{flex:1;display:flex;flex-direction:column;gap:16px;}
+.ph-chart{
+  height:140px;border-radius:8px;
+  background:linear-gradient(135deg,rgba(124,183,127,0.05),rgba(9,73,61,0.05));
+  border:1px solid rgba(0,0,0,0.04);
+  position:relative;overflow:hidden;
+}
+.ph-chart-bars{
+  position:absolute;bottom:0;left:0;right:0;
+  display:flex;align-items:flex-end;justify-content:center;
+  gap:6px;padding:0 16px 12px;height:100%;
+}
+.ph-bar{
+  flex:1;border-radius:3px 3px 0 0;
+  background:var(--sage);opacity:0.6;
+  transition:opacity .3s;
+}
+.ph-bar:nth-child(1){height:45%;}
+.ph-bar:nth-child(2){height:62%;}
+.ph-bar:nth-child(3){height:78%;opacity:0.8;}
+.ph-bar:nth-child(4){height:55%;}
+.ph-bar:nth-child(5){height:90%;opacity:1;}
+.ph-bar:nth-child(6){height:70%;}
+.ph-bar:nth-child(7){height:82%;opacity:0.8;}
+.ph-bar:nth-child(8){height:48%;}
+.ph-narrative{display:flex;flex-direction:column;gap:6px;}
+.ph-text-line{
+  height:10px;border-radius:3px;background:#e5e7eb;
+}
+.ph-text-line:nth-child(1){width:100%;}
+.ph-text-line:nth-child(2){width:85%;}
+.ph-text-line:nth-child(3){width:92%;}
+.ph-text-line:nth-child(4){width:60%;}
+.ph-recommendation{
+  border-radius:8px;padding:12px 16px;
+  background:rgba(124,183,127,0.06);
+  border-left:3px solid var(--sage);
+}
+.ph-recommendation .ph-text-line{background:rgba(124,183,127,0.15);}
+
+/* ── PRODUCT DEMO VIDEO ── */
+.product-demo-frame{
+  position:relative;max-width:1080px;margin:48px auto 0;
+  border-radius:14px;overflow:hidden;background:#0b0b0d;
+  box-shadow:0 40px 90px -24px rgba(6,40,16,0.35),0 16px 40px -12px rgba(6,40,16,0.18),0 0 0 1px rgba(9,73,61,0.1);
+  transform:translateZ(0);
+}
+.product-demo-chrome{display:flex;align-items:center;gap:10px;padding:12px 16px;background:linear-gradient(180deg,#f7f6f2 0%,#ecebe5 100%);border-bottom:1px solid rgba(9,73,61,0.1);position:relative;z-index:1;}
+.product-demo-dots{display:flex;gap:7px;flex-shrink:0;}
+.product-demo-dots span{width:11px;height:11px;border-radius:50%;display:block;}
+.product-demo-dots span:nth-child(1){background:#ff5f57;box-shadow:inset 0 0 0 0.5px rgba(0,0,0,0.12);}
+.product-demo-dots span:nth-child(2){background:#febc2e;box-shadow:inset 0 0 0 0.5px rgba(0,0,0,0.12);}
+.product-demo-dots span:nth-child(3){background:#28c840;box-shadow:inset 0 0 0 0.5px rgba(0,0,0,0.12);}
+.product-demo-url{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;font-family:'Inter',sans-serif;font-size:12px;color:var(--medium-gray);background:rgba(255,255,255,0.7);border:1px solid rgba(9,73,61,0.08);border-radius:6px;padding:5px 12px;max-width:360px;margin:0 auto;}
+.product-demo-url svg{flex-shrink:0;color:var(--sage);}
+.product-demo-video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#0b0b0d;border:0;}
+
+/* ── VALUE PROPS ── */
+.value-prop{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:64px;align-items:center;max-width:1100px;margin:0 auto;padding:72px 0;
+}
+.value-prop:not(:last-child){border-bottom:none;}
+.value-prop.reversed .vp-visual{order:-1;}
+.vp-belief{font-family:'Source Serif Pro',serif;font-size:16px;font-style:italic;color:var(--sage);margin-bottom:20px;line-height:1.5;}
+.vp-text h3{font-size:clamp(28px,3vw,36px);font-weight:700;margin-bottom:16px;letter-spacing:-0.5px;}
+.vp-text p{font-size:16px;color:var(--dark-gray);margin-bottom:24px;max-width:480px;}
+.vp-link{font-size:15px;font-weight:600;color:var(--sage);text-decoration:none;transition:color .3s;}
+.vp-link:hover{color:var(--deep-teal);}
+.vp-link::after{content:' \2192';}
+
+/* ── STEPS ── */
+/* ── STEP ROLLER ── */
+.step-roller{
+  display:flex;gap:0;align-items:stretch;width:100%;
+  margin:16px auto 0;max-width:min(900px, 94vw);
+}
+.roller-left{
+  width:min(326px, 45%);flex:0 0 auto;
+  display:flex;flex-direction:column;justify-content:center;
+  position:relative;padding:0 36px 0 8px;
+  border-right:1px solid rgba(9,73,61,0.1);
+}
+/* vertical timeline line */
+.roller-left::before{
+  content:'';position:absolute;
+  left:30px;top:32px;bottom:32px;
+  width:1px;background:rgba(9,73,61,0.1);
+}
+.roller-step{
+  position:relative;padding:14px 0 14px 40px;
+  cursor:pointer;
+}
+/* timeline dot */
+.roller-step::before{
+  content:'';position:absolute;
+  left:22px;top:50%;transform:translateY(-50%);
+  width:9px;height:9px;border-radius:50%;
+  background:rgba(9,73,61,0.15);
+  transition:background .3s,transform .3s;
+}
+.roller-step.active::before{
+  background:var(--sage);
+  transform:translateY(-50%) scale(1.4);
+}
+.roller-step-num{
+  font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--medium-gray);margin-bottom:6px;
+  transition:color .3s;
+}
+.roller-step.active .roller-step-num{color:var(--sage);}
+.roller-step h3{
+  font-family:'Source Serif Pro',serif;
+  font-size:22px;font-weight:600;
+  color:rgba(9,73,61,0.28);
+  margin:0 0 0;
+  transition:color .35s,font-size .25s;
+  line-height:1.25;
+}
+/* middle step slightly larger baseline to imply hierarchy */
+.roller-step:nth-child(2) h3{font-size:24px;}
+.roller-step.active h3{
+  color:var(--deep-teal);
+  font-size:26px;
+}
+.roller-step:nth-child(2).active h3{font-size:28px;}
+.roller-step-desc{
+  font-size:14px;color:var(--dark-gray);line-height:1.6;
+  max-height:0;overflow:hidden;opacity:0;margin:0;
+  transition:max-height .4s ease,opacity .35s ease,margin .3s ease;
+}
+.roller-step.active .roller-step-desc{
+  max-height:200px;opacity:1;margin-top:8px;
+}
+/* progress bar */
+/* scroll-jacked wrapper */
+.roller-scroll-wrap{height:200vh;}
+.roller-scroll-wrap .section{
+  position:sticky;top:0;height:100vh;overflow:hidden;
+  display:flex;flex-direction:column;align-items:center;justify-content:safe center;
+  padding:24px 24px;
+}
+.roller-scroll-wrap .centered-text{margin-bottom:8px;}
+.roller-scroll-wrap .centered-text h2{font-size:clamp(26px,3vw,36px);margin-bottom:10px;}
+.roller-scroll-wrap .centered-text p{font-size:14px;}
+.roller-scroll-wrap .centered-text .accent-bar{margin:6px auto 10px;}
+@media(max-width:768px){
+  .roller-scroll-wrap{height:auto;}
+  .roller-scroll-wrap .section{position:relative;height:auto;padding:40px 24px;}
+}
+
+/* right panel */
+.roller-right{
+  flex:1 1 auto;display:flex;align-items:center;justify-content:center;
+  padding:12px 0 12px 40px;position:relative;
+}
+.roller-panel{
+  position:absolute;inset:12px 0 12px 40px;
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;
+  transition:opacity .4s ease;
+}
+.roller-panel.active{opacity:1;pointer-events:auto;}
+.roller-panel-inner{
+  width:100%;max-height:68vh;background:#fff;
+  border-radius:var(--card-radius);
+  border:var(--card-border);
+  box-shadow:0 8px 32px rgba(6,40,16,0.07),0 2px 8px rgba(6,40,16,0.04);
+  overflow:hidden;padding:6px;
+}
+.roller-panel-inner img{
+  width:100%;max-height:calc(68vh - 12px);object-fit:contain;
+  display:block;border-radius:10px;
+}
+
+/* responsive */
+@media(max-width:768px){
+  .step-roller{flex-direction:column;min-height:auto;}
+  .roller-left{width:100%;border-right:none;border-bottom:1px solid rgba(9,73,61,0.1);padding:0 0 32px 8px;}
+  .roller-right{width:100%;padding:32px 0 0 0;min-height:260px;}
+  .roller-panel{position:relative;inset:auto;opacity:0;display:none;}
+  .roller-panel.active{opacity:1;display:flex;position:relative;}
+}
+
+/* ── SECURITY BADGES ── */
+.security-badges{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;}
+.badge{
+  display:flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,0.35);
+  border:1px solid rgba(9,73,61,0.1);
+  border-radius:var(--card-radius);padding:12px 18px;
+  font-size:14px;font-weight:600;color:var(--dark-gray);
+  transition:border-color .3s;
+}
+.badge:hover{border-color:rgba(9,73,61,0.18);}
+.badge .badge-dot{width:8px;height:8px;background:var(--sage);border-radius:50%;flex-shrink:0;}
+
+/* Certification logo row */
+.cert-logos{display:flex;gap:32px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:32px;}
+.cert-logos img{height:72px;width:auto;opacity:0.85;transition:opacity .3s;}
+.cert-logos img:hover{opacity:1;}
+
+/* ── TESTIMONIALS ── */
+.quotes-marquee{
+  margin:48px auto 0;
+  display:flex;flex-direction:column;gap:20px;
+  max-width:100%;
+}
+.quotes-row{
+  overflow:hidden;width:100%;
+  -webkit-mask-image:linear-gradient(to right,transparent 0%,black 6%,black 94%,transparent 100%);
+  mask-image:linear-gradient(to right,transparent 0%,black 6%,black 94%,transparent 100%);
+}
+.quotes-track{
+  display:flex;gap:20px;width:max-content;
+  animation:quoteScroll 80s linear infinite;
+  will-change:transform;
+}
+.quotes-row--reverse .quotes-track{animation-name:quoteScrollReverse;}
+@keyframes quoteScroll{
+  from{transform:translateX(0);}
+  to{transform:translateX(-50%);}
+}
+@keyframes quoteScrollReverse{
+  from{transform:translateX(-50%);}
+  to{transform:translateX(0);}
+}
+.quotes-row:hover .quotes-track{animation-play-state:paused;}
+.testimonial-card{
+  flex-shrink:0;
+  width:360px;height:240px;
+  background:#FCFAF5;
+  border:1px solid rgba(9,73,61,0.1);
+  border-radius:var(--card-radius);
+  padding:20px 22px;
+  box-shadow:0 10px 28px rgba(6,40,16,0.09),0 3px 8px rgba(6,40,16,0.05);
+  display:flex;flex-direction:column;gap:10px;
+}
+.testimonial-card .card-accent{display:flex;align-items:center;min-height:16px;}
+.testimonial-card .quote-mark{width:22px;height:18px;opacity:0.35;}
+.testimonial-card .quote-mark svg{width:100%;height:100%;}
+.testimonial-card .stars{display:flex;gap:2px;}
+.testimonial-card .stars svg{width:13px;height:13px;}
+.testimonial-card blockquote{
+  font-family:'Source Serif Pro',serif;font-size:14px;font-style:italic;
+  color:var(--deep-teal);line-height:1.55;margin:0;flex:1;
+  display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;
+}
+.testimonial-card .author-row{display:flex;align-items:center;gap:10px;margin-top:auto;}
+.testimonial-card .headshot{width:36px;height:36px;border-radius:50%;object-fit:cover;flex-shrink:0;}
+.testimonial-card .attribution{font-size:12px;font-weight:600;color:var(--dark-gray);line-height:1.3;}
+.testimonial-card .role{font-size:11px;font-weight:400;color:var(--medium-gray);margin-top:2px;line-height:1.3;}
+@media (prefers-reduced-motion: reduce){
+  .quotes-track{animation:none;}
+}
+.testimonials-overall{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:8px;font-size:15px;color:var(--dark-gray);}
+.testimonials-overall .big-rating{font-family:'Source Serif Pro',serif;font-size:42px;font-weight:700;color:var(--deep-teal);line-height:1;}
+.testimonials-overall .stars-large{display:flex;gap:3px;}
+.testimonials-overall .stars-large svg{width:22px;height:22px;}
+.testimonials-overall .rating-meta{font-size:14px;color:var(--medium-gray);}
+
+/* ── INTEGRATIONS TABBED GRID ── */
+.integ-tabs{
+  display:flex;gap:4px;justify-content:center;
+  margin:40px auto 0;max-width:560px;
+  background:rgba(9,73,61,0.05);
+  border-radius:12px;padding:4px;
+}
+.integ-tab{
+  flex:1;padding:10px 18px;
+  background:none;border:none;border-radius:9px;
+  font-family:'Inter',sans-serif;font-size:13px;font-weight:500;
+  color:var(--medium-gray);cursor:pointer;
+  transition:background .2s,color .2s,box-shadow .2s;
+  position:relative;overflow:hidden;white-space:nowrap;
+}
+.integ-tab:hover:not(.active){color:var(--dark-gray);}
+.integ-tab.active{
+  background:#fff;color:var(--deep-teal);font-weight:600;
+  box-shadow:0 1px 4px rgba(9,73,61,0.1);
+}
+
+/* stage + grids */
+.integ-stage{
+  position:relative;overflow:hidden;
+  min-height:248px;margin-top:32px;
+}
+.integ-grid{
+  position:absolute;inset:0;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(130px,160px));
+  justify-content:center;
+  gap:16px;
+  opacity:0;pointer-events:none;
+}
+.integ-grid.active{opacity:1;pointer-events:auto;}
+@keyframes integInRight{from{transform:translateX(56px);opacity:0;}to{transform:translateX(0);opacity:1;}}
+@keyframes integInLeft{from{transform:translateX(-56px);opacity:0;}to{transform:translateX(0);opacity:1;}}
+@keyframes integOutLeft{from{transform:translateX(0);opacity:1;}to{transform:translateX(-56px);opacity:0;}}
+@keyframes integOutRight{from{transform:translateX(0);opacity:1;}to{transform:translateX(56px);opacity:0;}}
+.integ-grid.anim-in-r{animation:integInRight .4s cubic-bezier(0.4,0,0.2,1) forwards;}
+.integ-grid.anim-in-l{animation:integInLeft .4s cubic-bezier(0.4,0,0.2,1) forwards;}
+.integ-grid.anim-out-l{animation:integOutLeft .38s cubic-bezier(0.4,0,0.2,1) forwards;}
+.integ-grid.anim-out-r{animation:integOutRight .38s cubic-bezier(0.4,0,0.2,1) forwards;}
+
+/* tile */
+.integ-tile{
+  background:rgba(255,255,255,0.35);
+  border:1px solid rgba(9,73,61,0.1);
+  backdrop-filter:var(--glass-blur);
+  -webkit-backdrop-filter:var(--glass-blur);
+  border-radius:var(--card-radius);
+  padding:22px 16px;text-align:center;
+  font-size:13px;font-weight:600;color:var(--dark-gray);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  box-shadow:0 6px 20px rgba(9,73,61,0.07),0 2px 6px rgba(9,73,61,0.04);
+}
+.integ-tile .tile-icon{height:32px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;}
+.integ-tile .tile-icon img{height:32px;width:auto;filter:grayscale(100%) opacity(0.55);transition:filter .3s;}
+.integ-tile:hover .tile-icon img{filter:grayscale(0%) opacity(1);}
+
+/* responsive */
+@media(max-width:768px){
+  .integ-tabs{flex-wrap:wrap;max-width:100%;}
+  /* On mobile the data-warehouses tab has 12 tiles (~6 rows tall), so the
+     fixed-height absolute-positioned stage used for the desktop slide animation
+     clips the bottom tiles. Drop absolute positioning here and let the active
+     grid set its own height; the desktop slide animation is dropped on mobile. */
+  .integ-stage{min-height:0;overflow:visible;}
+  .integ-grid{position:relative;inset:auto;display:none;animation:none !important;}
+  .integ-grid.active{display:grid;opacity:1;pointer-events:auto;}
+}
+
+/* ── BOTTOM CTA ── */
+.bottom-cta{
+  background:transparent;padding:96px 24px 72px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.bottom-cta h2{font-size:clamp(36px,5vw,56px);color:var(--deep-teal);margin-bottom:24px;letter-spacing:-1px;position:relative;z-index:1;}
+.bottom-cta p{font-size:16px;color:var(--dark-gray);max-width:520px;margin:0 auto 40px;line-height:1.65;position:relative;z-index:1;}
+.bottom-cta .btn-demo-lg{position:relative;z-index:1;}
+
+/* ── FOOTER (cream bg) ── */
+
+/* ── SCROLL REVEAL (spring physics) ── */
+.reveal{
+  opacity:0;transform:translateY(32px);
+  transition:opacity .75s cubic-bezier(0.25,0.1,0.25,1),
+             transform .75s cubic-bezier(0.34,1.56,0.64,1);
+}
+.reveal.visible{opacity:1;transform:translateY(0);}
+/* Stagger children */
+.reveal-stagger > *{
+  opacity:0;transform:translateY(24px);
+  transition:opacity .6s cubic-bezier(0.25,0.1,0.25,1),
+             transform .6s cubic-bezier(0.34,1.56,0.64,1);
+}
+.reveal-stagger.visible > *{opacity:1;transform:translateY(0);}
+.reveal-stagger.visible > *:nth-child(1){transition-delay:0s;}
+.reveal-stagger.visible > *:nth-child(2){transition-delay:.1s;}
+.reveal-stagger.visible > *:nth-child(3){transition-delay:.2s;}
+
+.commit-card{margin:8px 0 6px;border-radius:8px;overflow:hidden;border:1px solid rgba(9,73,61,0.12);background:linear-gradient(135deg,#0F3A2A,#1E5A3F);color:#F7F3E8;font-family:-apple-system,'Segoe UI',Inter,sans-serif;}
+.commit-hdr{padding:9px 12px;display:flex;align-items:center;gap:10px;border-bottom:1px solid rgba(255,255,255,0.1);}
+.commit-hash{font-family:'SF Mono',Menlo,monospace;font-size:10px;background:rgba(255,255,255,0.12);padding:2px 6px;border-radius:4px;color:#C9E0CD;}
+.commit-msg{font-size:11px;line-height:1.4;color:#F7F3E8;}
+.commit-msg code{font-family:'SF Mono',Menlo,monospace;font-size:10px;background:rgba(255,255,255,0.08);padding:1px 4px;border-radius:3px;color:#C9E0CD;}
+.commit-foot{padding:7px 12px;background:rgba(0,0,0,0.15);display:flex;align-items:center;justify-content:space-between;font-size:9px;}
+.commit-badge.saved{display:inline-flex;align-items:center;gap:4px;color:#C9E0CD;font-weight:600;}
+.commit-branch{font-family:'SF Mono',Menlo,monospace;color:#8EB29C;}
+
+/* ── RESPONSIVE ── */
+/* ── MOBILE HAMBURGER + MENU ── */
+
+@media(max-width:768px){
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  .hero{padding:81px 20px 40px;}
+  .metrics{grid-template-columns:1fr;gap:16px;}
+  .product-demo-chrome{padding:10px 12px;}
+  .product-demo-url{font-size:11px;padding:4px 10px;}
+  .product-demo-dots span{width:9px;height:9px;}
+  .value-prop{grid-template-columns:1fr;gap:40px;}
+  .value-prop .vp-text{order:1;}
+  .value-prop .mock-embed,.value-prop .vp-visual{order:2;}
+  .roller-left::before{display:none;}
+  .testimonial-card{width:300px;height:230px;padding:16px 18px;}
+  .quotes-track{gap:14px;}
+  
+  
+}
+@media(max-width:480px){
+  
+  :root{--card-padding:24px 20px;}
+  
+  .btn-demo,.btn-demo-lg{min-height:44px;display:inline-flex;align-items:center;justify-content:center;}
+}
+</style>
+<meta name="description" content="Zero to governed in 59 minutes. Verifiable answers. Ready for the questions you didn’t anticipate.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zenlytic">
+<meta property="og:title" content="The AI Data Analyst that onboards itself | Zenlytic">
+<meta property="og:description" content="Zero to governed in 59 minutes. Verifiable answers. Ready for the questions you didn’t anticipate.">
+<meta property="og:image" content="https://zenlytic.com/assets/images/social-card.png">
+<meta property="og:url" content="https://zenlytic.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The AI Data Analyst that onboards itself | Zenlytic">
+<meta name="twitter:description" content="Zero to governed in 59 minutes. Verifiable answers. Ready for the questions you didn’t anticipate.">
+<meta name="twitter:image" content="https://zenlytic.com/assets/images/social-card.png">
+<link rel="canonical" href="https://zenlytic.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://zenlytic.com/#organization",
+      "name": "Zenlytic",
+      "url": "https://zenlytic.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://zenlytic.com/assets/images/logos/zenlytic.png"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/zenlytic",
+        "https://github.com/Zenlytic",
+        "https://www.youtube.com/@zenlytic",
+        "https://www.gartner.com/reviews/product/zenlytic-702740253"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "hello@zenlytic.com",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Zenlytic",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "AI data analyst that delivers board-ready answers for your entire organization — not raw data.",
+      "publisher": {"@id": "https://zenlytic.com/#organization"},
+      "url": "https://zenlytic.com",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "bestRating": "5",
+        "worstRating": "1",
+        "ratingCount": "18",
+        "reviewCount": "18"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://zenlytic.com/#website",
+      "url": "https://zenlytic.com",
+      "name": "Zenlytic",
+      "publisher": {"@id": "https://zenlytic.com/#organization"}
+    }
+  ]
+}
+</script>
+<script>!function(key){if(window.reb2b)return;window.reb2b={loaded:true};var s=document.createElement("script");s.async=true;s.src="https://b2bjsstore.s3.us-west-2.amazonaws.com/b/"+key+"/"+key+".js.gz";document.getElementsByTagName("script")[0].parentNode.insertBefore(s,document.getElementsByTagName("script")[0]);}("0GOYPYHVGGOX");</script></head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MDJ28ZQS"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+
+
+<!-- ═══════════════════ NAV ═══════════════════ -->
+
+
+
+
+
+<nav class="nav" id="nav">
+  <div class="nav-left">
+    <a href="/" class="nav-logo"><img src="/assets/images/logos/zenlytic.png" alt="Zenlytic" class="nav-logo-img" width="325" height="77"></a>
+  </div>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="/product">Product</a></li>
+      <li class="nav-dropdown-wrap">
+        <a href="#">Resources</a>
+        <div class="nav-dropdown">
+          <a class="nav-dd-item" href="/case-studies/">
+            <div class="nav-dd-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-7l-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"></path></svg></div>
+            <span class="nav-dd-title">Case Studies</span>
+            <span class="nav-dd-desc">How customers ship faster decisions with Zoë.</span>
+          </a>
+          <a class="nav-dd-item" href="/switching-to-zenlytic">
+            <div class="nav-dd-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 1l4 4-4 4"></path><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><path d="M7 23l-4-4 4-4"></path><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg></div>
+            <span class="nav-dd-title">Switching to Zenlytic</span>
+            <span class="nav-dd-desc">How Zenlytic compares, why teams switch, and how to migrate.</span>
+          </a>
+          <a class="nav-dd-item" href="/blog/">
+            <div class="nav-dd-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="15" y2="12"></line><line x1="3" y1="18" x2="18" y2="18"></line></svg></div>
+            <span class="nav-dd-title">Blog</span>
+            <span class="nav-dd-desc">Product updates, deep-dives, and data insights.</span>
+          </a>
+          <a class="nav-dd-item" href="https://www.youtube.com/@zenlytic/videos" target="_blank">
+            <div class="nav-dd-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></div>
+            <span class="nav-dd-title">Knowledge Zenter</span>
+            <span class="nav-dd-desc">Video guides, walkthroughs, and tutorials.</span>
+          </a>
+          <a class="nav-dd-item" href="https://docs.zenlytic.com/" target="_blank">
+            <div class="nav-dd-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></div>
+            <span class="nav-dd-title">Docs</span>
+            <span class="nav-dd-desc">Reference guides and technical documentation.</span>
+          </a>
+          <a class="nav-dd-item" href="https://news.zenlytic.com/" target="_blank">
+            <div class="nav-dd-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></div>
+            <span class="nav-dd-title">What’s New</span>
+            <span class="nav-dd-desc">New features, releases, and product news.</span>
+          </a>
+        </div>
+      </li>
+      <li><a href="/we-believe">We Believe</a></li>
+    </ul>
+    <span class="nav-divider"></span>
+    <a href="https://app.zenlytic.com/login" class="nav-login">Log In</a>
+    <a href="https://app.zenlytic.com/signup?utm_source=zenlytic_website&amp;utm_content=nav&amp;utm_campaign=selfserve&amp;utm_medium=website" class="btn-demo">Try Zoë Free →</a>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu-header">
+    <a href="/" class="nav-logo"><img src="/assets/images/logos/zenlytic.png" alt="Zenlytic" class="nav-logo-img" width="325" height="77"></a>
+    <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+  </div>
+  <ul class="mobile-menu-links">
+    <li><a href="/product">Product</a></li>
+    <li><a href="/we-believe">We Believe</a></li>
+    <li><div class="mobile-menu-sep"></div></li>
+    <li><span class="mobile-menu-section-label">Resources</span></li>
+    <li><a href="/case-studies/">Case Studies</a></li>
+    <li><a href="/switching-to-zenlytic">Switching to Zenlytic</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="https://www.youtube.com/@zenlytic/videos" target="_blank">Knowledge Zenter</a></li>
+    <li><a href="https://docs.zenlytic.com/" target="_blank">Docs</a></li>
+    <li><a href="https://news.zenlytic.com/" target="_blank">What’s New</a></li>
+  </ul>
+  <div class="mobile-menu-actions">
+    <a href="https://app.zenlytic.com/login" class="mobile-menu-login">Log In</a>
+    <a href="https://app.zenlytic.com/signup?utm_source=zenlytic_website&amp;utm_content=nav&amp;utm_campaign=selfserve&amp;utm_medium=website" class="btn-demo">Try Zoë Free →</a>
+  </div>
+</div>
+
+
+<script src="/assets/scripts/nav.js" defer=""></script>
+
+<script>
+(function(){
+  function tagLinks(){
+    var anchors = document.querySelectorAll('a[href]');
+    for (var i = 0; i < anchors.length; i++) {
+      var a = anchors[i];
+      try {
+        var u = new URL(a.href, location.origin);
+        var isSignup = u.hostname === 'app.zenlytic.com' && u.pathname === '/signup';
+        var isBookDemo = u.pathname === '/book-a-demo' && u.origin === location.origin;
+        var isHubspot = u.hostname === 'meetings.hubspot.com';
+        if (!isSignup && !isBookDemo && !isHubspot) continue;
+        var changed = false;
+        if (!u.searchParams.has('utm_campaign')) {
+          u.searchParams.set('utm_campaign', isSignup ? 'selfserve' : 'website');
+          changed = true;
+        }
+        if (!u.searchParams.has('utm_medium')) {
+          u.searchParams.set('utm_medium', 'website');
+          changed = true;
+        }
+        if (changed) a.href = u.toString();
+      } catch (_) {}
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', tagLinks);
+  } else {
+    tagLinks();
+  }
+})();
+</script>
+
+
+
+<!-- Floating Normie/Nerd toggle (home only) -->
+<div class="nav-toggle nav-toggle--float nerd-mode" id="navBarToggle" role="switch" aria-label="Switch between Normal Person and Data Nerd views">
+  <span data-mode="normie">
+    <span class="toggle-label-full">I’m a Normal Person</span>
+    <span class="toggle-label-short">Normie</span>
+  </span>
+  <div class="toggle-switch-track" aria-hidden="true"><div class="toggle-switch-thumb"></div></div>
+  <span class="active" data-mode="nerd">
+    <span class="toggle-label-full">I’m a Data Nerd</span>
+    <span class="toggle-label-short">Data Nerd</span>
+  </span>
+</div>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section class="hero">
+  <canvas id="hero-sim" class="hero-canvas" aria-hidden="true" width="1905" height="1840" style="height: 1840px;"></canvas>
+  <div class="hero-vignette" aria-hidden="true"></div>
+  <div class="hero-content">
+    <!-- NORMAL PERSON -->
+    <div class="toggle-content normie-content">
+      <p class="hero-headline">Don’t just pull your data. <span class="accent"><em>Use it.</em></span></p>
+      <p class="hero-subhead">An AI analyst that answers the hard questions and builds the decks, memos, and Excel models to back them up.</p>
+    </div>
+
+    <!-- DATA NERD -->
+    <div class="toggle-content nerd-content active">
+      <h1 class="hero-headline">The AI Data Analyst that <span class="accent"><em>onboards itself</em></span>.</h1>
+      <p class="hero-subhead">Zero to governed in 59 minutes. Verifiable answers.<br class="hero-subhead-break"> Ready for the questions you didn’t anticipate.</p>
+    </div>
+
+    <div class="hero-ctas">
+      <a href="https://app.zenlytic.com/signup?utm_source=zenlytic_website&amp;utm_content=hero&amp;utm_campaign=selfserve&amp;utm_medium=website" class="btn-demo">Try Zoë Free →</a>
+      <a href="https://zenlytic.com/book-a-demo?utm_source=zenlytic_website&amp;utm_content=hero&amp;utm_campaign=website&amp;utm_medium=website" class="btn-ghost">Book a Demo</a>
+    </div>
+  </div>
+
+  <!-- LOGOS ABOVE THE FOLD -->
+  <div class="hero-logos">
+    <p>Trusted by data teams at enterprise scale</p>
+    
+
+<div class="logo-ticker-wrap">
+  <div class="logo-ticker" aria-hidden="true">
+    
+    <img loading="lazy" decoding="async" src="/assets/images/logos/customers/Verizon_GlowWordmark_RGB.png?v=2" alt="Verizon"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/Workday_2024_logo.png" alt="Workday"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/PNG from EPS-SBD_Yellow_Stacked.PNG" alt="Stanley Black &amp; Decker"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/J.Crew_idw4Q41_P__1.png" alt="J.Crew"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/eaton-logo-png_seeklogo-45191.png" alt="Eaton"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/Dominos_2025_Logo_CombinationMark_Vertical_Blue_RGB.png" alt="Domino's Pizza"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/Arrive_idJP44F78__0.png" alt="Arrive"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/Genesys logo.png" alt="Genesys"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/at-home-logo-b2.png" alt="At Home"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/goop-logo.png" alt="goop"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/Hg-Capital-Logo.png" alt="Hg Capital"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/Enlyte_color logo@2x_0.png" alt="Enlyte"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/2025-ad-fontes-media.png" alt="Ad Fontes Media"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/bokksu-seeklogo.png" alt="Bokksu"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/pinata.png" alt="Pinata">
+    <img loading="lazy" decoding="async" src="/assets/images/logos/customers/Verizon_GlowWordmark_RGB.png?v=2" alt="Verizon"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/Workday_2024_logo.png" alt="Workday"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/PNG from EPS-SBD_Yellow_Stacked.PNG" alt="Stanley Black &amp; Decker"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/J.Crew_idw4Q41_P__1.png" alt="J.Crew"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/eaton-logo-png_seeklogo-45191.png" alt="Eaton"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/Dominos_2025_Logo_CombinationMark_Vertical_Blue_RGB.png" alt="Domino's Pizza"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/Arrive_idJP44F78__0.png" alt="Arrive"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/Genesys logo.png" alt="Genesys"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/at-home-logo-b2.png" alt="At Home"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/goop-logo.png" alt="goop"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/Hg-Capital-Logo.png" alt="Hg Capital"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/Enlyte_color logo@2x_0.png" alt="Enlyte"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/2025-ad-fontes-media.png" alt="Ad Fontes Media"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/bokksu-seeklogo.png" alt="Bokksu"><img loading="lazy" decoding="async" src="/assets/images/logos/customers/pinata.png" alt="Pinata">
+  </div>
+</div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════ PRODUCT DEMO (overlapping cards) ═══════════════════ -->
+<section class="section section--flush">
+  <div class="inner reveal" style="text-align:center;">
+    <div class="section-label">Product</div>
+    <span class="accent-bar accent-bar--center"></span>
+    <h2 style="font-size:clamp(32px,4vw,44px);margin-bottom:16px;letter-spacing:-0.5px;">See Zoë in Action</h2>
+
+    <div class="product-demo-frame">
+      <div class="product-demo-chrome">
+        <div class="product-demo-dots"><span></span><span></span><span></span></div>
+        <div class="product-demo-url">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          app.zenlytic.com
+        </div>
+      </div>
+      <iframe class="product-demo-video" data-src="https://www.youtube-nocookie.com/embed/-Nk-o5E919c?autoplay=1&amp;mute=1&amp;controls=0&amp;start=15&amp;rel=0&amp;modestbranding=1&amp;color=white&amp;playsinline=1&amp;iv_load_policy=3" title="Zenlytic product demo" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen=""></iframe>
+    </div>
+
+    <div style="margin-top:48px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a href="https://app.zenlytic.com/signup?utm_source=zenlytic_website&amp;utm_content=inline_cta&amp;utm_campaign=selfserve&amp;utm_medium=website" class="btn-demo">Talk with Zoë Yourself →</a>
+      <a href="https://www.youtube.com/watch?v=al46_x8xp4U" class="btn-ghost" target="_blank">Watch a 2-Minute Tour</a>
+    </div>
+  </div>
+</section>
+
+<hr class="soft-divider">
+
+<!-- ═══════════════════ WE BELIEVE: ARTIFACTS ═══════════════════ -->
+<section class="section section-bg bg-rays">
+  <div class="inner">
+    <div class="value-prop reveal">
+      <div class="vp-text">
+        <div class="section-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Dashed crosshair -->
+          <line x1="32" y1="4" x2="32" y2="60" stroke="rgba(124,183,127,0.3)" stroke-width="1" stroke-dasharray="3 4"></line>
+          <line x1="4" y1="36" x2="60" y2="36" stroke="rgba(124,183,127,0.3)" stroke-width="1" stroke-dasharray="3 4"></line>
+          <!-- Main rectangle -->
+          <rect x="10" y="12" width="28" height="28" rx="2" stroke="var(--deep-teal)" stroke-width="1.5" fill="none"></rect>
+          <!-- Overlapping smaller square -->
+          <rect x="30" y="28" width="16" height="16" rx="1" stroke="var(--deep-teal)" stroke-width="1.5" fill="rgba(247,243,232,0.9)"></rect>
+          <!-- Accent dot -->
+          <circle cx="44" cy="18" r="4" fill="var(--sage)"></circle>
+        </svg></div>
+        <div class="toggle-content normie-content">
+          <p class="vp-belief"><em>We believe</em> the most impactful questions are the ones no one anticipated.</p>
+          <h3>Answers That Drive Decisions</h3>
+          <p>Zoë doesn’t give you data to interpret. She investigates your question, explains what she found, and delivers an analysis you can bring straight to your next meeting, not a chart to decipher, not a number without context. All of Zoë’s answers are live and refresh with the latest data.</p>
+        </div>
+        <div class="toggle-content nerd-content active">
+          <p class="vp-belief"><em>We believe</em> the most impactful questions are the ones no one anticipated.</p>
+          <h3>Support the decisions you didn’t plan for.</h3>
+          <p>Zoë helps your business teams make decisions, not run data pulls. She produces written analyses, visualizations, Excel models, Word reports, PowerPoint presentations. Each one is grounded in your business logic and verifiable (but not limited by your existing definitions). All of Zoë’s answers are live and refresh with the latest data.</p>
+        </div>
+        <a href="https://app.zenlytic.com/signup?utm_source=zenlytic_website&amp;utm_content=inline_cta&amp;utm_campaign=selfserve&amp;utm_medium=website" class="vp-link">See Artifacts in Action</a>
+      </div>
+      
+<div class="mock-embed grain-hover" data-mock="pptx">
+  <div class="intent-wrap">
+    <div class="intent-scroll">
+    <div class="chat-msg user-end">Build me a Q3 marketing deck for Thursday's board. Which channels should we double down on, and which should we cut?</div>
+    <div class="pptx-card">
+      <div class="pptx-hdr">
+        <div class="pptx-hdr-icon">P</div>
+        <div class="pptx-hdr-meta">
+          <div class="pptx-hdr-title">Q3-Marketing-Budget.pptx</div>
+          <div class="pptx-hdr-sub">12 slides · updated just now</div>
+        </div>
+      </div>
+      <div class="pptx-slide">
+        <div class="pptx-slide-eyebrow">Channel Allocation</div>
+        <div class="pptx-slide-title">Where Q3's $4.2M Landed</div>
+        <div class="pptx-bars">
+          <div class="pptx-bar-row"><span class="pptx-bar-lbl">Paid Search</span><div class="pptx-bar"><div class="pptx-bar-fill" style="width:86%"></div></div><span class="pptx-bar-val">$1.6M</span></div>
+          <div class="pptx-bar-row"><span class="pptx-bar-lbl">Facebook</span><div class="pptx-bar"><div class="pptx-bar-fill" style="width:66%"></div></div><span class="pptx-bar-val">$1.2M</span></div>
+          <div class="pptx-bar-row"><span class="pptx-bar-lbl">Affiliate</span><div class="pptx-bar"><div class="pptx-bar-fill" style="width:42%"></div></div><span class="pptx-bar-val">$780K</span></div>
+          <div class="pptx-bar-row"><span class="pptx-bar-lbl">TikTok</span><div class="pptx-bar"><div class="pptx-bar-fill dim" style="width:28%"></div></div><span class="pptx-bar-val">$520K</span></div>
+          <div class="pptx-bar-row"><span class="pptx-bar-lbl">Display</span><div class="pptx-bar"><div class="pptx-bar-fill dim" style="width:8%"></div></div><span class="pptx-bar-val">$148K</span></div>
+        </div>
+        <div class="pptx-slide-footnote">Sourced from billing_transactions · Q3 YTD</div>
+      </div>
+      <div class="pptx-thumbs">
+        <div class="pptx-thumb active"><span>1</span></div>
+        <div class="pptx-thumb"><span>2</span></div>
+        <div class="pptx-thumb"><span>3</span></div>
+        <div class="pptx-thumb"><span>4</span></div>
+        <div class="pptx-thumb"><span>5</span></div>
+      </div>
+    </div>
+    <div class="chat-body">Done, deck attached. Recommendation: <strong>double down on Paid Search and Facebook</strong> (67% of spend drove 82% of attributed revenue). <strong>Cut Display and TikTok</strong> (minimal return).</div>
+  </div>
+    <div class="chat-input">
+      <div class="chat-input-row">
+        <button class="chat-ic" tabindex="-1" aria-label="Mic"><svg class="chat-ic-svg" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="80" y="24" width="96" height="144" rx="48"></rect><line x1="128" y1="200" x2="128" y2="232"></line><path d="M200 128a72 72 0 0 1-144 0"></path><line x1="96" y1="232" x2="160" y2="232"></line></svg></button>
+        <textarea class="intent-textarea" rows="1" placeholder="Ask Zoë anything…"></textarea>
+        <span class="chat-model">Sonnet 4.6</span>
+        <button class="chat-send" tabindex="-1" aria-label="Send">↑</button>
+      </div>
+    </div>
+    <div class="pulse-overlay" aria-hidden="true"></div>
+    <div class="cta-overlay" aria-hidden="true">
+      <div class="cta-card">
+        <button class="cta-close" aria-label="Close">×</button>
+        <div class="cta-eyebrow">Like what you see?</div>
+        <h3>Try Zoë with your own data</h3>
+        <p>Connect your warehouse in minutes, or get a guided walkthrough from our team.</p>
+        <div class="cta-buttons">
+          <a href="https://app.zenlytic.com/signup?utm_source=zenlytic_website&amp;utm_content=mock_overlay&amp;utm_campaign=selfserve&amp;utm_medium=website" class="btn-demo">Try Zoë Free →</a>
+          <a href="https://zenlytic.com/book-a-demo?utm_source=zenlytic_website&amp;utm_content=mock_overlay&amp;utm_campaign=website&amp;utm_medium=website" class="btn-ghost">Book a Demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+
+    <!-- WE BELIEVE: TRUST (image left, text right) -->
+    <div class="value-prop reveal">
+      
+<div class="mock-embed grain-hover" data-mock="ytd">
+  <div class="intent-wrap">
+    <div class="intent-scroll">
+    <div class="chat-msg user-end">What is gross revenue and bargain rate by product type year-to-date?</div>
+    <div class="rev-card"><div class="rev-header"><div class="rev-section"><div class="rev-section-label">FIELDS</div><div class="rev-chip-grid"><span class="zl-chip dim"><span class="zl-chip-lbl">Product Type</span><svg class="zl-verified" viewBox="0 0 256 256"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.27 47 25.53a8 8 0 0 0 4.2 0c1-.26 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-35.51 73.75-56 56a12 12 0 0 1-17 0l-24-24a12 12 0 1 1 17-17L108 144.34l47.51-47.51a12 12 0 1 1 17 17Z"></path></svg><span class="chip-pop"><span class="chip-pop-badge chip-pop-badge--verified"><svg class="chip-pop-badge-icon" viewBox="0 0 256 256"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.27 47 25.53a8 8 0 0 0 4.2 0c1-.26 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-35.51 73.75-56 56a12 12 0 0 1-17 0l-24-24a12 12 0 1 1 17-17L108 144.34l47.51-47.51a12 12 0 1 1 17 17Z"></path></svg>Verified</span><span class="chip-pop-body">Verified by Data Team · 3 days ago</span></span></span><span class="zl-chip meas"><span class="zl-chip-lbl">Total Gross Revenue</span><svg class="zl-verified" viewBox="0 0 256 256"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.27 47 25.53a8 8 0 0 0 4.2 0c1-.26 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-35.51 73.75-56 56a12 12 0 0 1-17 0l-24-24a12 12 0 1 1 17-17L108 144.34l47.51-47.51a12 12 0 1 1 17 17Z"></path></svg><span class="chip-pop"><span class="chip-pop-badge chip-pop-badge--verified"><svg class="chip-pop-badge-icon" viewBox="0 0 256 256"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.27 47 25.53a8 8 0 0 0 4.2 0c1-.26 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-35.51 73.75-56 56a12 12 0 0 1-17 0l-24-24a12 12 0 1 1 17-17L108 144.34l47.51-47.51a12 12 0 1 1 17 17Z"></path></svg>Verified</span><span class="chip-pop-body">Verified by Data Team · 3 days ago</span></span></span><span class="zl-chip meas"><span class="zl-chip-lbl">Bargain Rate</span><span class="chip-pop"><button class="chip-pop-badge chip-pop-badge--promote" type="button" tabindex="-1"><svg class="chip-pop-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6l8-4z"></path></svg>Promote to Verified</button><span class="chip-pop-body">Awaiting review from Data Team.</span></span></span></div></div><div class="rev-section"><div class="rev-section-label">FILTERS</div><div class="rev-filter-row"><span class="zl-chip dim"><span class="zl-chip-lbl">Order Date</span><svg class="zl-verified" viewBox="0 0 256 256"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.27 47 25.53a8 8 0 0 0 4.2 0c1-.26 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-35.51 73.75-56 56a12 12 0 0 1-17 0l-24-24a12 12 0 1 1 17-17L108 144.34l47.51-47.51a12 12 0 1 1 17 17Z"></path></svg><span class="chip-pop"><span class="chip-pop-badge chip-pop-badge--verified"><svg class="chip-pop-badge-icon" viewBox="0 0 256 256"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.27 47 25.53a8 8 0 0 0 4.2 0c1-.26 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-35.51 73.75-56 56a12 12 0 0 1-17 0l-24-24a12 12 0 1 1 17-17L108 144.34l47.51-47.51a12 12 0 1 1 17 17Z"></path></svg>Verified</span><span class="chip-pop-body">Verified by Data Team · 3 days ago</span></span></span><span class="zl-filter-op">is</span><span class="zl-filter-val">Year to Date</span></div></div></div><table class="rev-table"><thead><tr><th class="col-dim">Product Type</th><th class="col-meas">Total Gross Revenue</th><th class="col-meas">Bargain Rate</th></tr></thead><tbody><tr><td>Face</td><td>$15.1M</td><td>60.7%</td></tr><tr><td>Eye</td><td>$7.22M</td><td>57.6%</td></tr><tr><td>Cheek</td><td>$2.32M</td><td>62.7%</td></tr></tbody></table></div>
+    <div class="chat-body">Face led with $15.1M in YTD revenue — 58% of gross across all product types.<span class="cited"><sup>1</sup><span class="cit-pop"><span class="cit-pop-title">Source</span><span class="cit-pop-row"><span class="cit-lbl">Tables</span><span class="cit-val">orders, line_items</span></span><span class="cit-pop-row"><span class="cit-lbl">Warehouse</span><span class="cit-val">Snowflake · prod</span></span><span class="cit-pop-row"><span class="cit-lbl">Refreshed</span><span class="cit-val">2 min ago</span></span></span></span></div>
+  </div>
+    <div class="chat-input">
+      <div class="chat-input-row">
+        <button class="chat-ic" tabindex="-1" aria-label="Mic"><svg class="chat-ic-svg" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="80" y="24" width="96" height="144" rx="48"></rect><line x1="128" y1="200" x2="128" y2="232"></line><path d="M200 128a72 72 0 0 1-144 0"></path><line x1="96" y1="232" x2="160" y2="232"></line></svg></button>
+        <textarea class="intent-textarea" rows="1" placeholder="Ask Zoë anything…"></textarea>
+        <span class="chat-model">Sonnet 4.6</span>
+        <button class="chat-send" tabindex="-1" aria-label="Send">↑</button>
+      </div>
+    </div>
+    <div class="pulse-overlay" aria-hidden="true"></div>
+    <div class="cta-overlay" aria-hidden="true">
+      <div class="cta-card">
+        <button class="cta-close" aria-label="Close">×</button>
+        <div class="cta-eyebrow">Like what you see?</div>
+        <h3>Try Zoë with your own data</h3>
+        <p>Connect your warehouse in minutes, or get a guided walkthrough from our team.</p>
+        <div class="cta-buttons">
+          <a href="https://app.zenlytic.com/signup?utm_source=zenlytic_website&amp;utm_content=mock_overlay&amp;utm_campaign=selfserve&amp;utm_medium=website" class="btn-demo">Try Zoë Free →</a>
+          <a href="https://zenlytic.com/book-a-demo?utm_source=zenlytic_website&amp;utm_content=mock_overlay&amp;utm_campaign=website&amp;utm_medium=website" class="btn-ghost">Book a Demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      <div class="vp-text">
+        <div class="section-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Dashed bounding box -->
+          <rect x="6" y="6" width="52" height="52" rx="2" stroke="rgba(124,183,127,0.3)" stroke-width="1" stroke-dasharray="3 4" fill="none"></rect>
+          <!-- Circle -->
+          <circle cx="22" cy="20" r="10" stroke="var(--deep-teal)" stroke-width="1.5" fill="none"></circle>
+          <!-- Small filled square -->
+          <rect x="16" y="36" width="12" height="12" rx="1" stroke="var(--deep-teal)" stroke-width="1.5" fill="none"></rect>
+          <!-- Triangle -->
+          <polygon points="40,38 52,56 28,56" stroke="var(--deep-teal)" stroke-width="1.5" fill="none" stroke-linejoin="round"></polygon>
+          <!-- Accent dot -->
+          <circle cx="38" cy="16" r="4" fill="var(--sage)"></circle>
+        </svg></div>
+        <div class="toggle-content normie-content">
+          <p class="vp-belief"><em>We believe</em> if you don’t know where the number came from, you won’t trust it. If you don’t trust it, you won’t use it.</p>
+          <h3>Every Answer Shows Its Work</h3>
+          <p>Zoë cites her sources, shows her work in business terms (not just SQL), and validates every result against your existing business logic. You always know how Zoë got to her answers.</p>
+        </div>
+        <div class="toggle-content nerd-content active">
+          <p class="vp-belief"><em>We believe</em> a number that can’t be verified, won’t be used. Trust starts with understanding.</p>
+          <h3>Every Answer. Verifiable without knowing SQL.</h3>
+          <p>Every figure Zoë returns carries its source tables, filters, and metrics in a deterministic visual representation business users can understand. Answers validate against your governed semantic layer before they render. Hover any number for lineage; open any query for a full explanation.</p>
+        </div>
+        <a href="https://app.zenlytic.com/signup?utm_source=zenlytic_website&amp;utm_content=inline_cta&amp;utm_campaign=selfserve&amp;utm_medium=website" class="vp-link">Explore Trusted Answers</a>
+      </div>
+    </div>
+
+    <!-- WE BELIEVE: SETUP -->
+    <div class="value-prop reveal">
+      <div class="vp-text">
+        <div class="section-icon"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Converging lines -->
+          <line x1="6" y1="16" x2="40" y2="16" stroke="rgba(124,183,127,0.3)" stroke-width="1"></line>
+          <line x1="6" y1="28" x2="48" y2="28" stroke="rgba(124,183,127,0.3)" stroke-width="1"></line>
+          <line x1="6" y1="40" x2="36" y2="40" stroke="rgba(124,183,127,0.3)" stroke-width="1"></line>
+          <!-- Diamond -->
+          <polygon points="42,32 52,42 42,52 32,42" stroke="var(--deep-teal)" stroke-width="1.5" fill="none" stroke-linejoin="round"></polygon>
+          <!-- Small circle -->
+          <circle cx="18" cy="50" r="7" stroke="var(--deep-teal)" stroke-width="1.5" fill="none"></circle>
+          <!-- Accent dot -->
+          <circle cx="42" cy="14" r="4" fill="var(--sage)"></circle>
+        </svg></div>
+        <div class="toggle-content normie-content">
+          <p class="vp-belief"><em>We believe</em> the business already knows what to ask. The best data teams make sure they can.</p>
+          <h3>Live in Minutes. Reuse Your Existing Logic.</h3>
+          <p>Connect your warehouse. Zoë learns your business logic through simple conversations. No spaces to configure, no semantic layer to set up from scratch. You stop waiting months for setup, and start making decisions with your data.</p>
+        </div>
+        <div class="toggle-content nerd-content active">
+          <p class="vp-belief"><em>We believe</em> a semantic layer should feel like talking to a smart human, not months of brittle configuration.</p>
+          <h3>Zoë onboards herself and governs all her context in Git.</h3>
+          <p>Point Zoë at your warehouse and she reads your schema, your query history, and existing semantic definitions. The context layer lives in Git; branch it, review it in a pull request, promote it like any other change. You get an org-wide view of every question asked, every metric used, and every gap Zoë flags, turning usage into a live signal for what the business actually needs. No duplicated context. No new ceremony.</p>
+        </div>
+        <a href="https://app.zenlytic.com/signup?utm_source=zenlytic_website&amp;utm_content=inline_cta&amp;utm_campaign=selfserve&amp;utm_medium=website" class="vp-link">See How Zoë Sets Herself Up</a>
+      </div>
+      
+<div class="mock-embed grain-hover" data-mock="setup">
+  <div class="intent-wrap">
+    <div class="intent-scroll">
+    <div class="chat-msg user-end">Why is our net revenue different from what finance shows on the board deck?</div>
+    <div class="model-diff">
+      <div class="mc-hdr">
+        <span class="mc-title">Updated definition · Net Revenue</span>
+        <span class="mc-pill"><span class="mc-pill-dot"></span>Shared model · applied for your whole team</span>
+      </div>
+      <div class="mc-body">
+        <div class="mc-row removed">
+          <span class="mc-lbl">Before</span>
+          <span class="mc-val">Revenue − Discounts − Refunds</span>
+        </div>
+        <div class="mc-row added">
+          <span class="mc-lbl">After</span>
+          <span class="mc-val">Revenue − Discounts</span>
+        </div>
+      </div>
+    </div>
+    <div class="chat-body">Your net revenue definition was subtracting refunds twice. I fixed it in your shared model, Q3 net revenue is <strong>$18.4M</strong>, matching finance's number.</div>
+  </div>
+    <div class="chat-input">
+      <div class="chat-input-row">
+        <button class="chat-ic" tabindex="-1" aria-label="Mic"><svg class="chat-ic-svg" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="80" y="24" width="96" height="144" rx="48"></rect><line x1="128" y1="200" x2="128" y2="232"></line><path d="M200 128a72 72 0 0 1-144 0"></path><line x1="96" y1="232" x2="160" y2="232"></line></svg></button>
+        <textarea class="intent-textarea" rows="1" placeholder="Ask Zoë anything…"></textarea>
+        <span class="chat-model">Sonnet 4.6</span>
+        <button class="chat-send" tabindex="-1" aria-label="Send">↑</button>
+      </div>
+    </div>
+    <div class="pulse-overlay" aria-hidden="true"></div>
+    <div class="cta-overlay" aria-hidden="true">
+      <div class="cta-card">
+        <button class="cta-close" aria-label="Close">×</button>
+        <div class="cta-eyebrow">Like what you see?</div>
+        <h3>Try Zoë with your own data</h3>
+        <p>Connect your warehouse in minutes, or get a guided walkthrough from our team.</p>
+        <div class="cta-buttons">
+          <a href="https://app.zenlytic.com/signup?utm_source=zenlytic_website&amp;utm_content=mock_overlay&amp;utm_campaign=selfserve&amp;utm_medium=website" class="btn-demo">Try Zoë Free →</a>
+          <a href="https://zenlytic.com/book-a-demo?utm_source=zenlytic_website&amp;utm_content=mock_overlay&amp;utm_campaign=website&amp;utm_medium=website" class="btn-ghost">Book a Demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ METRICS ═══════════════════ -->
+<section class="section section-bg bg-constellation">
+  <div class="inner">
+    <div class="centered-text reveal">
+      <div class="section-label">By the Numbers</div>
+      <span class="accent-bar accent-bar--center"></span>
+      <h2>Measured Impact, from Day One</h2>
+      <p>What teams see after connecting Zoë to their warehouse.</p>
+    </div>
+    <div class="metrics reveal-stagger">
+      <div class="glass-card metric-card grain-card">
+        <span class="metric-corner metric-corner-tl" aria-hidden="true"></span>
+        <span class="metric-corner metric-corner-br" aria-hidden="true"></span>
+        <span class="metric-diamond" aria-hidden="true"></span>
+        <div class="metric-eyebrow">Setup</div>
+        <h3><span class="counter">&lt;1hr</span></h3>
+        <p class="toggle-content normie-content">From connected warehouse to first real answer</p>
+        <p class="toggle-content nerd-content active">From warehouse connect to first validated answer</p>
+      </div>
+      <div class="glass-card metric-card grain-card">
+        <span class="metric-corner metric-corner-tl" aria-hidden="true"></span>
+        <span class="metric-corner metric-corner-br" aria-hidden="true"></span>
+        <span class="metric-diamond" aria-hidden="true"></span>
+        <div class="metric-eyebrow">Velocity</div>
+        <h3><span class="counter">10x</span></h3>
+        <p class="toggle-content normie-content">Faster to business decisions than text-to-SQL products</p>
+        <p class="toggle-content nerd-content active">Reduction in ad-hoc SQL tickets hitting your data team</p>
+      </div>
+      <div class="glass-card metric-card grain-card">
+        <span class="metric-corner metric-corner-tl" aria-hidden="true"></span>
+        <span class="metric-corner metric-corner-br" aria-hidden="true"></span>
+        <span class="metric-diamond" aria-hidden="true"></span>
+        <div class="metric-eyebrow">Scale</div>
+        <h3><span class="counter">100’s</span></h3>
+        <p class="toggle-content normie-content">Of hours saved per week across your organization</p>
+        <p class="toggle-content nerd-content active">Of self-served queries per week, audited and reproducible</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="soft-divider">
+
+<!-- ═══════════════════ HOW IT WORKS ═══════════════════ -->
+<div class="roller-scroll-wrap">
+<section class="section section-bg bg-rays">
+  <div class="inner">
+    <div class="centered-text reveal">
+      <div class="section-label">How It Works</div>
+      <span class="accent-bar accent-bar--center"></span>
+      <div class="toggle-content normie-content">
+        <h2>Live in Under an Hour</h2>
+        <p>From connection to clarity in under an hour. Your data team breathes easier. Your business team moves faster.</p>
+      </div>
+      <div class="toggle-content nerd-content active">
+        <h2>From Warehouse to Governed Answers in Under an Hour</h2>
+        <p>Connect your warehouse, ask Zoë to build her context layer, govern in Git. Your team stops writing one-off SQL for every ad-hoc question and starts doing the work that compounds.</p>
+      </div>
+    </div>
+  </div>
+  <div class="step-roller reveal">
+      <!-- LEFT: step list -->
+      <div class="roller-left">
+        <div class="roller-step active" data-step="0">
+          <div class="roller-step-num">Step 1</div>
+          <div class="toggle-content normie-content">
+            <h3>Connect Your Data</h3>
+            <p class="roller-step-desc">Point Zoë at your data warehouse and select the tables you want her to focus on.</p>
+          </div>
+          <div class="toggle-content nerd-content active">
+            <h3>Connect Your Warehouse</h3>
+            <p class="roller-step-desc">Point Zoë at Snowflake, BigQuery, Databricks, or Postgres. She reads your schema and query history automatically.</p>
+          </div>
+        </div>
+        <div class="roller-step" data-step="1">
+          <div class="roller-step-num">Step 2</div>
+          <div class="toggle-content normie-content">
+            <h3>Ask Your First Question</h3>
+            <p class="roller-step-desc">Type a question in plain English. Zoë writes the query and returns an answer with citations.</p>
+          </div>
+          <div class="toggle-content nerd-content active">
+            <h3>Ask Your First Question</h3>
+            <p class="roller-step-desc">Type a question in plain English. Zoë writes the query and returns an answer with citations. Correct her if she got it wrong, and she can update herself to get it right next time.</p>
+          </div>
+        </div>
+        <div class="roller-step" data-step="2">
+          <div class="roller-step-num">Step 3</div>
+          <div class="toggle-content normie-content">
+            <h3>Decisions in Minutes, Not Weeks</h3>
+            <p class="roller-step-desc">Zoë handles the ad hoc questions while your data team focuses on high-impact work.</p>
+          </div>
+          <div class="toggle-content nerd-content active">
+            <h3>Compound Your Value</h3>
+            <p class="roller-step-desc">Business users ask questions, Zoë answers them. You have full tools to monitor Zoë’s answers and improve her context to better serve the business. Instead of throw away questions, you build enduring value.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: content panels -->
+      <div class="roller-right">
+        <div class="roller-panel active" data-panel="0">
+          <div class="roller-panel-inner">
+            <img loading="lazy" decoding="async" src="/assets/images/product-shots/step1-warehouse-simplified.svg" alt="Warehouse selector UI">
+          </div>
+        </div>
+        <div class="roller-panel" data-panel="1">
+          <div class="roller-panel-inner">
+            <img loading="lazy" decoding="async" src="/assets/images/product-shots/step2-zoe-simplified.svg" alt="Zoë answering a question">
+          </div>
+        </div>
+        <div class="roller-panel" data-panel="2">
+          <div class="roller-panel-inner">
+            <img loading="lazy" decoding="async" src="/assets/images/product-shots/step3-powerpoint.svg" alt="PowerPoint artifact generated by Zoë">
+          </div>
+        </div>
+      </div>
+  </div>
+</section>
+</div><!-- /.roller-scroll-wrap -->
+
+<hr class="soft-divider">
+
+<!-- ═══════════════════ TESTIMONIALS ═══════════════════ -->
+<section class="section section-bg bg-constellation">
+  <div class="inner">
+    <div class="centered-text reveal">
+      <div class="section-label">What Leaders Say</div>
+      <span class="accent-bar accent-bar--center"></span>
+      <h2>Trusted by the Best Enterprises</h2>
+    </div>
+    <div class="testimonials-overall">
+      <span class="big-rating">5.0</span>
+      <div>
+        <div class="stars-large">
+          <svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg>
+          <svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg>
+          <svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg>
+          <svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg>
+          <svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg>
+        </div>
+        <div class="rating-meta">on Gartner Peer Insights</div>
+      </div>
+    </div>
+    <div class="quotes-marquee reveal">
+      <div class="quotes-row">
+        <div class="quotes-track" data-quote-track="">
+          <div class="testimonial-card">
+            <div class="card-accent"><span class="quote-mark"><svg viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 20C0 12 4 4 16 0l2 3C10 6 8 12 8 16h8v16H0V20z" fill="var(--sage)"></path><path d="M24 20C24 12 28 4 40 0l-2 3c-6 3-8 9-8 13h8v16H24V20z" fill="var(--sage)" stroke="var(--sage)" stroke-width="0.5" stroke-dasharray="2 2"></path></svg></span></div>
+            <blockquote>We’ve tried every AI-powered platform out there, but our self-serve users still asked us to verify everything. Zenlytic solves this. Once users understand the results, they trust them.</blockquote>
+            <div class="author-row"><img loading="lazy" decoding="async" src="/assets/images/testimonials/amanda-yan.png" alt="Amanda Yan" class="headshot"><div><div class="attribution">Amanda Yan</div><div class="role">Head of Data, J.Crew and Madewell</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Exceptional end-to-end — from a collaborative POC through a smooth onboarding, to consistently outstanding ongoing support. The team is responsive and truly invested in our success.</blockquote>
+            <div class="author-row"><div><div class="attribution">Director of Data and Analytics</div><div class="role">Retail · 1B–10B USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Among the tools we’ve evaluated and tested, Zenlytic offers our data analysts and users the best analytics experience to generate the insights they need.</blockquote>
+            <div class="author-row"><div><div class="attribution">Enterprise Architect</div><div class="role">Telecommunications · 10B+ USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Easy to get started with and quick to roll out across key teams. Training was easy and the team got it quickly. We replaced our Mode dashboards almost immediately.</blockquote>
+            <div class="author-row"><div><div class="attribution">Chief Operating Officer</div><div class="role">Retail · &lt;50M USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><span class="quote-mark"><svg viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 20C0 12 4 4 16 0l2 3C10 6 8 12 8 16h8v16H0V20z" fill="var(--sage)"></path><path d="M24 20C24 12 28 4 40 0l-2 3c-6 3-8 9-8 13h8v16H24V20z" fill="var(--sage)" stroke="var(--sage)" stroke-width="0.5" stroke-dasharray="2 2"></path></svg></span></div>
+            <blockquote>If you handle a lot of data and are constantly changing how you analyze it, Zenlytic is a perfect tool. We’re super happy and I’d recommend it wholeheartedly.</blockquote>
+            <div class="author-row"><img loading="lazy" decoding="async" src="/assets/images/testimonials/vanessa-otero.jpeg" alt="Vanessa Otero" class="headshot"><div><div class="attribution">Vanessa Otero</div><div class="role">Founder and CEO, Ad Fontes Media</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Our experience with Zenlytic, pre-sales, and implementation has been exceptional. They make it easy to understand the product and set it up for success.</blockquote>
+            <div class="author-row"><div><div class="attribution">VP, IT</div><div class="role">Retail · 50M–1B USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>The user end of the product is phenomenal, definitely end-user focused. Zenlytic set a standard for transformative AI and helps deliver results.</blockquote>
+            <div class="author-row"><div><div class="attribution">Data Analyst</div><div class="role">Manufacturing · 10B+ USD · via Gartner</div></div></div>
+          </div>
+        
+          <div class="testimonial-card">
+            <div class="card-accent"><span class="quote-mark"><svg viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 20C0 12 4 4 16 0l2 3C10 6 8 12 8 16h8v16H0V20z" fill="var(--sage)"></path><path d="M24 20C24 12 28 4 40 0l-2 3c-6 3-8 9-8 13h8v16H24V20z" fill="var(--sage)" stroke="var(--sage)" stroke-width="0.5" stroke-dasharray="2 2"></path></svg></span></div>
+            <blockquote>We’ve tried every AI-powered platform out there, but our self-serve users still asked us to verify everything. Zenlytic solves this. Once users understand the results, they trust them.</blockquote>
+            <div class="author-row"><img loading="lazy" decoding="async" src="/assets/images/testimonials/amanda-yan.png" alt="Amanda Yan" class="headshot"><div><div class="attribution">Amanda Yan</div><div class="role">Head of Data, J.Crew and Madewell</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Exceptional end-to-end — from a collaborative POC through a smooth onboarding, to consistently outstanding ongoing support. The team is responsive and truly invested in our success.</blockquote>
+            <div class="author-row"><div><div class="attribution">Director of Data and Analytics</div><div class="role">Retail · 1B–10B USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Among the tools we’ve evaluated and tested, Zenlytic offers our data analysts and users the best analytics experience to generate the insights they need.</blockquote>
+            <div class="author-row"><div><div class="attribution">Enterprise Architect</div><div class="role">Telecommunications · 10B+ USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Easy to get started with and quick to roll out across key teams. Training was easy and the team got it quickly. We replaced our Mode dashboards almost immediately.</blockquote>
+            <div class="author-row"><div><div class="attribution">Chief Operating Officer</div><div class="role">Retail · &lt;50M USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><span class="quote-mark"><svg viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 20C0 12 4 4 16 0l2 3C10 6 8 12 8 16h8v16H0V20z" fill="var(--sage)"></path><path d="M24 20C24 12 28 4 40 0l-2 3c-6 3-8 9-8 13h8v16H24V20z" fill="var(--sage)" stroke="var(--sage)" stroke-width="0.5" stroke-dasharray="2 2"></path></svg></span></div>
+            <blockquote>If you handle a lot of data and are constantly changing how you analyze it, Zenlytic is a perfect tool. We’re super happy and I’d recommend it wholeheartedly.</blockquote>
+            <div class="author-row"><img loading="lazy" decoding="async" src="/assets/images/testimonials/vanessa-otero.jpeg" alt="Vanessa Otero" class="headshot"><div><div class="attribution">Vanessa Otero</div><div class="role">Founder and CEO, Ad Fontes Media</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Our experience with Zenlytic, pre-sales, and implementation has been exceptional. They make it easy to understand the product and set it up for success.</blockquote>
+            <div class="author-row"><div><div class="attribution">VP, IT</div><div class="role">Retail · 50M–1B USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>The user end of the product is phenomenal, definitely end-user focused. Zenlytic set a standard for transformative AI and helps deliver results.</blockquote>
+            <div class="author-row"><div><div class="attribution">Data Analyst</div><div class="role">Manufacturing · 10B+ USD · via Gartner</div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="quotes-row quotes-row--reverse">
+        <div class="quotes-track" data-quote-track="">
+          <div class="testimonial-card">
+            <div class="card-accent"><span class="quote-mark"><svg viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 20C0 12 4 4 16 0l2 3C10 6 8 12 8 16h8v16H0V20z" fill="var(--sage)"></path><path d="M24 20C24 12 28 4 40 0l-2 3c-6 3-8 9-8 13h8v16H24V20z" fill="var(--sage)" stroke="var(--sage)" stroke-width="0.5" stroke-dasharray="2 2"></path></svg></span></div>
+            <blockquote>BI adoption stalls because tools are built for data people. Zenlytic is different. It lets my marketing and ops teams ask questions the way they actually think — no analyst required.</blockquote>
+            <div class="author-row"><img loading="lazy" decoding="async" src="/assets/images/testimonials/tyler-knapp.jpeg" alt="Tyler Knapp" class="headshot"><div><div class="attribution">Tyler Knapp</div><div class="role">SVP Tech Strategy &amp; Analytics, J.Crew</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Gamechanger. An AI agent interacting with our most essential data, dramatically reducing time to service requests — impactful insights in minutes, not hours.</blockquote>
+            <div class="author-row"><div><div class="attribution">Director of Human Resources</div><div class="role">Software · 1B–10B USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>The tool is amazing and a great first step for starting with AI. Makes our work much easier and faster by eliminating bottlenecks.</blockquote>
+            <div class="author-row"><div><div class="attribution">Data and Analytics Manager</div><div class="role">Consumer Goods · 50M–1B USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><span class="quote-mark"><svg viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 20C0 12 4 4 16 0l2 3C10 6 8 12 8 16h8v16H0V20z" fill="var(--sage)"></path><path d="M24 20C24 12 28 4 40 0l-2 3c-6 3-8 9-8 13h8v16H24V20z" fill="var(--sage)" stroke="var(--sage)" stroke-width="0.5" stroke-dasharray="2 2"></path></svg></span></div>
+            <blockquote>A dozen tools could tell us our sales last week. But only Zenlytic can answer the questions dashboards can’t — the high-impact ones you can’t ask in traditional data platforms.</blockquote>
+            <div class="author-row"><img loading="lazy" decoding="async" src="/assets/images/testimonials/matt-griffiths.png" alt="Matt Griffiths" class="headshot"><div><div class="attribution">Matt Griffiths</div><div class="role">CTO, Stanley Black &amp; Decker</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Zenlytic has met and exceeded our expectations since we first started using it. The team’s service in responding to questions and adding features has consistently been exceptional.</blockquote>
+            <div class="author-row"><div><div class="attribution">Chief Executive Officer</div><div class="role">Media · &lt;50M USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Very simple, straightforward setup. The team was exceptional through testing. The product itself is easy to use and navigate.</blockquote>
+            <div class="author-row"><div><div class="attribution">Data and Analytics Manager</div><div class="role">Software · 1B–10B USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Zenlytic really delivers great service and partners with us on all business challenges.</blockquote>
+            <div class="author-row"><div><div class="attribution">Finance Manager</div><div class="role">Manufacturing · 10B+ USD · via Gartner</div></div></div>
+          </div>
+        
+          <div class="testimonial-card">
+            <div class="card-accent"><span class="quote-mark"><svg viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 20C0 12 4 4 16 0l2 3C10 6 8 12 8 16h8v16H0V20z" fill="var(--sage)"></path><path d="M24 20C24 12 28 4 40 0l-2 3c-6 3-8 9-8 13h8v16H24V20z" fill="var(--sage)" stroke="var(--sage)" stroke-width="0.5" stroke-dasharray="2 2"></path></svg></span></div>
+            <blockquote>BI adoption stalls because tools are built for data people. Zenlytic is different. It lets my marketing and ops teams ask questions the way they actually think — no analyst required.</blockquote>
+            <div class="author-row"><img loading="lazy" decoding="async" src="/assets/images/testimonials/tyler-knapp.jpeg" alt="Tyler Knapp" class="headshot"><div><div class="attribution">Tyler Knapp</div><div class="role">SVP Tech Strategy &amp; Analytics, J.Crew</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Gamechanger. An AI agent interacting with our most essential data, dramatically reducing time to service requests — impactful insights in minutes, not hours.</blockquote>
+            <div class="author-row"><div><div class="attribution">Director of Human Resources</div><div class="role">Software · 1B–10B USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>The tool is amazing and a great first step for starting with AI. Makes our work much easier and faster by eliminating bottlenecks.</blockquote>
+            <div class="author-row"><div><div class="attribution">Data and Analytics Manager</div><div class="role">Consumer Goods · 50M–1B USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><span class="quote-mark"><svg viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 20C0 12 4 4 16 0l2 3C10 6 8 12 8 16h8v16H0V20z" fill="var(--sage)"></path><path d="M24 20C24 12 28 4 40 0l-2 3c-6 3-8 9-8 13h8v16H24V20z" fill="var(--sage)" stroke="var(--sage)" stroke-width="0.5" stroke-dasharray="2 2"></path></svg></span></div>
+            <blockquote>A dozen tools could tell us our sales last week. But only Zenlytic can answer the questions dashboards can’t — the high-impact ones you can’t ask in traditional data platforms.</blockquote>
+            <div class="author-row"><img loading="lazy" decoding="async" src="/assets/images/testimonials/matt-griffiths.png" alt="Matt Griffiths" class="headshot"><div><div class="attribution">Matt Griffiths</div><div class="role">CTO, Stanley Black &amp; Decker</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Zenlytic has met and exceeded our expectations since we first started using it. The team’s service in responding to questions and adding features has consistently been exceptional.</blockquote>
+            <div class="author-row"><div><div class="attribution">Chief Executive Officer</div><div class="role">Media · &lt;50M USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Very simple, straightforward setup. The team was exceptional through testing. The product itself is easy to use and navigate.</blockquote>
+            <div class="author-row"><div><div class="attribution">Data and Analytics Manager</div><div class="role">Software · 1B–10B USD · via Gartner</div></div></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="card-accent"><div class="stars"><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg><svg viewBox="0 0 24 24" fill="#F5A623"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01z"></path></svg></div></div>
+            <blockquote>Zenlytic really delivers great service and partners with us on all business challenges.</blockquote>
+            <div class="author-row"><div><div class="attribution">Finance Manager</div><div class="role">Manufacturing · 10B+ USD · via Gartner</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal" style="text-align:center;margin-top:48px;">
+      <a href="https://www.gartner.com/reviews/product/zenlytic-702740253" class="btn-demo" target="_blank">Read Reviews on Gartner Peer Insights →</a>
+    </div>
+  </div>
+</section>
+
+<hr class="soft-divider">
+
+<!-- ═══════════════════ INTEGRATIONS ═══════════════════ -->
+<section class="section section-bg bg-rays">
+  <div class="inner">
+    <div class="centered-text reveal">
+      <div class="section-label">Integrations</div>
+      <span class="accent-bar accent-bar--center"></span>
+      <h2>Works With What You Have.</h2>
+      <p>Connects to the tools your team already lives in. No disruption, just a seamless layer of intelligence.</p>
+    </div>
+
+    <!-- Tab bar -->
+    <div class="integ-tabs reveal">
+      <button class="integ-tab active" data-itab="0">Data Warehouses</button>
+      <button class="integ-tab" data-itab="1">Semantic Layer</button>
+      <button class="integ-tab" data-itab="2">Team Access</button>
+    </div>
+
+    <!-- Grids -->
+    <div class="integ-stage reveal">
+
+      <!-- 0: Data Warehouses -->
+      <div class="integ-grid active" data-igrid="0">
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/snowflake.svg" alt="Snowflake"></div>Snowflake</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/bigquery.svg" alt="BigQuery"></div>BigQuery</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/redshift.svg" alt="Redshift"></div>Redshift</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/databricks.svg" alt="Databricks"></div>Databricks</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/athena.svg" alt="Athena"></div>Athena</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/synapse.svg" alt="Azure Synapse"></div>Azure Synapse</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/trino.svg" alt="Trino"></div>Trino</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/postgres.svg" alt="Postgres"></div>Postgres</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/mysql.svg" alt="MySQL"></div>MySQL</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/sql-server.svg" alt="SQL Server"></div>SQL Server</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/motherduck.svg" alt="MotherDuck"></div>MotherDuck</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/druid.svg" alt="Druid"></div>Druid</div>
+      </div>
+
+      <!-- 1: Semantic Layer -->
+      <div class="integ-grid" data-igrid="1">
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/dbt.svg" alt="dbt"></div>dbt</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/looker.svg" alt="Looker"></div>Looker</div>
+      </div>
+
+      <!-- 2: Team Access -->
+      <div class="integ-grid" data-igrid="2">
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/slack.svg" alt="Slack"></div>Slack</div>
+        <div class="integ-tile"><div class="tile-icon"><img loading="lazy" decoding="async" src="/assets/images/logos/integrations/teams.svg" alt="Teams"></div>Teams</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr class="soft-divider">
+
+<!-- ═══════════════════ TRUSTED BY ENTERPRISE ═══════════════════ -->
+<section class="section section-bg bg-none">
+  <div class="inner reveal" style="text-align:center;">
+    <div class="section-label">Security</div>
+    <span class="accent-bar accent-bar--center"></span>
+    <h2>Enterprise Grade Security</h2>
+    <p style="font-size:16px;color:var(--dark-gray);max-width:620px;margin:0 auto 32px;line-height:1.6;">SOC 2 Type II certified. Role-based access means every user sees exactly what they should. Business teams get freedom. Data teams keep control.</p>
+    <div class="cert-logos">
+      <img loading="lazy" decoding="async" src="/assets/images/logos/security/logo-AICPA-SOC.svg" alt="SOC 2 Type II Certified">
+      <img loading="lazy" decoding="async" src="/assets/images/logos/security/logo-gdpr.svg" alt="GDPR Compliant">
+      <img loading="lazy" decoding="async" src="/assets/images/logos/security/logo-hipaa.svg" alt="HIPAA Compliant" style="filter:brightness(0) saturate(100%) invert(12%) sepia(20%) saturate(1500%) hue-rotate(180deg);">
+    </div>
+    <div class="security-badges" style="margin-top:0;">
+      <div class="badge">SOC 2 Type II</div>
+      <div class="badge">SSO / SAML</div>
+      <div class="badge">Role-Based Access</div>
+      <div class="badge">Agent-level Permissions</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ BOTTOM CTA ═══════════════════ -->
+<section class="bottom-cta section-bg bg-constellation">
+  <h2>Your team has questions.<br>Zoë has answers.</h2>
+  <p class="toggle-content normie-content">Zoë is the analytics agent who sets herself up and gets your whole team to actions, not just data pulls. See for yourself.</p>
+  <p class="toggle-content nerd-content active">Zoë ships with a context layer you can audit, a workflow that matches your engineering practices, and answers you can inspect end-to-end. See Zoë in action.</p>
+  <a href="https://app.zenlytic.com/signup?utm_source=zenlytic_website&amp;utm_content=bottom_cta&amp;utm_campaign=selfserve&amp;utm_medium=website" class="btn-demo-lg">Ask Your First Question →</a>
+</section>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="footer-brand-name">Zenlytic</span>
+      <p>Deliver actions, not data. The AI analytics platform that delivers board-ready answers with an agent that sets herself up.</p>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/company/zenlytic/about/" target="_blank" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+        </a>
+        <a href="https://github.com/Zenlytic/metrics_layer" target="_blank" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>
+        </a>
+        <a href="https://www.youtube.com/@zenlytic/videos" target="_blank" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+        </a>
+      </div>
+      <div class="footer-contact">
+        Questions? <a href="mailto:hello@zenlytic.com">hello@zenlytic.com</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Product</h5>
+      <a href="/product">Product</a>
+      <a href="/we-believe">We Believe</a>
+      <a href="/manifesto">Manifesto</a>
+      <a href="/compare">Compare</a>
+      <a href="/blog/">Blog</a>
+    </div>
+    <div class="footer-col">
+      <h5>Resources</h5>
+      <a href="https://docs.zenlytic.com/" target="_blank">Documentation</a>
+      <a href="/case-studies/">Case Studies</a>
+      <a href="https://support.zenlytic.com/" target="_blank">Support</a>
+      <a href="https://news.zenlytic.com/" target="_blank">What’s New</a>
+      <a href="https://www.youtube.com/@zenlytic/videos" target="_blank">Knowledge Zenter</a>
+      <a href="/sitemap">Sitemap</a>
+    </div>
+    <div class="footer-col">
+      <h5>Legal</h5>
+      <a href="/privacy-policy">Privacy Policy</a>
+      <a href="https://docs.zenlytic.com/legal-and-support/legal/terms-of-service-agreement" target="_blank">Terms of Service</a>
+      <a href="#" onclick="if(window.openCookieSettings){window.openCookieSettings();}return false;">Cookie preferences</a>
+      <a href="#" onclick="if(window.doNotSellOrShare){window.doNotSellOrShare();}return false;">Do Not Sell or Share My Personal Information</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Ex Quanta, Inc. All rights reserved.</span>
+  </div>
+</footer>
+
+
+
+
+<script>
+
+// Nav ref + scroll state
+
+// Toggle (synced between hero and nav bar)
+const heroToggle = document.getElementById('navToggle');
+const navBarToggle = document.getElementById('navBarToggle');
+const allToggles = [heroToggle, navBarToggle].filter(Boolean);
+
+function setMode(mode) {
+  allToggles.forEach(toggle => {
+    toggle.querySelectorAll('span[data-mode]').forEach(s => {
+      s.classList.toggle('active', s.dataset.mode === mode);
+    });
+    toggle.classList.toggle('nerd-mode', mode === 'nerd');
+    // Pop animation
+    toggle.classList.remove('popping');
+    void toggle.offsetWidth;
+    toggle.classList.add('popping');
+  });
+  document.querySelectorAll('.toggle-content').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.' + mode + '-content').forEach(el => el.classList.add('active'));
+}
+
+allToggles.forEach(toggle => {
+  toggle.addEventListener('click', () => {
+    const other = toggle.querySelector('span[data-mode]:not(.active)');
+    if (other) setMode(other.dataset.mode);
+  });
+});
+
+// Duplicate testimonial cards in each marquee track for seamless loop
+document.querySelectorAll('[data-quote-track]').forEach(track => {
+  track.innerHTML += track.innerHTML;
+});
+
+// Scroll reveal with stagger
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => observer.observe(el));
+
+// Metric count-up animation + accent line reveal
+function animateCounters() {
+  document.querySelectorAll('.counter').forEach(el => {
+    el.style.transition = 'transform 0.6s cubic-bezier(0.34,1.56,0.64,1)';
+    el.style.display = 'inline-block';
+  });
+  document.querySelectorAll('.metric-card').forEach((card, i) => {
+    setTimeout(() => card.classList.add('accent-visible'), 200 + i * 150);
+  });
+}
+const metricObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      animateCounters();
+      metricObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.5 });
+const metricsEl = document.querySelector('.metrics');
+if (metricsEl) metricObserver.observe(metricsEl);
+
+// ── Step Roller (scroll-driven) ──
+(function() {
+  var steps = document.querySelectorAll('.roller-step');
+  var panels = document.querySelectorAll('.roller-panel');
+  var scrollWrap = document.querySelector('.roller-scroll-wrap');
+  var current = -1; // force first activate
+
+  function activate(index) {
+    if (index === current) return;
+    steps.forEach(function(s, i) { s.classList.toggle('active', i === index); });
+    panels.forEach(function(p, i) { p.classList.toggle('active', i === index); });
+    current = index;
+  }
+
+  // Click to jump to a step
+  steps.forEach(function(step, i) {
+    step.addEventListener('click', function() { activate(i); });
+  });
+
+  // Scroll driver — only on non-mobile
+  if (scrollWrap && window.innerWidth >= 768) {
+    window.addEventListener('scroll', function() {
+      var rect = scrollWrap.getBoundingClientRect();
+      var totalScroll = scrollWrap.offsetHeight - window.innerHeight;
+      if (totalScroll <= 0) return;
+      var scrolled = -rect.top;
+      if (scrolled < 0 || scrolled > totalScroll) return; // outside pinned zone
+      var step = Math.min(Math.floor((scrolled / totalScroll) * 3), 2);
+      activate(step);
+    }, { passive: true });
+  }
+
+  activate(0); // start on Step 1
+})();
+
+// ── Integration Tabs ──
+(function() {
+  var tabs = document.querySelectorAll('.integ-tab');
+  var grids = document.querySelectorAll('.integ-grid');
+  var current = 0;
+
+  function updateTabBars(activeIndex) {
+    tabs.forEach(function(t, i) {
+      t.classList.toggle('active', i === activeIndex);
+    });
+  }
+
+  function switchTo(nextIndex, dir) {
+    if (nextIndex === current) return;
+    var direction = dir !== undefined ? dir : (nextIndex > current ? 1 : -1);
+    var prevGrid = grids[current];
+    var nextGrid = grids[nextIndex];
+
+    // Animate out
+    prevGrid.classList.remove('active', 'anim-in-r', 'anim-in-l');
+    prevGrid.classList.add(direction > 0 ? 'anim-out-l' : 'anim-out-r');
+
+    // Animate in
+    nextGrid.classList.remove('anim-out-l', 'anim-out-r');
+    nextGrid.classList.add('active', direction > 0 ? 'anim-in-r' : 'anim-in-l');
+
+    setTimeout(function() {
+      prevGrid.classList.remove('anim-out-l', 'anim-out-r');
+      nextGrid.classList.remove('anim-in-r', 'anim-in-l');
+    }, 450);
+
+    updateTabBars(nextIndex);
+    current = nextIndex;
+  }
+
+  tabs.forEach(function(tab, i) {
+    tab.addEventListener('click', function() {
+      switchTo(i);
+    });
+  });
+
+  updateTabBars(0);
+})();
+
+</script>
+<script src="/assets/scripts/lazy-embed.js" defer=""></script>
+<script src="/assets/scripts/product-mocks.js" defer=""></script>
+<script src="/assets/scripts/hero-sim.js" defer=""></script>
+
+<!-- Mock content templates (cloned into [data-mock] containers by JS) -->
+<div style="display:none" id="_mockTemplates">
+
+  <template id="tpl-pptx">
+    <div class="chat-msg user-end">Build me a Q3 marketing deck for Thursday's board. Which channels should we double down on, and which should we cut?</div>
+    <div class="pptx-card">
+      <div class="pptx-hdr">
+        <div class="pptx-hdr-icon">P</div>
+        <div class="pptx-hdr-meta">
+          <div class="pptx-hdr-title">Q3-Marketing-Budget.pptx</div>
+          <div class="pptx-hdr-sub">12 slides · updated just now</div>
+        </div>
+      </div>
+      <div class="pptx-slide">
+        <div class="pptx-slide-eyebrow">Channel Allocation</div>
+        <div class="pptx-slide-title">Where Q3's $4.2M Landed</div>
+        <div class="pptx-bars">
+          <div class="pptx-bar-row"><span class="pptx-bar-lbl">Paid Search</span><div class="pptx-bar"><div class="pptx-bar-fill" style="width:86%"></div></div><span class="pptx-bar-val">$1.6M</span></div>
+          <div class="pptx-bar-row"><span class="pptx-bar-lbl">Facebook</span><div class="pptx-bar"><div class="pptx-bar-fill" style="width:66%"></div></div><span class="pptx-bar-val">$1.2M</span></div>
+          <div class="pptx-bar-row"><span class="pptx-bar-lbl">Affiliate</span><div class="pptx-bar"><div class="pptx-bar-fill" style="width:42%"></div></div><span class="pptx-bar-val">$780K</span></div>
+          <div class="pptx-bar-row"><span class="pptx-bar-lbl">TikTok</span><div class="pptx-bar"><div class="pptx-bar-fill dim" style="width:28%"></div></div><span class="pptx-bar-val">$520K</span></div>
+          <div class="pptx-bar-row"><span class="pptx-bar-lbl">Display</span><div class="pptx-bar"><div class="pptx-bar-fill dim" style="width:8%"></div></div><span class="pptx-bar-val">$148K</span></div>
+        </div>
+        <div class="pptx-slide-footnote">Sourced from billing_transactions · Q3 YTD</div>
+      </div>
+      <div class="pptx-thumbs">
+        <div class="pptx-thumb active"><span>1</span></div>
+        <div class="pptx-thumb"><span>2</span></div>
+        <div class="pptx-thumb"><span>3</span></div>
+        <div class="pptx-thumb"><span>4</span></div>
+        <div class="pptx-thumb"><span>5</span></div>
+      </div>
+    </div>
+    <div class="chat-body">Done, deck attached. Recommendation: <strong>double down on Paid Search and Facebook</strong> (67% of spend drove 82% of attributed revenue). <strong>Cut Display and TikTok</strong> (minimal return).</div>
+  </template>
+
+  <template id="tpl-ytd">
+    <div class="chat-msg user-end">What is gross revenue and bargain rate by product type year-to-date?</div>
+    <div class="rev-card"><div class="rev-header"><div class="rev-section"><div class="rev-section-label">FIELDS</div><div class="rev-chip-grid"><span class="zl-chip dim"><span class="zl-chip-lbl">Product Type</span><svg class="zl-verified" viewBox="0 0 256 256"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.27 47 25.53a8 8 0 0 0 4.2 0c1-.26 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-35.51 73.75-56 56a12 12 0 0 1-17 0l-24-24a12 12 0 1 1 17-17L108 144.34l47.51-47.51a12 12 0 1 1 17 17Z"></path></svg><span class="chip-pop"><span class="chip-pop-badge chip-pop-badge--verified"><svg class="chip-pop-badge-icon" viewBox="0 0 256 256"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.27 47 25.53a8 8 0 0 0 4.2 0c1-.26 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-35.51 73.75-56 56a12 12 0 0 1-17 0l-24-24a12 12 0 1 1 17-17L108 144.34l47.51-47.51a12 12 0 1 1 17 17Z"></path></svg>Verified</span><span class="chip-pop-body">Verified by Data Team · 3 days ago</span></span></span><span class="zl-chip meas"><span class="zl-chip-lbl">Total Gross Revenue</span><svg class="zl-verified" viewBox="0 0 256 256"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.27 47 25.53a8 8 0 0 0 4.2 0c1-.26 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-35.51 73.75-56 56a12 12 0 0 1-17 0l-24-24a12 12 0 1 1 17-17L108 144.34l47.51-47.51a12 12 0 1 1 17 17Z"></path></svg><span class="chip-pop"><span class="chip-pop-badge chip-pop-badge--verified"><svg class="chip-pop-badge-icon" viewBox="0 0 256 256"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.27 47 25.53a8 8 0 0 0 4.2 0c1-.26 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-35.51 73.75-56 56a12 12 0 0 1-17 0l-24-24a12 12 0 1 1 17-17L108 144.34l47.51-47.51a12 12 0 1 1 17 17Z"></path></svg>Verified</span><span class="chip-pop-body">Verified by Data Team · 3 days ago</span></span></span><span class="zl-chip meas"><span class="zl-chip-lbl">Bargain Rate</span><span class="chip-pop"><button class="chip-pop-badge chip-pop-badge--promote" type="button" tabindex="-1"><svg class="chip-pop-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6l8-4z"></path></svg>Promote to Verified</button><span class="chip-pop-body">Awaiting review from Data Team.</span></span></span></div></div><div class="rev-section"><div class="rev-section-label">FILTERS</div><div class="rev-filter-row"><span class="zl-chip dim"><span class="zl-chip-lbl">Order Date</span><svg class="zl-verified" viewBox="0 0 256 256"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.27 47 25.53a8 8 0 0 0 4.2 0c1-.26 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-35.51 73.75-56 56a12 12 0 0 1-17 0l-24-24a12 12 0 1 1 17-17L108 144.34l47.51-47.51a12 12 0 1 1 17 17Z"></path></svg><span class="chip-pop"><span class="chip-pop-badge chip-pop-badge--verified"><svg class="chip-pop-badge-icon" viewBox="0 0 256 256"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.27 47 25.53a8 8 0 0 0 4.2 0c1-.26 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-35.51 73.75-56 56a12 12 0 0 1-17 0l-24-24a12 12 0 1 1 17-17L108 144.34l47.51-47.51a12 12 0 1 1 17 17Z"></path></svg>Verified</span><span class="chip-pop-body">Verified by Data Team · 3 days ago</span></span></span><span class="zl-filter-op">is</span><span class="zl-filter-val">Year to Date</span></div></div></div><table class="rev-table"><thead><tr><th class="col-dim">Product Type</th><th class="col-meas">Total Gross Revenue</th><th class="col-meas">Bargain Rate</th></tr></thead><tbody><tr><td>Face</td><td>$15.1M</td><td>60.7%</td></tr><tr><td>Eye</td><td>$7.22M</td><td>57.6%</td></tr><tr><td>Cheek</td><td>$2.32M</td><td>62.7%</td></tr></tbody></table></div>
+    <div class="chat-body">Face led with $15.1M in YTD revenue — 58% of gross across all product types.<span class="cited"><sup>1</sup><span class="cit-pop"><span class="cit-pop-title">Source</span><span class="cit-pop-row"><span class="cit-lbl">Tables</span><span class="cit-val">orders, line_items</span></span><span class="cit-pop-row"><span class="cit-lbl">Warehouse</span><span class="cit-val">Snowflake · prod</span></span><span class="cit-pop-row"><span class="cit-lbl">Refreshed</span><span class="cit-val">2 min ago</span></span></span></span></div>
+  </template>
+
+  <template id="tpl-setup">
+    <div class="chat-msg user-end">Why is our net revenue different from what finance shows on the board deck?</div>
+    <div class="model-diff">
+      <div class="mc-hdr">
+        <span class="mc-title">Updated definition · Net Revenue</span>
+        <span class="mc-pill"><span class="mc-pill-dot"></span>Shared model · applied for your whole team</span>
+      </div>
+      <div class="mc-body">
+        <div class="mc-row removed">
+          <span class="mc-lbl">Before</span>
+          <span class="mc-val">Revenue − Discounts − Refunds</span>
+        </div>
+        <div class="mc-row added">
+          <span class="mc-lbl">After</span>
+          <span class="mc-val">Revenue − Discounts</span>
+        </div>
+      </div>
+    </div>
+    <div class="chat-body">Your net revenue definition was subtracting refunds twice. I fixed it in your shared model, Q3 net revenue is <strong>$18.4M</strong>, matching finance's number.</div>
+  </template>
+
+</div>
+
+
+
+<!-- ═══════════════════ COOKIE CONSENT ═══════════════════ -->
+<!-- Auto-injected at build time by .eleventy.js. Do not include manually. -->
+<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie preferences" aria-live="polite">
+  <div class="cookie-banner-inner">
+    <div class="cookie-banner-text">
+      <strong>We use cookies and similar technologies</strong> for site functionality, analytics
+      (Google Analytics, HubSpot), and personalized advertising (Google Ads, LinkedIn, Retention.com).
+      Some involve sharing data with third-party partners. Choose “Accept All” to consent,
+      “Decline” for only strictly necessary cookies, or “Manage” for granular choices.
+      We honor Global Privacy Control signals automatically. See our
+      <a href="/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.
+    </div>
+    <div class="cookie-banner-actions">
+      <button class="cookie-btn cookie-btn-decline" id="cookie-decline">Decline</button>
+      <button class="cookie-btn cookie-btn-settings" id="cookie-settings-open">Manage</button>
+      <button class="cookie-btn cookie-btn-accept" id="cookie-accept">Accept All</button>
+    </div>
+  </div>
+</div>
+
+<div id="cookie-settings" class="cookie-settings" role="dialog" aria-modal="true" aria-label="Cookie settings" hidden="">
+  <div class="cookie-settings-inner">
+    <div class="cookie-settings-header">
+      <strong>Cookie Preferences</strong>
+      <button class="cookie-settings-close" id="cookie-settings-close" aria-label="Close">×</button>
+    </div>
+    <div class="cookie-settings-body">
+
+      <div id="cookie-gpc-notice" class="cookie-gpc-notice" hidden="">
+        Global Privacy Control detected. Marketing cookies are disabled and we will not sell or share
+        your personal information for cross-context behavioral advertising.
+      </div>
+
+      <div class="cookie-toggle-row">
+        <div>
+          <div class="cookie-toggle-label">Essential</div>
+          <div class="cookie-toggle-desc">Required for the site to function. Cannot be disabled.</div>
+        </div>
+        <div class="cookie-toggle cookie-toggle-on cookie-toggle-disabled" aria-disabled="true">On</div>
+      </div>
+
+      <div class="cookie-toggle-row">
+        <div>
+          <div class="cookie-toggle-label">Functional</div>
+          <div class="cookie-toggle-desc">Powers our HubSpot live chat. Required for chat to work on the site.</div>
+        </div>
+        <label class="cookie-switch">
+          <input type="checkbox" id="pref-functional">
+          <span class="cookie-switch-track"></span>
+        </label>
+      </div>
+
+      <div class="cookie-toggle-row">
+        <div>
+          <div class="cookie-toggle-label">Analytics</div>
+          <div class="cookie-toggle-desc">Help us understand how visitors use the site (Google Analytics, HubSpot).</div>
+        </div>
+        <label class="cookie-switch">
+          <input type="checkbox" id="pref-analytics">
+          <span class="cookie-switch-track"></span>
+        </label>
+      </div>
+
+      <div class="cookie-toggle-row">
+        <div>
+          <div class="cookie-toggle-label">Marketing</div>
+          <div class="cookie-toggle-desc">Used for personalized advertising and audience targeting. Data is shared with our advertising partners (Google Ads, LinkedIn). B2B identity resolution via Retention.com (US visitors only). Under California law, this constitutes “sharing.”</div>
+        </div>
+        <label class="cookie-switch">
+          <input type="checkbox" id="pref-marketing">
+          <span class="cookie-switch-track"></span>
+        </label>
+      </div>
+
+    </div>
+    <div class="cookie-settings-footer">
+      <button class="cookie-btn cookie-btn-decline" id="cookie-save-decline">Decline All</button>
+      <button class="cookie-btn cookie-btn-accept" id="cookie-save-confirm">Save Preferences</button>
+    </div>
+  </div>
+</div>
+
+<button class="cookie-icon-btn" id="cookie-reopen" aria-label="Cookie settings" title="Cookie settings" hidden="">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="9" cy="10" r="1.5" fill="currentColor" stroke="none"></circle><circle cx="14" cy="8" r="1" fill="currentColor" stroke="none"></circle><circle cx="15" cy="14" r="1.2" fill="currentColor" stroke="none"></circle><circle cx="10" cy="15.5" r="0.9" fill="currentColor" stroke="none"></circle></svg>
+</button>
+
+<style>
+/* ── COOKIE BANNER ── */
+.cookie-banner{
+  position:fixed;bottom:20px;left:20px;z-index:9999;
+  background:#fff;
+  border:1px solid rgba(9,73,61,0.12);
+  border-radius:12px;
+  box-shadow:0 4px 24px rgba(9,73,61,0.12);
+  padding:16px 20px;
+  max-width:480px;
+  width:calc(100vw - 40px);
+  transition:opacity .3s,transform .3s;
+}
+.cookie-banner.hidden{opacity:0;transform:translateY(8px);pointer-events:none;}
+.cookie-banner-inner{display:flex;flex-direction:column;gap:14px;}
+.cookie-banner-text{font-size:13px;color:var(--dark-gray);line-height:1.5;padding-right:18px;}
+.cookie-banner-text strong{color:var(--deep-teal);}
+.cookie-banner-text a{color:var(--deep-teal);text-decoration:underline;}
+.cookie-banner-actions{display:flex;gap:8px;flex-wrap:wrap;}
+.cookie-btn{font-family:'Inter',sans-serif;font-size:12px;font-weight:500;padding:7px 14px;border-radius:7px;border:none;cursor:pointer;transition:background .2s,color .2s;}
+.cookie-btn-accept{background:var(--deep-teal);color:#fff;}
+.cookie-btn-accept:hover{background:var(--forest);}
+.cookie-btn-decline{background:transparent;color:var(--medium-gray);border:1px solid rgba(0,0,0,0.1);}
+.cookie-btn-decline:hover{color:var(--dark-gray);border-color:rgba(0,0,0,0.2);}
+.cookie-btn-settings{background:transparent;color:var(--deep-teal);border:1px solid rgba(9,73,61,0.2);}
+.cookie-btn-settings:hover{background:rgba(9,73,61,0.06);}
+/* ── COOKIE SETTINGS MODAL ── */
+.cookie-settings{
+  position:fixed;bottom:20px;left:20px;z-index:10000;
+  background:#fff;
+  border:1px solid rgba(9,73,61,0.12);
+  border-radius:12px;
+  box-shadow:0 8px 40px rgba(9,73,61,0.18);
+  width:420px;
+  max-width:calc(100vw - 40px);
+  max-height:calc(100vh - 40px);
+  display:flex;flex-direction:column;
+}
+.cookie-settings[hidden]{display:none;}
+.cookie-settings-header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px 12px;border-bottom:1px solid rgba(9,73,61,0.08);}
+.cookie-settings-header strong{font-size:14px;color:var(--deep-teal);}
+.cookie-settings-close{background:none;border:none;cursor:pointer;font-size:20px;color:var(--medium-gray);line-height:1;padding:0 2px;}
+.cookie-settings-close:hover{color:var(--deep-teal);}
+.cookie-settings-body{padding:12px 20px;display:flex;flex-direction:column;gap:14px;overflow-y:auto;}
+.cookie-gpc-notice{
+  background:rgba(124,183,127,0.10);
+  border:1px solid rgba(124,183,127,0.30);
+  border-radius:8px;
+  padding:10px 12px;
+  font-size:12px;line-height:1.45;
+  color:var(--dark-gray);
+}
+.cookie-gpc-notice[hidden]{display:none;}
+.cookie-toggle-row{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;}
+.cookie-toggle-label{font-size:13px;font-weight:600;color:var(--dark-gray);margin-bottom:2px;}
+.cookie-toggle-desc{font-size:12px;color:var(--medium-gray);line-height:1.4;}
+.cookie-toggle{font-size:11px;font-weight:600;padding:4px 10px;border-radius:20px;white-space:nowrap;}
+.cookie-toggle-on{background:rgba(124,183,127,0.15);color:#3a7a3c;}
+.cookie-toggle-disabled{opacity:0.6;}
+.cookie-switch{position:relative;display:inline-block;width:36px;height:20px;flex-shrink:0;margin-top:2px;}
+.cookie-switch input{opacity:0;width:0;height:0;}
+.cookie-switch-track{position:absolute;inset:0;background:rgba(0,0,0,0.15);border-radius:20px;transition:background .2s;cursor:pointer;}
+.cookie-switch input:checked + .cookie-switch-track{background:var(--sage);}
+.cookie-switch-track::after{content:'';position:absolute;top:3px;left:3px;width:14px;height:14px;background:#fff;border-radius:50%;transition:transform .2s;box-shadow:0 1px 3px rgba(0,0,0,0.2);}
+.cookie-switch input:checked + .cookie-switch-track::after{transform:translateX(16px);}
+.cookie-switch input:disabled + .cookie-switch-track{cursor:not-allowed;opacity:0.5;}
+.cookie-settings-footer{display:flex;gap:8px;padding:12px 20px 16px;border-top:1px solid rgba(9,73,61,0.08);}
+.cookie-settings-footer .cookie-btn{flex:1;}
+
+/* ── COOKIE REOPEN BUTTON ── */
+.cookie-icon-btn{
+  position:fixed;bottom:20px;left:20px;z-index:9998;
+  width:36px;height:36px;border-radius:10px;
+  background:#fff;border:1px solid rgba(9,73,61,0.15);
+  color:var(--medium-gray);
+  cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:color .2s,border-color .2s,background .2s;
+  box-shadow:0 2px 10px rgba(9,73,61,0.1);
+}
+.cookie-icon-btn:hover{color:var(--deep-teal);border-color:var(--deep-teal);}
+.cookie-icon-btn[hidden]{display:none;}
+
+@media(max-width:480px){
+  .cookie-banner,.cookie-settings{left:12px;bottom:12px;width:calc(100vw - 24px);}
+  .cookie-icon-btn{left:12px;bottom:12px;}
+}
+</style>
+
+<script>
+(function(){
+  var PREF_KEY = 'cookie_prefs_zenlytic_v1';
+  // Consent expires after 6 months; banner re-prompts after that. (GDPR norm.)
+  var TTL_MS = 1000 * 60 * 60 * 24 * 30 * 6;
+
+  var banner   = document.getElementById('cookie-banner');
+  var settings = document.getElementById('cookie-settings');
+  var reopenBtn= document.getElementById('cookie-reopen');
+  var gpcNotice= document.getElementById('cookie-gpc-notice');
+  var $func    = document.getElementById('pref-functional');
+  var $analy   = document.getElementById('pref-analytics');
+  var $market  = document.getElementById('pref-marketing');
+
+  var gpc   = (navigator.globalPrivacyControl === true);
+  var isEEA = (window.__visitorEEA === true);
+  // Functional default: ON outside EEA (chat loads), OFF inside EEA (gated).
+  var FUNC_DEFAULT = !isEEA;
+  // Tracks whether we've already re-fired a GA4 page_view after a late consent
+  // grant on this page, so it happens at most once (see applyPrefs).
+  var consentPageviewSent = false;
+
+  function getPrefs(){
+    try{
+      var p = JSON.parse(localStorage.getItem(PREF_KEY));
+      if (!p) return null;
+      // Honor 6-month expiry.
+      if (typeof p.ts === 'number' && (Date.now() - p.ts) > TTL_MS) return null;
+      return p;
+    } catch(e){ return null; }
+  }
+
+  function savePrefs(functional, analytics, marketing){
+    if (gpc) marketing = false; // GPC overrides marketing always.
+    var prefs = {
+      essential:  true,
+      functional: !!functional,
+      analytics:  !!analytics,
+      marketing:  !!marketing,
+      ts: Date.now()
+    };
+    localStorage.setItem(PREF_KEY, JSON.stringify(prefs));
+    document.cookie = PREF_KEY + '=' + encodeURIComponent(JSON.stringify(prefs))
+      + ';path=/;max-age=31536000;SameSite=Lax;Secure';
+    window.__zenlyticConsent = prefs;
+    return prefs;
+  }
+
+  // Delete a single first-party cookie by trying common domain/path combos.
+  function deleteCookie(name){
+    var combos = [
+      '; path=/',
+      '; path=/; domain=' + location.hostname,
+      '; path=/; domain=.' + location.hostname
+    ];
+    for (var i = 0; i < combos.length; i++) {
+      document.cookie = name + '=; Max-Age=0; SameSite=Lax' + combos[i];
+    }
+  }
+  function deleteCookiesByPrefix(prefix){
+    var jar = document.cookie.split(';');
+    for (var i = 0; i < jar.length; i++) {
+      var name = jar[i].split('=')[0].trim();
+      if (name.indexOf(prefix) === 0) deleteCookie(name);
+    }
+  }
+  // On consent withdrawal, remove the first-party cookies that the
+  // corresponding tag would have set. Idempotent — safe to run on every
+  // page load. Third-party cookies (linkedin.com, retention.com, etc.)
+  // are not reachable from this origin and rely on the browser + tag
+  // honoring the gtag/_hsq consent signal we already sent.
+  function cleanupCookiesOnDenial(prefs){
+    if (!prefs.analytics) {
+      // Google Analytics + HubSpot visitor/session tracking cookies.
+      // messagesUtk (chat) is intentionally left alone — it's functional.
+      ['_ga', '_gid', '_gat', '__hstc', '__hssrc', '__hssc', 'hubspotutk'].forEach(deleteCookie);
+      ['_ga_', '_gat_'].forEach(deleteCookiesByPrefix);
+    }
+    if (!prefs.marketing) {
+      ['_fbp', '_fbc'].forEach(deleteCookie);
+      ['_gcl_'].forEach(deleteCookiesByPrefix);
+    }
+  }
+
+  function applyPrefs(prefs){
+    if (typeof gtag === 'function') {
+      gtag('consent', 'update', {
+        'functionality_storage': prefs.functional ? 'granted' : 'denied',
+        'analytics_storage':     prefs.analytics  ? 'granted' : 'denied',
+        'ad_storage':            prefs.marketing  ? 'granted' : 'denied',
+        'ad_user_data':          prefs.marketing  ? 'granted' : 'denied',
+        'ad_personalization':    prefs.marketing  ? 'granted' : 'denied'
+      });
+      // GA4 loads on page load (see tracking-head.html) and, because consent
+      // defaults to denied, sends this page's page_view as a cookieless ping.
+      // If the visitor grants analytics AFTER the Consent Mode wait_for_update
+      // window (2s) has already elapsed, that initial hit went out cookieless
+      // and no cookied hit ever fires for THIS page — full measurement would
+      // otherwise only start on their next navigation, which an accept-and-
+      // leave visitor never reaches. Re-fire one page_view so the consented
+      // visit is captured on the current page. Guards: only when analytics is
+      // granted, once per page, and only past the 2s window — within it,
+      // wait_for_update upgrades the original hit to cookied on its own, so
+      // re-firing there would duplicate the page_view.
+      if (prefs.analytics && !consentPageviewSent &&
+          window.performance && performance.now() > 2000) {
+        consentPageviewSent = true;
+        gtag('event', 'page_view');
+      }
+    }
+    window._hsq = window._hsq || [];
+    window._hsq.push(['doNotTrack', { track: !!prefs.analytics }]);
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'cookie_consent_update',
+      functional: prefs.functional,
+      analytics:  prefs.analytics,
+      marketing:  prefs.marketing
+    });
+    cleanupCookiesOnDenial(prefs);
+  }
+
+  function syncToggles(prefs){
+    var p = prefs || {
+      functional: FUNC_DEFAULT,
+      analytics:  false,
+      marketing:  false
+    };
+    if ($func)  $func.checked  = !!p.functional;
+    if ($analy) $analy.checked = !!p.analytics;
+    if ($market){
+      $market.checked  = gpc ? false : !!p.marketing;
+      $market.disabled = gpc;
+    }
+    if (gpcNotice) gpcNotice.hidden = !gpc;
+  }
+
+  function hideBanner(){
+    banner.classList.add('hidden');
+    setTimeout(function(){ banner.style.display = 'none'; reopenBtn.hidden = false; }, 320);
+  }
+  function showBanner(){
+    banner.style.display = '';
+    banner.classList.remove('hidden');
+    reopenBtn.hidden = true;
+  }
+  function openSettings(){
+    banner.style.display = 'none';
+    syncToggles(getPrefs());
+    settings.hidden = false;
+  }
+  function closeSettings(){
+    settings.hidden = true;
+    var prefs = getPrefs();
+    if(!prefs){ showBanner(); } else { reopenBtn.hidden = false; }
+  }
+
+  // Init
+  var saved = getPrefs();
+  if (saved){
+    window.__zenlyticConsent = saved;
+    applyPrefs(saved);
+    banner.style.display = 'none';
+    reopenBtn.hidden = false;
+  } else {
+    // Pre-consent: keep HubSpot from tracking until user opts in.
+    window._hsq = window._hsq || [];
+    window._hsq.push(['doNotTrack', { track: false }]);
+  }
+  syncToggles(saved);
+
+  document.getElementById('cookie-accept').addEventListener('click', function(){
+    applyPrefs(savePrefs(true, true, true));
+    hideBanner();
+  });
+  document.getElementById('cookie-decline').addEventListener('click', function(){
+    applyPrefs(savePrefs(false, false, false));
+    hideBanner();
+  });
+  document.getElementById('cookie-settings-open').addEventListener('click', openSettings);
+  document.getElementById('cookie-settings-close').addEventListener('click', closeSettings);
+  document.getElementById('cookie-reopen').addEventListener('click', function(){
+    reopenBtn.hidden = true;
+    openSettings();
+  });
+  document.getElementById('cookie-save-confirm').addEventListener('click', function(){
+    var f = $func   ? $func.checked   : FUNC_DEFAULT;
+    var a = $analy  ? $analy.checked  : false;
+    var m = $market ? $market.checked : false;
+    applyPrefs(savePrefs(f, a, m));
+    closeSettings();
+  });
+  document.getElementById('cookie-save-decline').addEventListener('click', function(){
+    applyPrefs(savePrefs(false, false, false));
+    closeSettings();
+  });
+
+  // Global handlers (used by footer links / external code).
+  window.acceptAllCookies   = function(){ applyPrefs(savePrefs(true, true, true)); hideBanner(); };
+  window.rejectAllCookies   = function(){ applyPrefs(savePrefs(false, false, false)); hideBanner(); };
+  window.openCookieSettings = function(){ reopenBtn.hidden = true; openSettings(); };
+  window.saveCookieSettings = function(f, a, m){ applyPrefs(savePrefs(f, a, m)); closeSettings(); };
+  // CPRA opt-out: forces marketing/sharing off, leaves analytics+functional alone.
+  window.doNotSellOrShare   = function(){
+    var cur = getPrefs() || { functional: FUNC_DEFAULT, analytics: false, marketing: false };
+    applyPrefs(savePrefs(cur.functional, cur.analytics, false));
+    if (typeof alert === 'function') {
+      alert('Your opt-out has been recorded. We will not sell or share your personal information for cross-context behavioral advertising.');
+    }
+  };
+})();
+</script>
+
+
+
+</body></html>
