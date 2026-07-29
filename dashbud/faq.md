@@ -28,6 +28,16 @@ The answer isn't that Claude can't do it. The answer is that you become the infr
 
 **Short version:** Claude can build you a report. Dashbud gives your whole team a reporting platform.
 
+## Draft copy: "Where Dashbud shines" (from GS presentation deck, July 2026)
+_Retained here for reference. This was split into two slides: "Who is Dashbud for?" (business types) and "What Dashbud enables" (capabilities across types)._
+
+- **Calculated KPIs:** e.g. "sales rep performance" – not just a single number, but a calculated KPI
+- **Critical business rules:** e.g. "profit" is based on one or more accounting conventions; you can teach Dashbud preferred methodologies once and share this rule across your organization.
+- **Legacy systems and complex tabular data sets:** Dashbud helps import dirty data formats automatically. Its PostgresDB backend is lightning-fast and optimized up to millions of rows.
+- **Private, sensitive data:** Dashbud stores private data securely, and never stores data unnecessarily. Your data is yours. No AI agent ever views your data.
+
+---
+
 ## "What about stochastic drift? How do I know I'm getting the same answer every time?"
 
 Dashbud's AI writes a SQL query. After that, it's a traditional database query — deterministic, stable, repeatable. The same question gets the same answer every time because you're running the same SQL, not re-prompting an LLM.

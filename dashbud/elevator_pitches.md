@@ -37,7 +37,7 @@ The natural pitch leads with the legacy ERP/EMR world:
 "Your portfolio companies are sitting on legacy ERPs full of operational data that nobody can get at without consultants and spreadsheets. Every portco is a different system, a different mess. Dashbud lets you deploy analytics across a portfolio company in days — they upload their ERP exports or we connect directly, we model the data with AI assistance, and their teams can self-serve reports and dashboards immediately. No system replacement, no data team to hire, no disruption to operations. We did this with a $50M framing supplier running IBM Informix — modeled their finances and warehouse ops, then set up walled gardens so each sales team only sees their own numbers. The setup that would normally take a consulting engagement took days. And because our data model is cloneable, you could template the approach across similar portcos."
 
 ### Private Equity — shorter version
-"PE firms improve ops at legacy companies but the data is always trapped in old systems. We let you get analytics out of any ERP — no rip-and-replace, no data team, deployed in days. Model the data once, then clone and filter it for different teams. We're already doing this with a mid-market manufacturer on IBM Informix."
+"PE firms improve ops at legacy companies but the data is always trapped in old systems. We let you get analytics out of your ERP — whether it's on SQL Server, exports to CSV, or something in between — no rip-and-replace, no data team, deployed in days. Model the data once, then clone and filter it for different teams. We're already doing this with a mid-market manufacturer on IBM Informix."
 
 ---
 

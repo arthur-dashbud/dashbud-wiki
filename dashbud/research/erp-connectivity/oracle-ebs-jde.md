@@ -5,7 +5,7 @@ visibility: private
 
 # Oracle E-Business Suite & JD Edwards: Connectivity Research
 
-**Ticket:** MKT-51L
+**Ticket:** MKT-51
 **Last updated:** 2026-07-28
 
 ## Executive Summary

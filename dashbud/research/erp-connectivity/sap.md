@@ -7,7 +7,7 @@ visibility: private
 
 **Platforms covered:** SAP ECC (ERP Central Component), SAP S/4HANA, SAP Business One
 **Research date:** July 2026
-**Ticket:** MKT-51L
+**Ticket:** MKT-51
 
 ---
 

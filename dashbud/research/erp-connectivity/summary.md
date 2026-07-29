@@ -6,7 +6,7 @@ visibility: private
 # ERP/Legacy System Connectivity — Summary
 
 **Research date:** 2026-07-28
-**Ticket:** MKT-51L
+**Ticket:** MKT-51
 
 This document summarizes connectivity research across 15 platforms (8 ERP, 3 EMR, 4 POS) and provides recommendations for product roadmap and marketing claims.
 

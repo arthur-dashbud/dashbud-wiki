@@ -5,7 +5,7 @@ visibility: private
 
 # ERP/Legacy System Connectivity Research
 
-**Ticket:** MKT-51L
+**Ticket:** MKT-51
 **Goal:** Understand how to connect to legacy ERP/EMR/POS systems — for product roadmap and for accurate marketing claims about data source support.
 
 ## Background

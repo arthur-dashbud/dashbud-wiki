@@ -7,7 +7,7 @@ visibility: private
 
 **Platforms covered:** Infor CloudSuite Industrial (SyteLine), Infor LN, Infor M3 (Movex), Infor Lawson
 **Research date:** July 2026
-**Ticket:** MKT-51L
+**Ticket:** MKT-51
 
 ---
 
