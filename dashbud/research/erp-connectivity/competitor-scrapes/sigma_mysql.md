@@ -1,0 +1,16 @@
+# sigma_mysql
+_URL: https://help.sigmacomputing.com/docs/connect-to-mysql_
+_Scraped: 2026-07-28T13:52:33_
+_Status: exists_
+_Title: Connect to MySQL | Sigma Documentation_
+
+## Headings
+- # Connect to MySQL
+- ## Requirements
+- ## Create a connection
+- ## Related resources
+
+## Content (first 3000 chars)
+```
+Connect to MySQL | Sigma Documentation For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page. Search / Ask AI Home Community Sigma Public Status Documentation Function Reference API Recipes API Reference What's New Search / Ask AI Documentation Function Reference API Recipes API Reference What's New Start About Sigma Start using Sigma Tutorials Learn Sigma Sigma Fundamentals for Builders Connect Connect to data sources Snowflake Databricks Redshift BigQuery AlloyDB MySQL Connect to MySQL PostgreSQL Starburst Azure SQL Database SQL Server 2022 and Azure SQL Managed Instance ClickHouse Manage connections Model Get started with data modeling Data models About metrics Review and manage your data catalog Migrate a dataset to a data model Add and manage data Join and union data Transform data Data security Analyze Workbook basics Build a workbook Data elements Tables Write code Query About Sigma agents (Beta) Manage workbooks Manage a workbook Document templates Workbook lifecycle Workbook performance Manage queries Chart Intro to charts Build a chart Customize a chart Filter Filter data Intro to control elements Work with controls Design UI elements Workbook formatting Build apps About Sigma AI apps Add or edit data Design layouts Add logic and interactivity Build reports Reports overview Tutorial: Build and export a sales report Build and customize reports Convert workbooks to reports Share and export reports Interact Ask questions of data with AI Interact with AI tools Interact with workbooks Interact with charts Collaborate in workbooks Search for content in your organization Manage authentication Share Share a workbook, data model, or report Share a folder Share templates Send or schedule workbook exports Export data Manage scheduled exports About exporting data Calculate Metrics Custom functions Embed Intro to embedded analytics Public embedding Secure embedding Advanced data security in embeds Additional embedding configurations Embed SDK for React Sigma Tenants (Beta) Develop Sigma API Plugin development Build from code Manage data models as code Data model representation example library Sigma CLI Admin Administer Sigma Checklist for new Sigma admins Users and teams Permissions Authentication Third-party integrations API connectors in Sigma Organization settings Customize Localize Manage assets Manage storage Audit and usage Develop Support Sigma support Sigma product releases Supported regions, data platforms, and features About Sigma Sigma basics Get around in Sigma About billable usage events Start using Sigma Sigma's sample connection Sigma Public Get started with templates Create documents from templates Claude spend template OpenAI spend template Snowflake AI spend template Snowflake usage templates Get started with AI in Sigma Learn Sigma Sigma Fundamentals for Builders Lesson one: Basic organization and navigation 
+```

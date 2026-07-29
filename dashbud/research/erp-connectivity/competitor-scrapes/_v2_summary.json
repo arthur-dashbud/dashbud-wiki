@@ -1,0 +1,352 @@
+{
+  "thoughtspot_sap_hana": {
+    "url": "https://docs.thoughtspot.com/cloud/latest/connections-sap-hana",
+    "status": "not_found_or_error",
+    "exists": false,
+    "title": "Page Not Found :: ThoughtSpot Documentation",
+    "headings": [],
+    "text_snippet": "Page Not Found :: ThoughtSpot Documentation We value your privacy We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking \"Accept All\", you consent to our use of cookies. Read more Customize Reject all Accept all Customize Consent Preferences We use cookies to help you navigate efficiently and perform certain functions. You will find detailed information about all cookies under each consent category below. The cookies that are categorized as \"Necessary\" are stored on your browser as they are essential for enabling the basic functionalities of the site. ... Show more Necessary Always Active Necessary cookies are required to enable the basic features of this site, such as providing secure log-in or adjusting your consent preferences. These cookies do not store any personally identifiable data. Cookie pardot Duration past Description The pardot cookie is set while the visitor is logged in as a Pardot user. The cookie indicates an active session and is not used for tracking. Cookie CookieConsentPolicy Duration 1 year Description First party cookie, used to apply end-user cookie consent preferences set by our client-side utility. Cookie LSKey-c$CookieConsentPolicy Duration 1 year Description First party cookie, used to apply end-user cookie consent preferences set by our client-side utility. Cookie has_js Duration session Description This cookie is set by Drupal Core, to indicate whether the user's browser has enabled JavaScript. Cookie JSESSIONID Duration 7 days Description The JSESSIONID cookie is used by New Relic to store a session identifier so that New Relic can monitor session counts for an application. Cookie cookieyes-consent Duration 1 year Description CookieYes sets this cookie to remember users' consent preferences so that their preferences are respected on their subsequent visits to this site. It does not collect or store any personal information of the site visitors. Cookie AWSALBCORS Durat"
+  },
+  "thoughtspot_oracle": {
+    "url": "https://docs.thoughtspot.com/cloud/latest/connections-oracle",
+    "status": "not_found_or_error",
+    "exists": false,
+    "title": "Page Not Found :: ThoughtSpot Documentation",
+    "headings": [
+      "## Documentation",
+      "## Community",
+      "## Training",
+      "## Documentation",
+      "## Community",
+      "## Training",
+      "### Documentation",
+      "### Community",
+      "### Training"
+    ],
+    "text_snippet": "Page Not Found :: ThoughtSpot Documentation Cloud Mobile AgentSpot Embedded Documentation Community Training More Cloud Mobile AgentSpot SeekWell Embedded 404 Oops. We cannot find the page you are looking for. \u2190 Go back home. All Community Documentation Training Documentation Version Documentation Deployment Community Topics Community Content type Show content Date Training Type Training Delivery Deployment More"
+  },
+  "thoughtspot_sqlserver": {
+    "url": "https://docs.thoughtspot.com/cloud/latest/connections-sql-server",
+    "status": "exists",
+    "exists": true,
+    "title": "SQL Server overview :: ThoughtSpot Documentation",
+    "headings": [
+      "# SQL Server overview",
+      "## Documentation",
+      "## Community",
+      "## Training",
+      "## Documentation",
+      "## Community",
+      "## Training",
+      "### Documentation",
+      "### Community",
+      "### Training"
+    ],
+    "text_snippet": "SQL Server overview :: ThoughtSpot Documentation Cloud Cloud Software Mobile AgentSpot Embedded Documentation Community Training More 26.7.0.cl 26.7.0.cl 26.6.0.cl Cloud Software Mobile AgentSpot SeekWell Embedded LLMs.txt directory SQL Server overview Copy page Copy page Copy page as Markdown for LLMs Open in ChatGPT Ask questions about this page Open in Claude Ask questions about this page View as Markdown View this page as plain text You can connect to a SQL Server database in ThoughtSpot Cloud, and perform live queries to create Answers and Liveboards. Add a SQL Server connection Edit a SQL Server connection Remap a SQL Server connection Delete a table from a SQL Server connection Delete a table with dependent objects Delete a SQL Server connection Deactivate a SQL Server connection Enabling an AWS PrivateLink between ThoughtSpot Cloud and your SQL Server data warehouse Connection reference for SQL Server Release notes Monthly Weekly Release history 2026 July May April March February 2025 December November October September July June May April February 2024 December November October August July June May April February January 2023 November October September August June May February January 2022 November October September August June May April March January Deprecated and removed features Documentation site redesign Coming soon Getting started Requirements Web browser Activate your account Getting started for end users Finding your way around Your user profile System language Web notifications Use tags to organize Business user onboarding Analyst onboarding Spotter agents Spotter Using Spotter Getting started Spotter versions Capabilities of Spotter Why questions in Spotter Supported languages in Spotter Auto mode in Spotter Spotter Analysts Spotter Analysts deep dive Search and Research modes Advanced analysis capabilities Using connectors within Spotter Chat history Spotter app in Slack Best practices for prompting Spotter Troubleshooting Spotter limitations De"
+  },
+  "sigma_sqlserver": {
+    "url": "https://help.sigmacomputing.com/docs/connect-to-sql-server",
+    "status": "not_found_or_error",
+    "exists": false,
+    "title": "",
+    "headings": [
+      "# Sorry, we couldn't find that page"
+    ],
+    "text_snippet": "For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page. Search / Ask AI Home Community Sigma Public Status Documentation Function Reference API Recipes API Reference What's New Search / Ask AI Home Community Sigma Public Status System Sorry, we couldn't find that page We've been notified so we can fix this for next time. Were you looking for one of these? Connect to SQL Server 2022 and Azure SQL Managed Instance Documentation \u203a Connect \u203a Connect to data sources \u203a SQL Server 2022 and Azure SQL Managed Instance Connect to data sources Documentation \u203a Connect Connect to Snowflake Documentation \u203a Connect \u203a Connect to data sources \u203a Snowflake Resources Home Blog Learn Engage Sigma Community Sigma Public QuickStarts \u00a9 2026 Sigma Computing Built with Privacy Security Ask AI Assistant Responses are generated using AI and may contain mistakes. Hi, I'm an AI assistant with access to documentation and other content. Tip: You can toggle this pane with \u2318 + /"
+  },
+  "sigma_mysql": {
+    "url": "https://help.sigmacomputing.com/docs/connect-to-mysql",
+    "status": "exists",
+    "exists": true,
+    "title": "Connect to MySQL | Sigma Documentation",
+    "headings": [
+      "# Connect to MySQL",
+      "## Requirements",
+      "## Create a connection",
+      "## Related resources"
+    ],
+    "text_snippet": "Connect to MySQL | Sigma Documentation For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page. Search / Ask AI Home Community Sigma Public Status Documentation Function Reference API Recipes API Reference What's New Search / Ask AI Documentation Function Reference API Recipes API Reference What's New Start About Sigma Start using Sigma Tutorials Learn Sigma Sigma Fundamentals for Builders Connect Connect to data sources Snowflake Databricks Redshift BigQuery AlloyDB MySQL Connect to MySQL PostgreSQL Starburst Azure SQL Database SQL Server 2022 and Azure SQL Managed Instance ClickHouse Manage connections Model Get started with data modeling Data models About metrics Review and manage your data catalog Migrate a dataset to a data model Add and manage data Join and union data Transform data Data security Analyze Workbook basics Build a workbook Data elements Tables Write code Query About Sigma agents (Beta) Manage workbooks Manage a workbook Document templates Workbook lifecycle Workbook performance Manage queries Chart Intro to charts Build a chart Customize a chart Filter Filter data Intro to control elements Work with controls Design UI elements Workbook formatting Build apps About Sigma AI apps Add or edit data Design layouts Add logic and interactivity Build reports Reports overview Tutorial: Build and export a sales report Build and customize reports Convert workbooks to reports Share and export reports Interact Ask questions of data with AI Interact with AI tools Interact with workbooks Interact with charts Collaborate in workbooks Search for content in your organization Manage authentication Share Share a workbook, data model, or report Share a folder Share templates Send or schedule workbook exports Export data Manage scheduled exports About exporting data Calculate Metrics Custom functions Embed Intro to embedded analytics Public embeddin"
+  },
+  "sigma_postgresql": {
+    "url": "https://help.sigmacomputing.com/docs/connect-to-postgresql",
+    "status": "exists",
+    "exists": true,
+    "title": "Connect to PostgreSQL | Sigma Documentation",
+    "headings": [
+      "# Connect to PostgreSQL",
+      "## Requirements",
+      "## Create a PostgreSQL connection",
+      "## Create a user with the necessary data permissions",
+      "## Related resources"
+    ],
+    "text_snippet": "Connect to PostgreSQL | Sigma Documentation For AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page. Search / Ask AI Home Community Sigma Public Status Documentation Function Reference API Recipes API Reference What's New Search / Ask AI Documentation Function Reference API Recipes API Reference What's New Start About Sigma Start using Sigma Tutorials Learn Sigma Sigma Fundamentals for Builders Connect Connect to data sources Snowflake Databricks Redshift BigQuery AlloyDB MySQL PostgreSQL Connect to PostgreSQL Starburst Azure SQL Database SQL Server 2022 and Azure SQL Managed Instance ClickHouse Manage connections Model Get started with data modeling Data models About metrics Review and manage your data catalog Migrate a dataset to a data model Add and manage data Join and union data Transform data Data security Analyze Workbook basics Build a workbook Data elements Tables Write code Query About Sigma agents (Beta) Manage workbooks Manage a workbook Document templates Workbook lifecycle Workbook performance Manage queries Chart Intro to charts Build a chart Customize a chart Filter Filter data Intro to control elements Work with controls Design UI elements Workbook formatting Build apps About Sigma AI apps Add or edit data Design layouts Add logic and interactivity Build reports Reports overview Tutorial: Build and export a sales report Build and customize reports Convert workbooks to reports Share and export reports Interact Ask questions of data with AI Interact with AI tools Interact with workbooks Interact with charts Collaborate in workbooks Search for content in your organization Manage authentication Share Share a workbook, data model, or report Share a folder Share templates Send or schedule workbook exports Export data Manage scheduled exports About exporting data Calculate Metrics Custom functions Embed Intro to embedded analytics Publi"
+  },
+  "fivetran_sap": {
+    "url": "https://fivetran.com/docs/connectors/applications/sap",
+    "status": "not_found_or_error",
+    "exists": false,
+    "title": "Not Found | Fivetran",
+    "headings": [
+      "# We couldn't find the documentation page you requested. Try the docs search function or contact our support team.",
+      "## Fivetran's Use of Cookies"
+    ],
+    "text_snippet": "Not Found | Fivetran We couldn't find the documentation page you requested. Try the docs search function or contact our support team. Docs Contact support Privacy Policy Terms of Service \u00a9 2026 Fivetran Inc. Fivetran's Use of Cookies By clicking \"Accept All Cookies\", you consent to the storage of cookies on your device for improved site navigation, analyzing site usage, and supporting our marketing efforts. Refer to our Privacy Notice section on \"Cookies and similar tracking technology\" for more details. Accept All Cookies Personalize My Choices"
+  },
+  "fivetran_netsuite": {
+    "url": "https://fivetran.com/docs/connectors/applications/netsuite",
+    "status": "not_found_or_error",
+    "exists": false,
+    "title": "Not Found | Fivetran",
+    "headings": [
+      "# We couldn't find the documentation page you requested. Try the docs search function or contact our support team.",
+      "## Fivetran's Use of Cookies"
+    ],
+    "text_snippet": "Not Found | Fivetran We couldn't find the documentation page you requested. Try the docs search function or contact our support team. Docs Contact support Privacy Policy Terms of Service \u00a9 2026 Fivetran Inc. Fivetran's Use of Cookies By clicking \"Accept All Cookies\", you consent to the storage of cookies on your device for improved site navigation, analyzing site usage, and supporting our marketing efforts. Refer to our Privacy Notice section on \"Cookies and similar tracking technology\" for more details. Accept All Cookies Personalize My Choices"
+  },
+  "fivetran_sage_intacct": {
+    "url": "https://fivetran.com/docs/connectors/applications/sage-intacct",
+    "status": "exists",
+    "exists": true,
+    "title": "Sage Intacct data connector by Fivetran | Fivetran documentation",
+    "headings": [
+      "# Sage Intacct",
+      "## Features",
+      "## Supported deployment models",
+      "## Setup guide",
+      "## Sync overview",
+      "## Schema information",
+      "## Fivetran's Use of Cookies",
+      "### Capture deletes",
+      "### GL_DETAILSync Strategy",
+      "### Custom fields"
+    ],
+    "text_snippet": "Sage Intacct data connector by Fivetran | Fivetran documentation Fivetran documentation Search the docs / Sign In Start Trial Getting Started Core Concepts Connectors Applications Reporting Connectors Lite Connectors 15Five 360Learning 7shifts Absorb LMS AccuLynx ActiveCampaign Acumatica Ada Adform Adjust Adobe Analytics Adobe Analytics Data Feed Adobe Commerce Adobe Workfront ADP Workforce Now AdRoll Adyen Affinity Afterpay Aha! Aircall Airtable Akamai Akeneo Alation Alchemer Algolia Alida Amazon Ads Amazon Attribution Amazon CloudFront Amazon DSP Amazon Selling Partner Amplitude Anaplan Anvyl Apigee Edge Apollo Appcues Appfigures Apple App Store Apple Search Ads AppLovin AppsFlyer Asana Ascend by Partnerize Ashby Assembled Asset Panda Atlassian Compass Attentive Attio Aumni Aura from Unity Auth0 Autodesk BIM 360 & Construction Cloud AvantLink Awin AWS CloudTrail AWS Cost and Usage Reports AWS Inventory Azure DevOps Backbone PLM BallotReady BambooHR Bazaarvoice Betterworks BigCommerce Bigin by Zoho CRM BigMarker BillingPlatform Bing Webmaster Tools Birdeye Bitly Bizzabo Blackboard Boostr Braintree Branch Brave Ads Braze Breathe HR Brevo Brex Brightcove Brightflag Brightpearl Brivo Buildium Buildkite Buzzsprout Bynder Cabcharge Cal.com Calabrio Calendly CallRail Campaign Monitor Campfire Canny Canvas by Instructure Canvas Data 2 by Instructure CaptivateIQ Care Quality Commission Castor EDC Centra Ceridian Dayforce Certinia Chameleon Chargebee ChargeDesk ChartHop ChartMogul Checkout.com Checkr Chorus Churnkey ChurnZero Cimis Cin7 Cin7 Core Circle Community Platform CircleCI CJ Commission Detail Clari Claude Claude Compliance Clazar ClickUp Clockify Clockodo Close Cloudbeds Cloudflare Analytics CloudTalk Clubspeed Coalesce Coassemble Coda Codefresh Collibra Column commercetools Compliance Checkpoint Concord Confluence Consensus Demo Automation Platform Constant Contact Contrast Security Copper Cornerstone Coupa Credly Criteo Criteo Retail Media Crossbeam crowd.dev Cru"
+  },
+  "fivetran_oracle_ebs": {
+    "url": "https://fivetran.com/docs/connectors/applications/oracle-ebs",
+    "status": "exists",
+    "exists": true,
+    "title": "Oracle EBS | Fivetran documentation",
+    "headings": [
+      "# Oracle E-Business Suite",
+      "## Features",
+      "## Supported deployment models",
+      "## Setup guide",
+      "## Sync overview",
+      "## Schema information",
+      "## Fivetran's Use of Cookies"
+    ],
+    "text_snippet": "Oracle EBS | Fivetran documentation Fivetran documentation Search the docs / Sign In Start Trial Getting Started Core Concepts Connectors Applications Reporting Connectors Lite Connectors 15Five 360Learning 7shifts Absorb LMS AccuLynx ActiveCampaign Acumatica Ada Adform Adjust Adobe Analytics Adobe Analytics Data Feed Adobe Commerce Adobe Workfront ADP Workforce Now AdRoll Adyen Affinity Afterpay Aha! Aircall Airtable Akamai Akeneo Alation Alchemer Algolia Alida Amazon Ads Amazon Attribution Amazon CloudFront Amazon DSP Amazon Selling Partner Amplitude Anaplan Anvyl Apigee Edge Apollo Appcues Appfigures Apple App Store Apple Search Ads AppLovin AppsFlyer Asana Ascend by Partnerize Ashby Assembled Asset Panda Atlassian Compass Attentive Attio Aumni Aura from Unity Auth0 Autodesk BIM 360 & Construction Cloud AvantLink Awin AWS CloudTrail AWS Cost and Usage Reports AWS Inventory Azure DevOps Backbone PLM BallotReady BambooHR Bazaarvoice Betterworks BigCommerce Bigin by Zoho CRM BigMarker BillingPlatform Bing Webmaster Tools Birdeye Bitly Bizzabo Blackboard Boostr Braintree Branch Brave Ads Braze Breathe HR Brevo Brex Brightcove Brightflag Brightpearl Brivo Buildium Buildkite Buzzsprout Bynder Cabcharge Cal.com Calabrio Calendly CallRail Campaign Monitor Campfire Canny Canvas by Instructure Canvas Data 2 by Instructure CaptivateIQ Care Quality Commission Castor EDC Centra Ceridian Dayforce Certinia Chameleon Chargebee ChargeDesk ChartHop ChartMogul Checkout.com Checkr Chorus Churnkey ChurnZero Cimis Cin7 Cin7 Core Circle Community Platform CircleCI CJ Commission Detail Clari Claude Claude Compliance Clazar ClickUp Clockify Clockodo Close Cloudbeds Cloudflare Analytics CloudTalk Clubspeed Coalesce Coassemble Coda Codefresh Collibra Column commercetools Compliance Checkpoint Concord Confluence Consensus Demo Automation Platform Constant Contact Contrast Security Copper Cornerstone Coupa Credly Criteo Criteo Retail Media Crossbeam crowd.dev Crunchbase Cube Culture Amp Cust"
+  },
+  "fivetran_dynamics365": {
+    "url": "https://fivetran.com/docs/connectors/applications/dynamics-365",
+    "status": "not_found_or_error",
+    "exists": false,
+    "title": "Not Found | Fivetran",
+    "headings": [
+      "# We couldn't find the documentation page you requested. Try the docs search function or contact our support team.",
+      "## Fivetran's Use of Cookies"
+    ],
+    "text_snippet": "Not Found | Fivetran We couldn't find the documentation page you requested. Try the docs search function or contact our support team. Docs Contact support Privacy Policy Terms of Service \u00a9 2026 Fivetran Inc. Fivetran's Use of Cookies By clicking \"Accept All Cookies\", you consent to the storage of cookies on your device for improved site navigation, analyzing site usage, and supporting our marketing efforts. Refer to our Privacy Notice section on \"Cookies and similar tracking technology\" for more details. Accept All Cookies Personalize My Choices"
+  },
+  "fivetran_epicor": {
+    "url": "https://fivetran.com/docs/connectors/applications/epicor",
+    "status": "not_found_or_error",
+    "exists": false,
+    "title": "Not Found | Fivetran",
+    "headings": [
+      "# We couldn't find the documentation page you requested. Try the docs search function or contact our support team.",
+      "## Fivetran's Use of Cookies"
+    ],
+    "text_snippet": "Not Found | Fivetran We couldn't find the documentation page you requested. Try the docs search function or contact our support team. Docs Contact support Privacy Policy Terms of Service \u00a9 2026 Fivetran Inc. Fivetran's Use of Cookies By clicking \"Accept All Cookies\", you consent to the storage of cookies on your device for improved site navigation, analyzing site usage, and supporting our marketing efforts. Refer to our Privacy Notice section on \"Cookies and similar tracking technology\" for more details. Accept All Cookies Personalize My Choices"
+  },
+  "fivetran_square": {
+    "url": "https://fivetran.com/docs/connectors/applications/square",
+    "status": "exists",
+    "exists": true,
+    "title": "Square to destination | Fivetran",
+    "headings": [
+      "# Square",
+      "## Features",
+      "## Supported deployment models",
+      "## Setup guide",
+      "## Sync overview",
+      "## Schema information",
+      "## Fivetran's Use of Cookies"
+    ],
+    "text_snippet": "Square to destination | Fivetran Fivetran documentation Search the docs / Sign In Start Trial Getting Started Core Concepts Connectors Applications Reporting Connectors Lite Connectors 15Five 360Learning 7shifts Absorb LMS AccuLynx ActiveCampaign Acumatica Ada Adform Adjust Adobe Analytics Adobe Analytics Data Feed Adobe Commerce Adobe Workfront ADP Workforce Now AdRoll Adyen Affinity Afterpay Aha! Aircall Airtable Akamai Akeneo Alation Alchemer Algolia Alida Amazon Ads Amazon Attribution Amazon CloudFront Amazon DSP Amazon Selling Partner Amplitude Anaplan Anvyl Apigee Edge Apollo Appcues Appfigures Apple App Store Apple Search Ads AppLovin AppsFlyer Asana Ascend by Partnerize Ashby Assembled Asset Panda Atlassian Compass Attentive Attio Aumni Aura from Unity Auth0 Autodesk BIM 360 & Construction Cloud AvantLink Awin AWS CloudTrail AWS Cost and Usage Reports AWS Inventory Azure DevOps Backbone PLM BallotReady BambooHR Bazaarvoice Betterworks BigCommerce Bigin by Zoho CRM BigMarker BillingPlatform Bing Webmaster Tools Birdeye Bitly Bizzabo Blackboard Boostr Braintree Branch Brave Ads Braze Breathe HR Brevo Brex Brightcove Brightflag Brightpearl Brivo Buildium Buildkite Buzzsprout Bynder Cabcharge Cal.com Calabrio Calendly CallRail Campaign Monitor Campfire Canny Canvas by Instructure Canvas Data 2 by Instructure CaptivateIQ Care Quality Commission Castor EDC Centra Ceridian Dayforce Certinia Chameleon Chargebee ChargeDesk ChartHop ChartMogul Checkout.com Checkr Chorus Churnkey ChurnZero Cimis Cin7 Cin7 Core Circle Community Platform CircleCI CJ Commission Detail Clari Claude Claude Compliance Clazar ClickUp Clockify Clockodo Close Cloudbeds Cloudflare Analytics CloudTalk Clubspeed Coalesce Coassemble Coda Codefresh Collibra Column commercetools Compliance Checkpoint Concord Confluence Consensus Demo Automation Platform Constant Contact Contrast Security Copper Cornerstone Coupa Credly Criteo Criteo Retail Media Crossbeam crowd.dev Crunchbase Cube Culture Amp Custome"
+  },
+  "fivetran_toast": {
+    "url": "https://fivetran.com/docs/connectors/applications/toast",
+    "status": "exists",
+    "exists": true,
+    "title": "Toast data connector by Fivetran | Fivetran documentation",
+    "headings": [
+      "# ToastConnector SDK",
+      "## What is Connector SDK?",
+      "## Resources for building a Toast connector",
+      "## Fivetran's Use of Cookies"
+    ],
+    "text_snippet": "Toast data connector by Fivetran | Fivetran documentation Fivetran documentation Search the docs / Sign In Start Trial Getting Started Core Concepts Connectors Applications Reporting Connectors Lite Connectors 15Five 360Learning 7shifts Absorb LMS AccuLynx ActiveCampaign Acumatica Ada Adform Adjust Adobe Analytics Adobe Analytics Data Feed Adobe Commerce Adobe Workfront ADP Workforce Now AdRoll Adyen Affinity Afterpay Aha! Aircall Airtable Akamai Akeneo Alation Alchemer Algolia Alida Amazon Ads Amazon Attribution Amazon CloudFront Amazon DSP Amazon Selling Partner Amplitude Anaplan Anvyl Apigee Edge Apollo Appcues Appfigures Apple App Store Apple Search Ads AppLovin AppsFlyer Asana Ascend by Partnerize Ashby Assembled Asset Panda Atlassian Compass Attentive Attio Aumni Aura from Unity Auth0 Autodesk BIM 360 & Construction Cloud AvantLink Awin AWS CloudTrail AWS Cost and Usage Reports AWS Inventory Azure DevOps Backbone PLM BallotReady BambooHR Bazaarvoice Betterworks BigCommerce Bigin by Zoho CRM BigMarker BillingPlatform Bing Webmaster Tools Birdeye Bitly Bizzabo Blackboard Boostr Braintree Branch Brave Ads Braze Breathe HR Brevo Brex Brightcove Brightflag Brightpearl Brivo Buildium Buildkite Buzzsprout Bynder Cabcharge Cal.com Calabrio Calendly CallRail Campaign Monitor Campfire Canny Canvas by Instructure Canvas Data 2 by Instructure CaptivateIQ Care Quality Commission Castor EDC Centra Ceridian Dayforce Certinia Chameleon Chargebee ChargeDesk ChartHop ChartMogul Checkout.com Checkr Chorus Churnkey ChurnZero Cimis Cin7 Cin7 Core Circle Community Platform CircleCI CJ Commission Detail Clari Claude Claude Compliance Clazar ClickUp Clockify Clockodo Close Cloudbeds Cloudflare Analytics CloudTalk Clubspeed Coalesce Coassemble Coda Codefresh Collibra Column commercetools Compliance Checkpoint Concord Confluence Consensus Demo Automation Platform Constant Contact Contrast Security Copper Cornerstone Coupa Credly Criteo Criteo Retail Media Crossbeam crowd.dev Crunchbase"
+  },
+  "fivetran_lightspeed": {
+    "url": "https://fivetran.com/docs/connectors/applications/lightspeed",
+    "status": "not_found_or_error",
+    "exists": false,
+    "title": "Not Found | Fivetran",
+    "headings": [
+      "# We couldn't find the documentation page you requested. Try the docs search function or contact our support team.",
+      "## Fivetran's Use of Cookies"
+    ],
+    "text_snippet": "Not Found | Fivetran We couldn't find the documentation page you requested. Try the docs search function or contact our support team. Docs Contact support Privacy Policy Terms of Service \u00a9 2026 Fivetran Inc. Fivetran's Use of Cookies By clicking \"Accept All Cookies\", you consent to the storage of cookies on your device for improved site navigation, analyzing site usage, and supporting our marketing efforts. Refer to our Privacy Notice section on \"Cookies and similar tracking technology\" for more details. Accept All Cookies Personalize My Choices"
+  },
+  "airbyte_netsuite": {
+    "url": "https://docs.airbyte.com/integrations/sources/netsuite",
+    "status": "exists",
+    "exists": true,
+    "title": "Netsuite Connector | Airbyte Documentation",
+    "headings": [
+      "# Oracle Netsuite",
+      "## Prerequisites\u200b",
+      "## Airbyte OSS and Airbyte Cloud\u200b",
+      "## Setup guide\u200b",
+      "## Supported sync modes\u200b",
+      "## Supported Streams\u200b",
+      "## Performance considerations\u200b",
+      "## IP allow list\u200b",
+      "## Reference\u200b",
+      "## Changelog\u200b",
+      "### Step 1: Create NetSuite account\u200b",
+      "### Step 2: Setup NetSuite account\u200b",
+      "### Step 3: Set up the source connector in Airbyte\u200b",
+      "### For Airbyte Cloud:\u200b",
+      "### For Airbyte OSS:\u200b"
+    ],
+    "text_snippet": "Netsuite Connector | Airbyte Documentation Opens in a new window Opens an external website Opens an external website in a new window This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. By clicking \u2018Accept,\u2019 you understand your information may be disclosed to our third-party partners. To learn more, view the following link: Privacy Policy Skip to main content Try Airbyte Agents ! No credit card needed. Docs Agents Data Replication Platform Connectors Developers Release notes Community Status Ask AI Search Ctrl K Connectors Sources Airbyte Marketplace 100ms 7shifts ActiveCampaign Acuity Scheduling Adjust Adobe Commerce (Magento) AgileCRM Aha API Airbyte Aircall Akeneo Algolia Alpaca Broker API Alpha Vantage Amazon SQS Apify Dataset Appcues Appfigures Appfollow Apple Ads (Apple Search Ads) AppsFlyer Appstore Apptivo Asana Ashby AssemblyAI Auth0 Aviationstack Avni AWIN Advertiser AWS CloudTrail Azure Table Storage Babelforce BambooHR Basecamp Beamer BigCommerce BigMailer BigQuery Bitly Blogger Bluetally BoldSign Box Box Data Extract Braintree Braze Breezometer Breezy HR Brevo Brex Bugsnag Buildkite Bunny RevOps Buzzsprout Cal.com Calendly CallRail Campaign Monitor Campayn Canny Capsule CRM Captain Data Care Quality Commission Cart.com Castor EDC Chameleon Chargedesk Chargify Chartmogul Chift churnkey CIMIS Cin7 Inventory API Circleci Cisco Meraki Clarifai Claude Clazar ClickHouse ClickUp API Clockify Clockodo Close.com Cloudbeds Coassemble CockroachDB Coda Codefresh CoinAPI CoinGecko Coins Coinmarketcap API Commcare Commercetools Commission Junction (CJ Affiliate) Concord Configcat API Confluence ConvertKit Convex Copper Couchbase Countercyclical Courier Criteo Marketing Curve Customer.io Customerly Datadog DataGen DataScope Db2 DBT Delighted Deputy Devin AI Ding Connect Discord Display & Video 360 Dixa Dockerhub Docuseal Dolibarr Dremio Drift Drip Dropbox Sign Dr"
+  },
+  "airbyte_sap": {
+    "url": "https://docs.airbyte.com/integrations/sources/sap-business-bydesign",
+    "status": "not_found_or_error",
+    "exists": false,
+    "title": "Airbyte Docs",
+    "headings": [
+      "# Page Not Found"
+    ],
+    "text_snippet": "Airbyte Docs Opens in a new window Opens an external website Opens an external website in a new window This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. By clicking \u2018Accept,\u2019 you understand your information may be disclosed to our third-party partners. Privacy Policy Accept Deny Non-Essential Skip to main content Try Airbyte Agents ! No credit card needed. Docs Agents Data Replication Platform Connectors Developers Release notes Community Status Ask AI Search Ctrl K Page Not Found We could not find what you were looking for. Please contact the owner of the site that linked you to the original URL and let them know their link is broken."
+  },
+  "airbyte_square": {
+    "url": "https://airbyte.com/connectors/square",
+    "status": "exists",
+    "exists": true,
+    "title": "Square ETL | Open-source Data Integration | Airbyte",
+    "headings": [
+      "# Open-source ETL from Square",
+      "## Trusted by AI and Data leaders",
+      "## FAQs",
+      "## Build withAirbyte",
+      "### Setup in 3 easy steps",
+      "### Why Airbyte?",
+      "### Connector Marketplace",
+      "### Gen AI Workflows",
+      "### Manage Pipelines",
+      "### Ensure Data Security",
+      "### Ready to get the most out of your data?"
+    ],
+    "text_snippet": "Square ETL | Open-source Data Integration | Airbyte New: Airbyte Agents. Context-aware AI, built on your data. Agents Data replication Resources Connectors Docs Pricing Sign in Talk to us Try it free Connectors / Square Data replication Open-source ETL from Square Square created innovative technology to aggregate merchant services and mobile payments into one easy-to-use service. With the goal of simplifying commerce through technology, Square offers mobile payment capability to businesses and individuals, helping them manage business and access financing in one place. Their free Cash App provides mobile users the ability to send and receive money, and their free Square Point-of-Sale application allows merchants to process payments using a smartphone. Try it free Talk to sales Setup in 3 easy steps Start moving your data securely and reliably to any destination. Setup Source Authenticate securely with your instance using OAuth or API keys. Choose Destination Select from 50+ data warehouses, lakes, or databases to load your extracted data. Configure Connection Select streams, sync frequency, and sync modes (Full Refresh or Incremental). Why Airbyte? Airbyte is the only unified data movement platform built on an open standard, uniquely positioned for connector extensibility and AI workflows. Connector Marketplace Gen AI Workflows Manage Pipelines Ensure Data Security Syncing data from is only one of your 1,000 future data pipeline needs. Leverage the largest Marketplace of 600+ pre-built connectors. Join 2,000 + data engineers who built 7,000+ custom connectors in minutes with low-code/no-code Connector Builder or AI Assistant. Connector Builder Create context for AI agents Airbyte's pipelines transfer structured and unstructured data together for metadata preservation. With support for flexible destinations such as Iceberg, Airbyte is the ideal data movement solution for agentic applications. Start building Any specific way you would like to sync data from ? Airbyte "
+  },
+  "airbyte_oracle": {
+    "url": "https://docs.airbyte.com/integrations/sources/oracle",
+    "status": "exists",
+    "exists": true,
+    "title": "Oracle DB Connector | Airbyte Documentation",
+    "headings": [
+      "# Oracle DB",
+      "## Features\u200b",
+      "## Prerequisites\u200b",
+      "## Setup guide\u200b",
+      "## Connection via SSH Tunnel\u200b",
+      "## Data Type Mapping\u200b",
+      "## Encryption options\u200b",
+      "## IP allow list\u200b",
+      "## Reference\u200b",
+      "## Changelog\u200b",
+      "### Step 1: Confirm your database is accessible from the machine running Airbyte\u200b",
+      "### Step 2: Create a dedicated read-only user with access to the relevant tables (recommended but optional)\u200b",
+      "### Step 3: Configure connection type and schemas\u200b",
+      "### Step 4: Additional JDBC configuration (optional)\u200b",
+      "### Generating an SSH Key Pair\u200b"
+    ],
+    "text_snippet": "Oracle DB Connector | Airbyte Documentation Opens in a new window Opens an external website Opens an external website in a new window This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. By clicking \u2018Accept,\u2019 you understand your information may be disclosed to our third-party partners. To learn more, view the following link: Privacy Policy Skip to main content Try Airbyte Agents ! No credit card needed. Docs Agents Data Replication Platform Connectors Developers Release notes Community Status Ask AI Search Ctrl K Connectors Sources Airbyte Marketplace 100ms 7shifts ActiveCampaign Acuity Scheduling Adjust Adobe Commerce (Magento) AgileCRM Aha API Airbyte Aircall Akeneo Algolia Alpaca Broker API Alpha Vantage Amazon SQS Apify Dataset Appcues Appfigures Appfollow Apple Ads (Apple Search Ads) AppsFlyer Appstore Apptivo Asana Ashby AssemblyAI Auth0 Aviationstack Avni AWIN Advertiser AWS CloudTrail Azure Table Storage Babelforce BambooHR Basecamp Beamer BigCommerce BigMailer BigQuery Bitly Blogger Bluetally BoldSign Box Box Data Extract Braintree Braze Breezometer Breezy HR Brevo Brex Bugsnag Buildkite Bunny RevOps Buzzsprout Cal.com Calendly CallRail Campaign Monitor Campayn Canny Capsule CRM Captain Data Care Quality Commission Cart.com Castor EDC Chameleon Chargedesk Chargify Chartmogul Chift churnkey CIMIS Cin7 Inventory API Circleci Cisco Meraki Clarifai Claude Clazar ClickHouse ClickUp API Clockify Clockodo Close.com Cloudbeds Coassemble CockroachDB Coda Codefresh CoinAPI CoinGecko Coins Coinmarketcap API Commcare Commercetools Commission Junction (CJ Affiliate) Concord Configcat API Confluence ConvertKit Convex Copper Couchbase Countercyclical Courier Criteo Marketing Curve Customer.io Customerly Datadog DataGen DataScope Db2 DBT Delighted Deputy Devin AI Ding Connect Discord Display & Video 360 Dixa Dockerhub Docuseal Dolibarr Dremio Drift Drip Dropbox Sign D"
+  },
+  "airbyte_mssql": {
+    "url": "https://docs.airbyte.com/integrations/sources/mssql",
+    "status": "exists",
+    "exists": true,
+    "title": "Microsoft SQL Server (MSSQL) Connector | Airbyte Documentation",
+    "headings": [
+      "# Microsoft SQL Server (MSSQL)",
+      "## Features\u200b",
+      "## Getting Started\u200b",
+      "## Authentication with Microsoft Entra ID\u200b",
+      "## MSSQL Replication Modes\u200b",
+      "## Connection to MSSQL via an SSH Tunnel\u200b",
+      "## Data type mapping\u200b",
+      "## Upgrading to version 4.3.0 and above\u200b",
+      "## Upgrading from 0.4.17 and older versions to 0.4.18 and newer versions\u200b",
+      "## IP allow list\u200b",
+      "## Reference\u200b",
+      "## Changelog\u200b",
+      "### Prerequisites\u200b",
+      "### Configuration\u200b",
+      "### Incremental Syncs\u200b"
+    ],
+    "text_snippet": "Microsoft SQL Server (MSSQL) Connector | Airbyte Documentation Opens in a new window Opens an external website Opens an external website in a new window This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. By clicking \u2018Accept,\u2019 you understand your information may be disclosed to our third-party partners. To learn more, view the following link: Privacy Policy Skip to main content Try Airbyte Agents ! No credit card needed. Docs Agents Data Replication Platform Connectors Developers Release notes Community Status Ask AI Search Ctrl K Connectors Sources Airbyte Airtable Amazon Ads Amazon Seller Partner Amplitude Azure Blob Storage Bing Ads Chargebee Facebook Marketing File (CSV, JSON, Excel, Feather, Parquet) Freshdesk GitHub GitLab Google Ads Google Analytics 4 (GA4) Google Cloud Storage (GCS) Google Drive Google Search Console Google Sheets Harvest HubSpot Instagram Intercom Jira Klaviyo LinkedIn Ads Mailchimp Monday Mongo DB MS SQL Server (MSSQL) Troubleshooting MySQL Notion Paypal Pinterest Postgres S3 Salesforce Sendgrid Sentry Shopify Slack Snapchat Marketing Snowflake Source ServiceNow Stripe TikTok Marketing Twilio Typeform WooCommerce Zendesk Chat Zendesk Support Zendesk Talk Marketplace Enterprise Destinations Airbyte Marketplace Enterprise Connector support levels Custom or New Connector Windows - Browsing Local File Output Faster sync speed Connectors Sources Airbyte MS SQL Server (MSSQL) On this page Microsoft SQL Server (MSSQL) Copy Page Availability Core Standard Plus Pro Enterprise Flex Self-Managed Enterprise PyAirbyte Support Level Airbyte Connector Version 5.0.0 (last updated a month ago) Sync Success Rate High Usage Rate High Data workers used 0.5 per sync ( Learn more ) Definition ID b5ea17b1-f170-46dc-bc31-cc744ca984c1 Airbyte's certified MSSQL connector offers the following features: Multiple methods of keeping your data fresh, including Cha"
+  },
+  "airbyte_mysql": {
+    "url": "https://docs.airbyte.com/integrations/sources/mysql",
+    "status": "exists",
+    "exists": true,
+    "title": "MySQL Connector | Airbyte Documentation",
+    "headings": [
+      "# MySQL",
+      "## Quick Start\u200b",
+      "## MySQL Replication Modes\u200b",
+      "## Connecting with SSL or SSH Tunneling\u200b",
+      "## Limitations & Troubleshooting\u200b",
+      "## Data Type Mapping\u200b",
+      "## IP allow list\u200b",
+      "## Reference\u200b",
+      "## Changelog\u200b",
+      "### Change Data Capture (CDC)\u200b",
+      "### Standard\u200b",
+      "### SSL Modes\u200b",
+      "### Connection via SSH Tunnel\u200b",
+      "### Config fields reference"
+    ],
+    "text_snippet": "MySQL Connector | Airbyte Documentation Opens in a new window Opens an external website Opens an external website in a new window This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. By clicking \u2018Accept,\u2019 you understand your information may be disclosed to our third-party partners. Privacy Policy Accept Deny Non-Essential Skip to main content Try Airbyte Agents ! No credit card needed. Docs Agents Data Replication Platform Connectors Developers Release notes Community Status Ask AI Search Ctrl K Connectors Sources Airbyte Airtable Amazon Ads Amazon Seller Partner Amplitude Azure Blob Storage Bing Ads Chargebee Facebook Marketing File (CSV, JSON, Excel, Feather, Parquet) Freshdesk GitHub GitLab Google Ads Google Analytics 4 (GA4) Google Cloud Storage (GCS) Google Drive Google Search Console Google Sheets Harvest HubSpot Instagram Intercom Jira Klaviyo LinkedIn Ads Mailchimp Monday Mongo DB MS SQL Server (MSSQL) MySQL Troubleshooting Notion Paypal Pinterest Postgres S3 Salesforce Sendgrid Sentry Shopify Slack Snapchat Marketing Snowflake Source ServiceNow Stripe TikTok Marketing Twilio Typeform WooCommerce Zendesk Chat Zendesk Support Zendesk Talk Marketplace Enterprise Destinations Airbyte Marketplace Enterprise Connector support levels Custom or New Connector Windows - Browsing Local File Output Faster sync speed Connectors Sources Airbyte MySQL On this page MySQL Copy Page Availability Core Standard Plus Pro Enterprise Flex Self-Managed Enterprise PyAirbyte Support Level Airbyte Connector Version 3.53.1 (last updated 15 days ago) Sync Success Rate High Usage Rate High Data workers used 0.5 per sync ( Learn more ) Definition ID 435bb9a5-7887-4809-aa58-28c27df0d7ad Airbyte's certified MySQL connector offers the following features: Multiple methods of keeping your data fresh, including Change Data Capture (CDC) using the binlog . All available sync modes , provid"
+  },
+  "powerbi_connector_list": {
+    "url": "https://learn.microsoft.com/en-us/power-query/connectors/",
+    "status": "exists",
+    "exists": true,
+    "title": "List of all Power Query connectors - Power Query | Microsoft Learn",
+    "headings": [
+      "# Connectors in Power Query",
+      "## In this article",
+      "## A",
+      "## B",
+      "## C",
+      "## D",
+      "## E",
+      "## F",
+      "## G",
+      "## H",
+      "## I",
+      "## J",
+      "## K",
+      "## L",
+      "## M"
+    ],
+    "text_snippet": "List of all Power Query connectors - Power Query | Microsoft Learn Skip to main content Skip to Ask Learn chat experience This browser is no longer supported. Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support. Download Microsoft Edge More info about Internet Explorer and Microsoft Edge Learn Suggestions will filter as you type Sign in Profile Analytics Settings Sign out Learn Documentation All product documentation Azure documentation Dynamics 365 documentation Microsoft Copilot documentation Microsoft 365 documentation Power Platform documentation Code samples Troubleshooting documentation Watch on demand Microsoft Build Build, ship, and scale with AI-first tools and platforms. Training & Labs All training Azure training Dynamics 365 training Microsoft Copilot training Microsoft 365 training Microsoft Power Platform training Labs Credentials Career paths Watch on demand Microsoft Build Build, ship, and scale with AI-first tools and platforms. Q&A Ask a question Azure questions Windows questions Microsoft 365 questions Microsoft Outlook questions Microsoft Teams questions Popular tags All questions Watch on demand Microsoft Build Build, ship, and scale with AI-first tools and platforms. Topics Agents Key concepts and resources for agentic computing Artificial intelligence Curated resources for AI fluency with apps and services DevOps DevOps practices, Git version control and Agile methods Learn for Organizations Curated offerings from Microsoft to boost your team\u2019s technical skills Security Guidance to help you tackle security challenges Startups hub Technical guidance to move toward enterprise readiness Assessments Interactive guidance with custom recommendations Student hub Self-paced and interactive training for students Educator center Resources for educators to bring technical innovation in their classroom Watch on demand Microsoft Build Build, ship, and scale with AI-first tools and platforms. Suggestio"
+  }
+}
