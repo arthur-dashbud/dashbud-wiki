@@ -1,0 +1,158 @@
+# omni — Site Map
+_Base: https://omni.co | Discovered: 2026-07-30T12:41:12 | 155 pages_
+
+- `/about` [NAV] — About
+- `/ai` [NAV] — AI
+- `/articles` [NAV] — Articles
+- `/articles/best-ai-powered-bi-tools-2026` — [sitemap] /articles/best-ai-powered-bi-tools-2026
+- `/articles/best-bi-tools-2026` — [sitemap] /articles/best-bi-tools-2026
+- `/articles/best-bi-tools-for-data-visualization-2026-governed-charts-custom-viz-and-ai-dashboard-builders` — [sitemap] /articles/best-bi-tools-for-data-visualization-2026-governed-charts-custom-viz-and-ai-dashboard-builders
+- `/articles/best-bi-tools-for-databricks-teams-2026` — [sitemap] /articles/best-bi-tools-for-databricks-teams-2026
+- `/articles/best-bi-tools-for-dbt-teams-governed-semantic-layer-ai-queries-and-embedded-analytics-2026` — [sitemap] /articles/best-bi-tools-for-dbt-teams-governed-semantic-layer-ai-queries-and-embedded-analytics-2026
+- `/articles/best-bi-tools-for-snowflake-teams-2026` — [sitemap] /articles/best-bi-tools-for-snowflake-teams-2026
+- `/articles/best-business-analytics-tools-for-self-service-2026` — [sitemap] /articles/best-business-analytics-tools-for-self-service-2026
+- `/articles/best-dashboard-software-2026` — [sitemap] /articles/best-dashboard-software-2026
+- `/articles/best-embedded-analytics-tools-2026` — [sitemap] /articles/best-embedded-analytics-tools-2026
+- `/articles/best-looker-alternatives-for-ai-analytics-2026` — [sitemap] /articles/best-looker-alternatives-for-ai-analytics-2026
+- `/articles/best-power-bi-alternatives-for-modern-bi-teams-2026` — [sitemap] /articles/best-power-bi-alternatives-for-modern-bi-teams-2026
+- `/articles/best-semantic-layer-for-ai-and-bi-2026` — [sitemap] /articles/best-semantic-layer-for-ai-and-bi-2026
+- `/articles/best-tableau-alternatives-for-modern-data-teams-2026` — [sitemap] /articles/best-tableau-alternatives-for-modern-data-teams-2026
+- `/articles/best-white-label-embedded-analytics-platforms-2026` — [sitemap] /articles/best-white-label-embedded-analytics-platforms-2026
+- `/articles/data-visualization-best-practices-for-better-decision-making` — [sitemap] /articles/data-visualization-best-practices-for-better-decision-making
+- `/articles/how-to-implement-embedded-analytics-for-saas-products` — [sitemap] /articles/how-to-implement-embedded-analytics-for-saas-products
+- `/articles/older/2` — [sitemap] /articles/older/2
+- `/articles/self-serve-analytics-for-marketing-and-sales-best-tools-for-non-technical-teams-2026` — [sitemap] /articles/self-serve-analytics-for-marketing-and-sales-best-tools-for-non-technical-teams-2026
+- `/business-intelligence` [NAV] — Business Intelligence
+- `/calculations` — [sitemap] /calculations
+- `/compare` — [sitemap] /compare
+- `/context-modeling` — [sitemap] /context-modeling
+- `/customer-case-studies` [NAV] — Case Studies
+- `/customer-support` [NAV] — Customer Support
+- `/data-input` — [sitemap] /data-input
+- `/data-modeling` — [sitemap] /data-modeling
+- `/databricks` [NAV] — Omni + Databricks
+- `/demo` [NAV] — Free Trial
+- `/demos` — [sitemap] /demos
+- `/demos/20240329` — [sitemap] /demos/20240329
+- `/demos/20240405` — [sitemap] /demos/20240405
+- `/demos/20240412` — [sitemap] /demos/20240412
+- `/demos/20240419` — [sitemap] /demos/20240419
+- `/demos/20240426` — [sitemap] /demos/20240426
+- `/demos/20240503` — [sitemap] /demos/20240503
+- `/demos/20240510` — [sitemap] /demos/20240510
+- `/demos/20240517` — [sitemap] /demos/20240517
+- `/demos/20240524` — [sitemap] /demos/20240524
+- `/demos/20240531` — [sitemap] /demos/20240531
+- `/demos/20240607` — [sitemap] /demos/20240607
+- `/demos/20240614` — [sitemap] /demos/20240614
+- `/demos/20240621` — [sitemap] /demos/20240621
+- `/demos/20240628` — [sitemap] /demos/20240628
+- `/demos/20240708` — [sitemap] /demos/20240708
+- `/demos/20240712` — [sitemap] /demos/20240712
+- `/demos/20240719` — [sitemap] /demos/20240719
+- `/demos/20240726` — [sitemap] /demos/20240726
+- `/demos/20240802` — [sitemap] /demos/20240802
+- `/demos/20240809` — [sitemap] /demos/20240809
+- `/demos/20240816` — [sitemap] /demos/20240816
+- `/demos/20240823` — [sitemap] /demos/20240823
+- `/demos/20240830` — [sitemap] /demos/20240830
+- `/demos/20240906` — [sitemap] /demos/20240906
+- `/demos/20240913` — [sitemap] /demos/20240913
+- `/demos/20240920` — [sitemap] /demos/20240920
+- `/demos/20240927` — [sitemap] /demos/20240927
+- `/demos/20241004` — [sitemap] /demos/20241004
+- `/demos/20241011` — [sitemap] /demos/20241011
+- `/demos/20241018` — [sitemap] /demos/20241018
+- `/demos/20241025` — [sitemap] /demos/20241025
+- `/demos/20241101` — [sitemap] /demos/20241101
+- `/demos/20241108` — [sitemap] /demos/20241108
+- `/demos/20241115` — [sitemap] /demos/20241115
+- `/demos/20241122` — [sitemap] /demos/20241122
+- `/demos/20241202` — [sitemap] /demos/20241202
+- `/demos/20241206` — [sitemap] /demos/20241206
+- `/demos/20241213` — [sitemap] /demos/20241213
+- `/demos/20241220` — [sitemap] /demos/20241220
+- `/demos/20250103` — [sitemap] /demos/20250103
+- `/demos/20250110` — [sitemap] /demos/20250110
+- `/demos/20250117` — [sitemap] /demos/20250117
+- `/demos/20250124` — [sitemap] /demos/20250124
+- `/demos/20250131` — [sitemap] /demos/20250131
+- `/demos/20250206` — [sitemap] /demos/20250206
+- `/demos/20250214` — [sitemap] /demos/20250214
+- `/demos/20250221` — [sitemap] /demos/20250221
+- `/demos/20250228` — [sitemap] /demos/20250228
+- `/demos/20250307` — [sitemap] /demos/20250307
+- `/demos/20250314` — [sitemap] /demos/20250314
+- `/demos/20250321` — [sitemap] /demos/20250321
+- `/demos/20250328` — [sitemap] /demos/20250328
+- `/demos/20250404` — [sitemap] /demos/20250404
+- `/demos/20250411` — [sitemap] /demos/20250411
+- `/demos/20250418` — [sitemap] /demos/20250418
+- `/demos/20250425` — [sitemap] /demos/20250425
+- `/demos/20250502` — [sitemap] /demos/20250502
+- `/demos/20250509` — [sitemap] /demos/20250509
+- `/demos/20250516` — [sitemap] /demos/20250516
+- `/demos/20250523` — [sitemap] /demos/20250523
+- `/demos/20250530` — [sitemap] /demos/20250530
+- `/demos/20250606` — [sitemap] /demos/20250606
+- `/demos/20250613` — [sitemap] /demos/20250613
+- `/demos/20250620` — [sitemap] /demos/20250620
+- `/demos/20250627` — [sitemap] /demos/20250627
+- `/demos/20250703` — [sitemap] /demos/20250703
+- `/demos/20250711` — [sitemap] /demos/20250711
+- `/demos/20250718` — [sitemap] /demos/20250718
+- `/demos/20250725` — [sitemap] /demos/20250725
+- `/demos/20250801` — [sitemap] /demos/20250801
+- `/demos/20250808` — [sitemap] /demos/20250808
+- `/demos/20250815` — [sitemap] /demos/20250815
+- `/demos/20250822` — [sitemap] /demos/20250822
+- `/demos/20250829` — [sitemap] /demos/20250829
+- `/demos/20250905` — [sitemap] /demos/20250905
+- `/demos/20250912` — [sitemap] /demos/20250912
+- `/demos/20250919` — [sitemap] /demos/20250919
+- `/demos/20250926` — [sitemap] /demos/20250926
+- `/demos/20251003` — [sitemap] /demos/20251003
+- `/demos/20251010` — [sitemap] /demos/20251010
+- `/demos/20251017` — [sitemap] /demos/20251017
+- `/demos/20251024` — [sitemap] /demos/20251024
+- `/demos/20251031` — [sitemap] /demos/20251031
+- `/demos/20251107` — [sitemap] /demos/20251107
+- `/demos/20251114` — [sitemap] /demos/20251114
+- `/demos/20251121` — [sitemap] /demos/20251121
+- `/demos/20251201` — [sitemap] /demos/20251201
+- `/demos/20251205` — [sitemap] /demos/20251205
+- `/demos/20251212` — [sitemap] /demos/20251212
+- `/demos/20251219` — [sitemap] /demos/20251219
+- `/demos/20260102` — [sitemap] /demos/20260102
+- `/demos/20260109` — [sitemap] /demos/20260109
+- `/demos/20260116` — [sitemap] /demos/20260116
+- `/demos/20260123` — [sitemap] /demos/20260123
+- `/demos/20260130` — [sitemap] /demos/20260130
+- `/demos/20260206` — [sitemap] /demos/20260206
+- `/demos/20260213` — [sitemap] /demos/20260213
+- `/demos/20260220` — [sitemap] /demos/20260220
+- `/demos/20260227` — [sitemap] /demos/20260227
+- `/demos/20260306` — [sitemap] /demos/20260306
+- `/embedded-analytics` [NAV] — Embedded Analytics
+- `/explo` [NAV] — Explo Transition
+- `/industry/financial-services` [NAV] — Financial Services
+- `/industry/media-advertising` [NAV] — Media & Advertising
+- `/industry/retail` [NAV] — Retail
+- `/industry/saas` [NAV] — SaaS
+- `/integrations` [NAV] — Integrations
+- `/investment-to-outcomes` — [sitemap] /investment-to-outcomes
+- `/omni-vs-hex` [NAV] — Omni vs Hex
+- `/omni-vs-looker` [NAV] — Omni vs Looker
+- `/omni-vs-metabase` [NAV] — Omni vs Metabase
+- `/omni-vs-power-bi` [NAV] — Omni vs Power BI
+- `/omni-vs-sigma` [NAV] — Omni vs Sigma
+- `/omni-vs-tableau` [NAV] — Omni vs Tableau
+- `/omni-vs-thoughtspot` [NAV] — Omni vs ThoughtSpot
+- `/omnivision` [NAV] — Omnivision
+- `/partners` [NAV] — Partner Program
+- `/platform` — [sitemap] /platform
+- `/request-demo` [NAV] — Request Demo
+- `/snowflake` [NAV] — Omni + Snowflake
+- `/spreadsheets` — [sitemap] /spreadsheets
+- `/subscribe` [NAV] — Subscribe
+- `/thankyou` — [sitemap] /thankyou

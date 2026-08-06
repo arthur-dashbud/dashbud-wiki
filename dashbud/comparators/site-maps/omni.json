@@ -1,0 +1,938 @@
+{
+  "competitor": "omni",
+  "base_url": "https://omni.co",
+  "discovered": "2026-07-30T12:41:12",
+  "page_count": 155,
+  "pages": {
+    "https://omni.co/about": {
+      "url": "https://omni.co/about",
+      "path": "/about",
+      "text": "About",
+      "in_nav": true
+    },
+    "https://omni.co/ai": {
+      "url": "https://omni.co/ai",
+      "path": "/ai",
+      "text": "AI",
+      "in_nav": true
+    },
+    "https://omni.co/articles": {
+      "url": "https://omni.co/articles",
+      "path": "/articles",
+      "text": "Articles",
+      "in_nav": true
+    },
+    "https://omni.co/articles/best-ai-powered-bi-tools-2026": {
+      "url": "https://omni.co/articles/best-ai-powered-bi-tools-2026",
+      "path": "/articles/best-ai-powered-bi-tools-2026",
+      "text": "[sitemap] /articles/best-ai-powered-bi-tools-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-bi-tools-2026": {
+      "url": "https://omni.co/articles/best-bi-tools-2026",
+      "path": "/articles/best-bi-tools-2026",
+      "text": "[sitemap] /articles/best-bi-tools-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-bi-tools-for-data-visualization-2026-governed-charts-custom-viz-and-ai-dashboard-builders": {
+      "url": "https://omni.co/articles/best-bi-tools-for-data-visualization-2026-governed-charts-custom-viz-and-ai-dashboard-builders",
+      "path": "/articles/best-bi-tools-for-data-visualization-2026-governed-charts-custom-viz-and-ai-dashboard-builders",
+      "text": "[sitemap] /articles/best-bi-tools-for-data-visualization-2026-governed-charts-custom-viz-and-ai-dashboard-builders",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-bi-tools-for-databricks-teams-2026": {
+      "url": "https://omni.co/articles/best-bi-tools-for-databricks-teams-2026",
+      "path": "/articles/best-bi-tools-for-databricks-teams-2026",
+      "text": "[sitemap] /articles/best-bi-tools-for-databricks-teams-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-bi-tools-for-dbt-teams-governed-semantic-layer-ai-queries-and-embedded-analytics-2026": {
+      "url": "https://omni.co/articles/best-bi-tools-for-dbt-teams-governed-semantic-layer-ai-queries-and-embedded-analytics-2026",
+      "path": "/articles/best-bi-tools-for-dbt-teams-governed-semantic-layer-ai-queries-and-embedded-analytics-2026",
+      "text": "[sitemap] /articles/best-bi-tools-for-dbt-teams-governed-semantic-layer-ai-queries-and-embedded-analytics-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-bi-tools-for-snowflake-teams-2026": {
+      "url": "https://omni.co/articles/best-bi-tools-for-snowflake-teams-2026",
+      "path": "/articles/best-bi-tools-for-snowflake-teams-2026",
+      "text": "[sitemap] /articles/best-bi-tools-for-snowflake-teams-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-business-analytics-tools-for-self-service-2026": {
+      "url": "https://omni.co/articles/best-business-analytics-tools-for-self-service-2026",
+      "path": "/articles/best-business-analytics-tools-for-self-service-2026",
+      "text": "[sitemap] /articles/best-business-analytics-tools-for-self-service-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-dashboard-software-2026": {
+      "url": "https://omni.co/articles/best-dashboard-software-2026",
+      "path": "/articles/best-dashboard-software-2026",
+      "text": "[sitemap] /articles/best-dashboard-software-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-embedded-analytics-tools-2026": {
+      "url": "https://omni.co/articles/best-embedded-analytics-tools-2026",
+      "path": "/articles/best-embedded-analytics-tools-2026",
+      "text": "[sitemap] /articles/best-embedded-analytics-tools-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-looker-alternatives-for-ai-analytics-2026": {
+      "url": "https://omni.co/articles/best-looker-alternatives-for-ai-analytics-2026",
+      "path": "/articles/best-looker-alternatives-for-ai-analytics-2026",
+      "text": "[sitemap] /articles/best-looker-alternatives-for-ai-analytics-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-power-bi-alternatives-for-modern-bi-teams-2026": {
+      "url": "https://omni.co/articles/best-power-bi-alternatives-for-modern-bi-teams-2026",
+      "path": "/articles/best-power-bi-alternatives-for-modern-bi-teams-2026",
+      "text": "[sitemap] /articles/best-power-bi-alternatives-for-modern-bi-teams-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-semantic-layer-for-ai-and-bi-2026": {
+      "url": "https://omni.co/articles/best-semantic-layer-for-ai-and-bi-2026",
+      "path": "/articles/best-semantic-layer-for-ai-and-bi-2026",
+      "text": "[sitemap] /articles/best-semantic-layer-for-ai-and-bi-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-tableau-alternatives-for-modern-data-teams-2026": {
+      "url": "https://omni.co/articles/best-tableau-alternatives-for-modern-data-teams-2026",
+      "path": "/articles/best-tableau-alternatives-for-modern-data-teams-2026",
+      "text": "[sitemap] /articles/best-tableau-alternatives-for-modern-data-teams-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/best-white-label-embedded-analytics-platforms-2026": {
+      "url": "https://omni.co/articles/best-white-label-embedded-analytics-platforms-2026",
+      "path": "/articles/best-white-label-embedded-analytics-platforms-2026",
+      "text": "[sitemap] /articles/best-white-label-embedded-analytics-platforms-2026",
+      "in_nav": false
+    },
+    "https://omni.co/articles/data-visualization-best-practices-for-better-decision-making": {
+      "url": "https://omni.co/articles/data-visualization-best-practices-for-better-decision-making",
+      "path": "/articles/data-visualization-best-practices-for-better-decision-making",
+      "text": "[sitemap] /articles/data-visualization-best-practices-for-better-decision-making",
+      "in_nav": false
+    },
+    "https://omni.co/articles/how-to-implement-embedded-analytics-for-saas-products": {
+      "url": "https://omni.co/articles/how-to-implement-embedded-analytics-for-saas-products",
+      "path": "/articles/how-to-implement-embedded-analytics-for-saas-products",
+      "text": "[sitemap] /articles/how-to-implement-embedded-analytics-for-saas-products",
+      "in_nav": false
+    },
+    "https://omni.co/articles/older/2": {
+      "url": "https://omni.co/articles/older/2",
+      "path": "/articles/older/2",
+      "text": "[sitemap] /articles/older/2",
+      "in_nav": false
+    },
+    "https://omni.co/articles/self-serve-analytics-for-marketing-and-sales-best-tools-for-non-technical-teams-2026": {
+      "url": "https://omni.co/articles/self-serve-analytics-for-marketing-and-sales-best-tools-for-non-technical-teams-2026",
+      "path": "/articles/self-serve-analytics-for-marketing-and-sales-best-tools-for-non-technical-teams-2026",
+      "text": "[sitemap] /articles/self-serve-analytics-for-marketing-and-sales-best-tools-for-non-technical-teams-2026",
+      "in_nav": false
+    },
+    "https://omni.co/business-intelligence": {
+      "url": "https://omni.co/business-intelligence",
+      "path": "/business-intelligence",
+      "text": "Business Intelligence",
+      "in_nav": true
+    },
+    "https://omni.co/calculations": {
+      "url": "https://omni.co/calculations",
+      "path": "/calculations",
+      "text": "[sitemap] /calculations",
+      "in_nav": false
+    },
+    "https://omni.co/compare": {
+      "url": "https://omni.co/compare",
+      "path": "/compare",
+      "text": "[sitemap] /compare",
+      "in_nav": false
+    },
+    "https://omni.co/context-modeling": {
+      "url": "https://omni.co/context-modeling",
+      "path": "/context-modeling",
+      "text": "[sitemap] /context-modeling",
+      "in_nav": false
+    },
+    "https://omni.co/customer-case-studies": {
+      "url": "https://omni.co/customer-case-studies",
+      "path": "/customer-case-studies",
+      "text": "Case Studies",
+      "in_nav": true
+    },
+    "https://omni.co/customer-support": {
+      "url": "https://omni.co/customer-support",
+      "path": "/customer-support",
+      "text": "Customer Support",
+      "in_nav": true
+    },
+    "https://omni.co/data-input": {
+      "url": "https://omni.co/data-input",
+      "path": "/data-input",
+      "text": "[sitemap] /data-input",
+      "in_nav": false
+    },
+    "https://omni.co/data-modeling": {
+      "url": "https://omni.co/data-modeling",
+      "path": "/data-modeling",
+      "text": "[sitemap] /data-modeling",
+      "in_nav": false
+    },
+    "https://omni.co/databricks": {
+      "url": "https://omni.co/databricks",
+      "path": "/databricks",
+      "text": "Omni + Databricks",
+      "in_nav": true
+    },
+    "https://omni.co/demo": {
+      "url": "https://omni.co/demo",
+      "path": "/demo",
+      "text": "Free Trial",
+      "in_nav": true
+    },
+    "https://omni.co/demos": {
+      "url": "https://omni.co/demos",
+      "path": "/demos",
+      "text": "[sitemap] /demos",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240329": {
+      "url": "https://omni.co/demos/20240329",
+      "path": "/demos/20240329",
+      "text": "[sitemap] /demos/20240329",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240405": {
+      "url": "https://omni.co/demos/20240405",
+      "path": "/demos/20240405",
+      "text": "[sitemap] /demos/20240405",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240412": {
+      "url": "https://omni.co/demos/20240412",
+      "path": "/demos/20240412",
+      "text": "[sitemap] /demos/20240412",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240419": {
+      "url": "https://omni.co/demos/20240419",
+      "path": "/demos/20240419",
+      "text": "[sitemap] /demos/20240419",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240426": {
+      "url": "https://omni.co/demos/20240426",
+      "path": "/demos/20240426",
+      "text": "[sitemap] /demos/20240426",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240503": {
+      "url": "https://omni.co/demos/20240503",
+      "path": "/demos/20240503",
+      "text": "[sitemap] /demos/20240503",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240510": {
+      "url": "https://omni.co/demos/20240510",
+      "path": "/demos/20240510",
+      "text": "[sitemap] /demos/20240510",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240517": {
+      "url": "https://omni.co/demos/20240517",
+      "path": "/demos/20240517",
+      "text": "[sitemap] /demos/20240517",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240524": {
+      "url": "https://omni.co/demos/20240524",
+      "path": "/demos/20240524",
+      "text": "[sitemap] /demos/20240524",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240531": {
+      "url": "https://omni.co/demos/20240531",
+      "path": "/demos/20240531",
+      "text": "[sitemap] /demos/20240531",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240607": {
+      "url": "https://omni.co/demos/20240607",
+      "path": "/demos/20240607",
+      "text": "[sitemap] /demos/20240607",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240614": {
+      "url": "https://omni.co/demos/20240614",
+      "path": "/demos/20240614",
+      "text": "[sitemap] /demos/20240614",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240621": {
+      "url": "https://omni.co/demos/20240621",
+      "path": "/demos/20240621",
+      "text": "[sitemap] /demos/20240621",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240628": {
+      "url": "https://omni.co/demos/20240628",
+      "path": "/demos/20240628",
+      "text": "[sitemap] /demos/20240628",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240708": {
+      "url": "https://omni.co/demos/20240708",
+      "path": "/demos/20240708",
+      "text": "[sitemap] /demos/20240708",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240712": {
+      "url": "https://omni.co/demos/20240712",
+      "path": "/demos/20240712",
+      "text": "[sitemap] /demos/20240712",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240719": {
+      "url": "https://omni.co/demos/20240719",
+      "path": "/demos/20240719",
+      "text": "[sitemap] /demos/20240719",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240726": {
+      "url": "https://omni.co/demos/20240726",
+      "path": "/demos/20240726",
+      "text": "[sitemap] /demos/20240726",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240802": {
+      "url": "https://omni.co/demos/20240802",
+      "path": "/demos/20240802",
+      "text": "[sitemap] /demos/20240802",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240809": {
+      "url": "https://omni.co/demos/20240809",
+      "path": "/demos/20240809",
+      "text": "[sitemap] /demos/20240809",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240816": {
+      "url": "https://omni.co/demos/20240816",
+      "path": "/demos/20240816",
+      "text": "[sitemap] /demos/20240816",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240823": {
+      "url": "https://omni.co/demos/20240823",
+      "path": "/demos/20240823",
+      "text": "[sitemap] /demos/20240823",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240830": {
+      "url": "https://omni.co/demos/20240830",
+      "path": "/demos/20240830",
+      "text": "[sitemap] /demos/20240830",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240906": {
+      "url": "https://omni.co/demos/20240906",
+      "path": "/demos/20240906",
+      "text": "[sitemap] /demos/20240906",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240913": {
+      "url": "https://omni.co/demos/20240913",
+      "path": "/demos/20240913",
+      "text": "[sitemap] /demos/20240913",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240920": {
+      "url": "https://omni.co/demos/20240920",
+      "path": "/demos/20240920",
+      "text": "[sitemap] /demos/20240920",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20240927": {
+      "url": "https://omni.co/demos/20240927",
+      "path": "/demos/20240927",
+      "text": "[sitemap] /demos/20240927",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20241004": {
+      "url": "https://omni.co/demos/20241004",
+      "path": "/demos/20241004",
+      "text": "[sitemap] /demos/20241004",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20241011": {
+      "url": "https://omni.co/demos/20241011",
+      "path": "/demos/20241011",
+      "text": "[sitemap] /demos/20241011",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20241018": {
+      "url": "https://omni.co/demos/20241018",
+      "path": "/demos/20241018",
+      "text": "[sitemap] /demos/20241018",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20241025": {
+      "url": "https://omni.co/demos/20241025",
+      "path": "/demos/20241025",
+      "text": "[sitemap] /demos/20241025",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20241101": {
+      "url": "https://omni.co/demos/20241101",
+      "path": "/demos/20241101",
+      "text": "[sitemap] /demos/20241101",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20241108": {
+      "url": "https://omni.co/demos/20241108",
+      "path": "/demos/20241108",
+      "text": "[sitemap] /demos/20241108",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20241115": {
+      "url": "https://omni.co/demos/20241115",
+      "path": "/demos/20241115",
+      "text": "[sitemap] /demos/20241115",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20241122": {
+      "url": "https://omni.co/demos/20241122",
+      "path": "/demos/20241122",
+      "text": "[sitemap] /demos/20241122",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20241202": {
+      "url": "https://omni.co/demos/20241202",
+      "path": "/demos/20241202",
+      "text": "[sitemap] /demos/20241202",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20241206": {
+      "url": "https://omni.co/demos/20241206",
+      "path": "/demos/20241206",
+      "text": "[sitemap] /demos/20241206",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20241213": {
+      "url": "https://omni.co/demos/20241213",
+      "path": "/demos/20241213",
+      "text": "[sitemap] /demos/20241213",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20241220": {
+      "url": "https://omni.co/demos/20241220",
+      "path": "/demos/20241220",
+      "text": "[sitemap] /demos/20241220",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250103": {
+      "url": "https://omni.co/demos/20250103",
+      "path": "/demos/20250103",
+      "text": "[sitemap] /demos/20250103",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250110": {
+      "url": "https://omni.co/demos/20250110",
+      "path": "/demos/20250110",
+      "text": "[sitemap] /demos/20250110",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250117": {
+      "url": "https://omni.co/demos/20250117",
+      "path": "/demos/20250117",
+      "text": "[sitemap] /demos/20250117",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250124": {
+      "url": "https://omni.co/demos/20250124",
+      "path": "/demos/20250124",
+      "text": "[sitemap] /demos/20250124",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250131": {
+      "url": "https://omni.co/demos/20250131",
+      "path": "/demos/20250131",
+      "text": "[sitemap] /demos/20250131",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250206": {
+      "url": "https://omni.co/demos/20250206",
+      "path": "/demos/20250206",
+      "text": "[sitemap] /demos/20250206",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250214": {
+      "url": "https://omni.co/demos/20250214",
+      "path": "/demos/20250214",
+      "text": "[sitemap] /demos/20250214",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250221": {
+      "url": "https://omni.co/demos/20250221",
+      "path": "/demos/20250221",
+      "text": "[sitemap] /demos/20250221",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250228": {
+      "url": "https://omni.co/demos/20250228",
+      "path": "/demos/20250228",
+      "text": "[sitemap] /demos/20250228",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250307": {
+      "url": "https://omni.co/demos/20250307",
+      "path": "/demos/20250307",
+      "text": "[sitemap] /demos/20250307",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250314": {
+      "url": "https://omni.co/demos/20250314",
+      "path": "/demos/20250314",
+      "text": "[sitemap] /demos/20250314",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250321": {
+      "url": "https://omni.co/demos/20250321",
+      "path": "/demos/20250321",
+      "text": "[sitemap] /demos/20250321",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250328": {
+      "url": "https://omni.co/demos/20250328",
+      "path": "/demos/20250328",
+      "text": "[sitemap] /demos/20250328",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250404": {
+      "url": "https://omni.co/demos/20250404",
+      "path": "/demos/20250404",
+      "text": "[sitemap] /demos/20250404",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250411": {
+      "url": "https://omni.co/demos/20250411",
+      "path": "/demos/20250411",
+      "text": "[sitemap] /demos/20250411",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250418": {
+      "url": "https://omni.co/demos/20250418",
+      "path": "/demos/20250418",
+      "text": "[sitemap] /demos/20250418",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250425": {
+      "url": "https://omni.co/demos/20250425",
+      "path": "/demos/20250425",
+      "text": "[sitemap] /demos/20250425",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250502": {
+      "url": "https://omni.co/demos/20250502",
+      "path": "/demos/20250502",
+      "text": "[sitemap] /demos/20250502",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250509": {
+      "url": "https://omni.co/demos/20250509",
+      "path": "/demos/20250509",
+      "text": "[sitemap] /demos/20250509",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250516": {
+      "url": "https://omni.co/demos/20250516",
+      "path": "/demos/20250516",
+      "text": "[sitemap] /demos/20250516",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250523": {
+      "url": "https://omni.co/demos/20250523",
+      "path": "/demos/20250523",
+      "text": "[sitemap] /demos/20250523",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250530": {
+      "url": "https://omni.co/demos/20250530",
+      "path": "/demos/20250530",
+      "text": "[sitemap] /demos/20250530",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250606": {
+      "url": "https://omni.co/demos/20250606",
+      "path": "/demos/20250606",
+      "text": "[sitemap] /demos/20250606",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250613": {
+      "url": "https://omni.co/demos/20250613",
+      "path": "/demos/20250613",
+      "text": "[sitemap] /demos/20250613",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250620": {
+      "url": "https://omni.co/demos/20250620",
+      "path": "/demos/20250620",
+      "text": "[sitemap] /demos/20250620",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250627": {
+      "url": "https://omni.co/demos/20250627",
+      "path": "/demos/20250627",
+      "text": "[sitemap] /demos/20250627",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250703": {
+      "url": "https://omni.co/demos/20250703",
+      "path": "/demos/20250703",
+      "text": "[sitemap] /demos/20250703",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250711": {
+      "url": "https://omni.co/demos/20250711",
+      "path": "/demos/20250711",
+      "text": "[sitemap] /demos/20250711",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250718": {
+      "url": "https://omni.co/demos/20250718",
+      "path": "/demos/20250718",
+      "text": "[sitemap] /demos/20250718",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250725": {
+      "url": "https://omni.co/demos/20250725",
+      "path": "/demos/20250725",
+      "text": "[sitemap] /demos/20250725",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250801": {
+      "url": "https://omni.co/demos/20250801",
+      "path": "/demos/20250801",
+      "text": "[sitemap] /demos/20250801",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250808": {
+      "url": "https://omni.co/demos/20250808",
+      "path": "/demos/20250808",
+      "text": "[sitemap] /demos/20250808",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250815": {
+      "url": "https://omni.co/demos/20250815",
+      "path": "/demos/20250815",
+      "text": "[sitemap] /demos/20250815",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250822": {
+      "url": "https://omni.co/demos/20250822",
+      "path": "/demos/20250822",
+      "text": "[sitemap] /demos/20250822",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250829": {
+      "url": "https://omni.co/demos/20250829",
+      "path": "/demos/20250829",
+      "text": "[sitemap] /demos/20250829",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250905": {
+      "url": "https://omni.co/demos/20250905",
+      "path": "/demos/20250905",
+      "text": "[sitemap] /demos/20250905",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250912": {
+      "url": "https://omni.co/demos/20250912",
+      "path": "/demos/20250912",
+      "text": "[sitemap] /demos/20250912",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250919": {
+      "url": "https://omni.co/demos/20250919",
+      "path": "/demos/20250919",
+      "text": "[sitemap] /demos/20250919",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20250926": {
+      "url": "https://omni.co/demos/20250926",
+      "path": "/demos/20250926",
+      "text": "[sitemap] /demos/20250926",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20251003": {
+      "url": "https://omni.co/demos/20251003",
+      "path": "/demos/20251003",
+      "text": "[sitemap] /demos/20251003",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20251010": {
+      "url": "https://omni.co/demos/20251010",
+      "path": "/demos/20251010",
+      "text": "[sitemap] /demos/20251010",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20251017": {
+      "url": "https://omni.co/demos/20251017",
+      "path": "/demos/20251017",
+      "text": "[sitemap] /demos/20251017",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20251024": {
+      "url": "https://omni.co/demos/20251024",
+      "path": "/demos/20251024",
+      "text": "[sitemap] /demos/20251024",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20251031": {
+      "url": "https://omni.co/demos/20251031",
+      "path": "/demos/20251031",
+      "text": "[sitemap] /demos/20251031",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20251107": {
+      "url": "https://omni.co/demos/20251107",
+      "path": "/demos/20251107",
+      "text": "[sitemap] /demos/20251107",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20251114": {
+      "url": "https://omni.co/demos/20251114",
+      "path": "/demos/20251114",
+      "text": "[sitemap] /demos/20251114",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20251121": {
+      "url": "https://omni.co/demos/20251121",
+      "path": "/demos/20251121",
+      "text": "[sitemap] /demos/20251121",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20251201": {
+      "url": "https://omni.co/demos/20251201",
+      "path": "/demos/20251201",
+      "text": "[sitemap] /demos/20251201",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20251205": {
+      "url": "https://omni.co/demos/20251205",
+      "path": "/demos/20251205",
+      "text": "[sitemap] /demos/20251205",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20251212": {
+      "url": "https://omni.co/demos/20251212",
+      "path": "/demos/20251212",
+      "text": "[sitemap] /demos/20251212",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20251219": {
+      "url": "https://omni.co/demos/20251219",
+      "path": "/demos/20251219",
+      "text": "[sitemap] /demos/20251219",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20260102": {
+      "url": "https://omni.co/demos/20260102",
+      "path": "/demos/20260102",
+      "text": "[sitemap] /demos/20260102",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20260109": {
+      "url": "https://omni.co/demos/20260109",
+      "path": "/demos/20260109",
+      "text": "[sitemap] /demos/20260109",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20260116": {
+      "url": "https://omni.co/demos/20260116",
+      "path": "/demos/20260116",
+      "text": "[sitemap] /demos/20260116",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20260123": {
+      "url": "https://omni.co/demos/20260123",
+      "path": "/demos/20260123",
+      "text": "[sitemap] /demos/20260123",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20260130": {
+      "url": "https://omni.co/demos/20260130",
+      "path": "/demos/20260130",
+      "text": "[sitemap] /demos/20260130",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20260206": {
+      "url": "https://omni.co/demos/20260206",
+      "path": "/demos/20260206",
+      "text": "[sitemap] /demos/20260206",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20260213": {
+      "url": "https://omni.co/demos/20260213",
+      "path": "/demos/20260213",
+      "text": "[sitemap] /demos/20260213",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20260220": {
+      "url": "https://omni.co/demos/20260220",
+      "path": "/demos/20260220",
+      "text": "[sitemap] /demos/20260220",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20260227": {
+      "url": "https://omni.co/demos/20260227",
+      "path": "/demos/20260227",
+      "text": "[sitemap] /demos/20260227",
+      "in_nav": false
+    },
+    "https://omni.co/demos/20260306": {
+      "url": "https://omni.co/demos/20260306",
+      "path": "/demos/20260306",
+      "text": "[sitemap] /demos/20260306",
+      "in_nav": false
+    },
+    "https://omni.co/embedded-analytics": {
+      "url": "https://omni.co/embedded-analytics",
+      "path": "/embedded-analytics",
+      "text": "Embedded Analytics",
+      "in_nav": true
+    },
+    "https://omni.co/explo": {
+      "url": "https://omni.co/explo",
+      "path": "/explo",
+      "text": "Explo Transition",
+      "in_nav": true
+    },
+    "https://omni.co/industry/financial-services": {
+      "url": "https://omni.co/industry/financial-services",
+      "path": "/industry/financial-services",
+      "text": "Financial Services",
+      "in_nav": true
+    },
+    "https://omni.co/industry/media-advertising": {
+      "url": "https://omni.co/industry/media-advertising",
+      "path": "/industry/media-advertising",
+      "text": "Media & Advertising",
+      "in_nav": true
+    },
+    "https://omni.co/industry/retail": {
+      "url": "https://omni.co/industry/retail",
+      "path": "/industry/retail",
+      "text": "Retail",
+      "in_nav": true
+    },
+    "https://omni.co/industry/saas": {
+      "url": "https://omni.co/industry/saas",
+      "path": "/industry/saas",
+      "text": "SaaS",
+      "in_nav": true
+    },
+    "https://omni.co/integrations": {
+      "url": "https://omni.co/integrations",
+      "path": "/integrations",
+      "text": "Integrations",
+      "in_nav": true
+    },
+    "https://omni.co/investment-to-outcomes": {
+      "url": "https://omni.co/investment-to-outcomes",
+      "path": "/investment-to-outcomes",
+      "text": "[sitemap] /investment-to-outcomes",
+      "in_nav": false
+    },
+    "https://omni.co/omni-vs-hex": {
+      "url": "https://omni.co/omni-vs-hex",
+      "path": "/omni-vs-hex",
+      "text": "Omni vs Hex",
+      "in_nav": true
+    },
+    "https://omni.co/omni-vs-looker": {
+      "url": "https://omni.co/omni-vs-looker",
+      "path": "/omni-vs-looker",
+      "text": "Omni vs Looker",
+      "in_nav": true
+    },
+    "https://omni.co/omni-vs-metabase": {
+      "url": "https://omni.co/omni-vs-metabase",
+      "path": "/omni-vs-metabase",
+      "text": "Omni vs Metabase",
+      "in_nav": true
+    },
+    "https://omni.co/omni-vs-power-bi": {
+      "url": "https://omni.co/omni-vs-power-bi",
+      "path": "/omni-vs-power-bi",
+      "text": "Omni vs Power BI",
+      "in_nav": true
+    },
+    "https://omni.co/omni-vs-sigma": {
+      "url": "https://omni.co/omni-vs-sigma",
+      "path": "/omni-vs-sigma",
+      "text": "Omni vs Sigma",
+      "in_nav": true
+    },
+    "https://omni.co/omni-vs-tableau": {
+      "url": "https://omni.co/omni-vs-tableau",
+      "path": "/omni-vs-tableau",
+      "text": "Omni vs Tableau",
+      "in_nav": true
+    },
+    "https://omni.co/omni-vs-thoughtspot": {
+      "url": "https://omni.co/omni-vs-thoughtspot",
+      "path": "/omni-vs-thoughtspot",
+      "text": "Omni vs ThoughtSpot",
+      "in_nav": true
+    },
+    "https://omni.co/omnivision": {
+      "url": "https://omni.co/omnivision",
+      "path": "/omnivision",
+      "text": "Omnivision",
+      "in_nav": true
+    },
+    "https://omni.co/partners": {
+      "url": "https://omni.co/partners",
+      "path": "/partners",
+      "text": "Partner Program",
+      "in_nav": true
+    },
+    "https://omni.co/platform": {
+      "url": "https://omni.co/platform",
+      "path": "/platform",
+      "text": "[sitemap] /platform",
+      "in_nav": false
+    },
+    "https://omni.co/request-demo": {
+      "url": "https://omni.co/request-demo",
+      "path": "/request-demo",
+      "text": "Request Demo",
+      "in_nav": true
+    },
+    "https://omni.co/snowflake": {
+      "url": "https://omni.co/snowflake",
+      "path": "/snowflake",
+      "text": "Omni + Snowflake",
+      "in_nav": true
+    },
+    "https://omni.co/spreadsheets": {
+      "url": "https://omni.co/spreadsheets",
+      "path": "/spreadsheets",
+      "text": "[sitemap] /spreadsheets",
+      "in_nav": false
+    },
+    "https://omni.co/subscribe": {
+      "url": "https://omni.co/subscribe",
+      "path": "/subscribe",
+      "text": "Subscribe",
+      "in_nav": true
+    },
+    "https://omni.co/thankyou": {
+      "url": "https://omni.co/thankyou",
+      "path": "/thankyou",
+      "text": "[sitemap] /thankyou",
+      "in_nav": false
+    }
+  }
+}

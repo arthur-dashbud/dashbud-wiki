@@ -1,0 +1,176 @@
+{
+  "competitor": "zenlytic",
+  "base_url": "https://www.zenlytic.com",
+  "discovered": "2026-07-30T12:41:01",
+  "page_count": 28,
+  "pages": {
+    "https://zenlytic.com/book-a-demo": {
+      "url": "https://zenlytic.com/book-a-demo",
+      "path": "/book-a-demo",
+      "text": "[sitemap] /book-a-demo",
+      "in_nav": false
+    },
+    "https://www.zenlytic.com/case-studies": {
+      "url": "https://www.zenlytic.com/case-studies",
+      "path": "/case-studies/",
+      "text": "Case StudiesHow customers ship faster decisions with Zo\u00eb.",
+      "in_nav": true
+    },
+    "https://zenlytic.com/case-studies": {
+      "url": "https://zenlytic.com/case-studies",
+      "path": "/case-studies/",
+      "text": "[sitemap] /case-studies/",
+      "in_nav": false
+    },
+    "https://zenlytic.com/case-studies/ad-fontes-media": {
+      "url": "https://zenlytic.com/case-studies/ad-fontes-media",
+      "path": "/case-studies/ad-fontes-media",
+      "text": "[sitemap] /case-studies/ad-fontes-media",
+      "in_nav": false
+    },
+    "https://zenlytic.com/case-studies/jcrew": {
+      "url": "https://zenlytic.com/case-studies/jcrew",
+      "path": "/case-studies/jcrew",
+      "text": "[sitemap] /case-studies/jcrew",
+      "in_nav": false
+    },
+    "https://zenlytic.com/case-studies/stanley-black-decker": {
+      "url": "https://zenlytic.com/case-studies/stanley-black-decker",
+      "path": "/case-studies/stanley-black-decker",
+      "text": "[sitemap] /case-studies/stanley-black-decker",
+      "in_nav": false
+    },
+    "https://zenlytic.com/case-studies/verizon": {
+      "url": "https://zenlytic.com/case-studies/verizon",
+      "path": "/case-studies/verizon",
+      "text": "[sitemap] /case-studies/verizon",
+      "in_nav": false
+    },
+    "https://zenlytic.com/compare": {
+      "url": "https://zenlytic.com/compare",
+      "path": "/compare",
+      "text": "[sitemap] /compare",
+      "in_nav": false
+    },
+    "https://zenlytic.com/interview": {
+      "url": "https://zenlytic.com/interview",
+      "path": "/interview",
+      "text": "[sitemap] /interview",
+      "in_nav": false
+    },
+    "https://zenlytic.com/manifesto": {
+      "url": "https://zenlytic.com/manifesto",
+      "path": "/manifesto",
+      "text": "[sitemap] /manifesto",
+      "in_nav": false
+    },
+    "https://www.zenlytic.com/product": {
+      "url": "https://www.zenlytic.com/product",
+      "path": "/product",
+      "text": "Product",
+      "in_nav": true
+    },
+    "https://zenlytic.com/product": {
+      "url": "https://zenlytic.com/product",
+      "path": "/product",
+      "text": "[sitemap] /product",
+      "in_nav": false
+    },
+    "https://www.zenlytic.com/roi-calculator": {
+      "url": "https://www.zenlytic.com/roi-calculator",
+      "path": "/roi-calculator",
+      "text": "ROI CalculatorSee what slow analytics costs you, in under 3 minutes.",
+      "in_nav": true
+    },
+    "https://www.zenlytic.com/switching-to-zenlytic": {
+      "url": "https://www.zenlytic.com/switching-to-zenlytic",
+      "path": "/switching-to-zenlytic",
+      "text": "Switching to Zenlytic",
+      "in_nav": true
+    },
+    "https://zenlytic.com/switching-to-zenlytic": {
+      "url": "https://zenlytic.com/switching-to-zenlytic",
+      "path": "/switching-to-zenlytic",
+      "text": "[sitemap] /switching-to-zenlytic",
+      "in_nav": false
+    },
+    "https://www.zenlytic.com/we-believe": {
+      "url": "https://www.zenlytic.com/we-believe",
+      "path": "/we-believe",
+      "text": "We Believe",
+      "in_nav": true
+    },
+    "https://zenlytic.com/we-believe": {
+      "url": "https://zenlytic.com/we-believe",
+      "path": "/we-believe",
+      "text": "[sitemap] /we-believe",
+      "in_nav": false
+    },
+    "https://zenlytic.com/zenlytic-vs-dbt": {
+      "url": "https://zenlytic.com/zenlytic-vs-dbt",
+      "path": "/zenlytic-vs-dbt",
+      "text": "[sitemap] /zenlytic-vs-dbt",
+      "in_nav": false
+    },
+    "https://zenlytic.com/zenlytic-vs-fluent-hq": {
+      "url": "https://zenlytic.com/zenlytic-vs-fluent-hq",
+      "path": "/zenlytic-vs-fluent-hq",
+      "text": "[sitemap] /zenlytic-vs-fluent-hq",
+      "in_nav": false
+    },
+    "https://zenlytic.com/zenlytic-vs-getdot-ai": {
+      "url": "https://zenlytic.com/zenlytic-vs-getdot-ai",
+      "path": "/zenlytic-vs-getdot-ai",
+      "text": "[sitemap] /zenlytic-vs-getdot-ai",
+      "in_nav": false
+    },
+    "https://zenlytic.com/zenlytic-vs-lightdash": {
+      "url": "https://zenlytic.com/zenlytic-vs-lightdash",
+      "path": "/zenlytic-vs-lightdash",
+      "text": "[sitemap] /zenlytic-vs-lightdash",
+      "in_nav": false
+    },
+    "https://zenlytic.com/zenlytic-vs-looker": {
+      "url": "https://zenlytic.com/zenlytic-vs-looker",
+      "path": "/zenlytic-vs-looker",
+      "text": "[sitemap] /zenlytic-vs-looker",
+      "in_nav": false
+    },
+    "https://zenlytic.com/zenlytic-vs-power-bi": {
+      "url": "https://zenlytic.com/zenlytic-vs-power-bi",
+      "path": "/zenlytic-vs-power-bi",
+      "text": "[sitemap] /zenlytic-vs-power-bi",
+      "in_nav": false
+    },
+    "https://zenlytic.com/zenlytic-vs-snowflake": {
+      "url": "https://zenlytic.com/zenlytic-vs-snowflake",
+      "path": "/zenlytic-vs-snowflake",
+      "text": "[sitemap] /zenlytic-vs-snowflake",
+      "in_nav": false
+    },
+    "https://zenlytic.com/zenlytic-vs-tableau-agent": {
+      "url": "https://zenlytic.com/zenlytic-vs-tableau-agent",
+      "path": "/zenlytic-vs-tableau-agent",
+      "text": "[sitemap] /zenlytic-vs-tableau-agent",
+      "in_nav": false
+    },
+    "https://zenlytic.com/zenlytic-vs-textql": {
+      "url": "https://zenlytic.com/zenlytic-vs-textql",
+      "path": "/zenlytic-vs-textql",
+      "text": "[sitemap] /zenlytic-vs-textql",
+      "in_nav": false
+    },
+    "https://zenlytic.com/zenlytic-vs-thoughtspot": {
+      "url": "https://zenlytic.com/zenlytic-vs-thoughtspot",
+      "path": "/zenlytic-vs-thoughtspot",
+      "text": "[sitemap] /zenlytic-vs-thoughtspot",
+      "in_nav": false
+    },
+    "https://zenlytic.com/zenlytic-vs-wisdom": {
+      "url": "https://zenlytic.com/zenlytic-vs-wisdom",
+      "path": "/zenlytic-vs-wisdom",
+      "text": "[sitemap] /zenlytic-vs-wisdom",
+      "in_nav": false
+    }
+  }
+}

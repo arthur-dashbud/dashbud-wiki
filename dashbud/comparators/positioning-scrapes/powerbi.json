@@ -1,0 +1,350 @@
+{
+  "homepage": {
+    "url": "https://www.microsoft.com/en-us/power-platform/products/power-bi",
+    "content": {
+      "title": "Power BI - Data Visualization | Microsoft Power Platform",
+      "meta_description": "Microsoft Power BI is a business intelligence platform that helps you visualize data and infuse insights into your existing Microsoft\u202f365\u202fapps. Try it for free.",
+      "og_description": "Microsoft Power BI is a business intelligence platform that helps you visualize data and infuse insights into your existing Microsoft\u202f365\u202fapps. Try it for free.",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Power BI"
+        },
+        {
+          "level": 1,
+          "text": "Free account"
+        },
+        {
+          "level": 1,
+          "text": "Power BI in Microsoft Fabric"
+        },
+        {
+          "level": 2,
+          "text": "Create a data-driven culture with\u202fbusiness intelligence for all"
+        },
+        {
+          "level": 2,
+          "text": "See what you can do with Power BI"
+        },
+        {
+          "level": 2,
+          "text": "Drive productivity with Power BI + Microsoft 365"
+        },
+        {
+          "level": 2,
+          "text": "Independent research and news"
+        },
+        {
+          "level": 2,
+          "text": "Plans to suit every need"
+        },
+        {
+          "level": 2,
+          "text": "Powerful alone, better together"
+        },
+        {
+          "level": 2,
+          "text": "Gain visibility into your data estate"
+        },
+        {
+          "level": 2,
+          "text": "Real customers, real results"
+        },
+        {
+          "level": 2,
+          "text": "Explore everything Power BI has to offer"
+        },
+        {
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "level": 2,
+          "text": "Experience the next generation of data analytics"
+        },
+        {
+          "level": 2,
+          "text": "Contact us"
+        },
+        {
+          "level": 2,
+          "text": "Follow Power BI"
+        },
+        {
+          "level": 2,
+          "text": "What's new"
+        },
+        {
+          "level": 2,
+          "text": "Microsoft Store"
+        },
+        {
+          "level": 2,
+          "text": "Education"
+        },
+        {
+          "level": 2,
+          "text": "Business"
+        },
+        {
+          "level": 2,
+          "text": "Developer & IT"
+        },
+        {
+          "level": 2,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Make fast, informed enterprise decisions"
+        },
+        {
+          "level": 3,
+          "text": "Connect and unify all your data"
+        },
+        {
+          "level": 3,
+          "text": "Drive impact with self-service BI for everyone"
+        },
+        {
+          "level": 3,
+          "text": "Empower every data team with AI-driven insights"
+        },
+        {
+          "level": 3,
+          "text": "From question to insight, without the manual work"
+        },
+        {
+          "level": 3,
+          "text": "Get fast AI-generated insights and narratives"
+        },
+        {
+          "level": 3,
+          "text": "Boost creator productivity"
+        },
+        {
+          "level": 3,
+          "text": "Overview"
+        },
+        {
+          "level": 3,
+          "text": "Build a unified analytics ecosystem"
+        },
+        {
+          "level": 3,
+          "text": "Strengthen security and governance with OneLake"
+        },
+        {
+          "level": 3,
+          "text": "Democratize access efficiently"
+        },
+        {
+          "level": 3,
+          "text": "Build trusted semantic data models"
+        },
+        {
+          "level": 3,
+          "text": "Tell a story with powerful visuals"
+        },
+        {
+          "level": 3,
+          "text": "Get quick answers from Copilot"
+        },
+        {
+          "level": 3,
+          "text": "Connect insights to your workflows"
+        },
+        {
+          "level": 3,
+          "text": "Turn insights into action"
+        },
+        {
+          "level": 3,
+          "text": "Embed BI reports for your customers"
+        },
+        {
+          "level": 3,
+          "text": "Power BI Pro"
+        },
+        {
+          "level": 3,
+          "text": "Power BI Premium Per User"
+        },
+        {
+          "level": 3,
+          "text": "Turn ideas into impactful solutions"
+        },
+        {
+          "level": 3,
+          "text": "Connect Power BI across your data estate"
+        },
+        {
+          "level": 3,
+          "text": "Get deeper insights in Microsoft 365 apps"
+        },
+        {
+          "level": 3,
+          "text": "Manage, govern, and secure your data"
+        },
+        {
+          "level": 3,
+          "text": "Turn data into impact in business apps"
+        },
+        {
+          "level": 3,
+          "text": "Get started with Power BI"
+        },
+        {
+          "level": 3,
+          "text": "Get Power BI Desktop"
+        },
+        {
+          "level": 3,
+          "text": "Get the mobile app"
+        },
+        {
+          "level": 3,
+          "text": "Try Power BI Report Server"
+        },
+        {
+          "level": 3,
+          "text": "Learn how to use Power BI"
+        },
+        {
+          "level": 3,
+          "text": "Read technical documentation"
+        },
+        {
+          "level": 3,
+          "text": "Read the Power BI Blog"
+        },
+        {
+          "level": 3,
+          "text": "Get Power BI and Microsoft Fabric support"
+        },
+        {
+          "level": 3,
+          "text": "Get expert support and tips"
+        },
+        {
+          "level": 3,
+          "text": "What is Power BI and what\u2019s it used for?"
+        },
+        {
+          "level": 3,
+          "text": "What\u202fis a business intelligence platform?"
+        },
+        {
+          "level": 3,
+          "text": "How should I choose a Power BI license for my organization?"
+        },
+        {
+          "level": 3,
+          "text": "What is Power BI Embedded?"
+        },
+        {
+          "level": 3,
+          "text": "What\u2019s\u202fthe difference between Microsoft Fabric and Power BI?"
+        },
+        {
+          "level": 3,
+          "text": "Can I access Microsoft Fabric if I'm a Power BI Pro customer?"
+        },
+        {
+          "level": 3,
+          "text": "What features are available in Fabric SKUs compared to Power BI SKUs?"
+        },
+        {
+          "level": 3,
+          "text": "Are\u202fthere free Power BI training and certifications available for my team?"
+        },
+        {
+          "level": 3,
+          "text": "What\u202fare some Power BI dashboard examples?"
+        }
+      ],
+      "hero_texts": [
+        "Skip to main contentPower PlatformPower BIAbout Power PlatformBuild an agentic enterpriseGet StartedGuided ToursSecurity & GovernanceDataverseConnectorsProductsPower BIPower BIDesktopProPremiumEmbeddedReport ServerPower AppsPower AutomatePower PagesCopilot StudioPricingPartnersResourcesPower BI LearnDocumentationBusiness Intelligence TopicsData StorytellingPower BI BlogPower BI SupportPower BI CommunityPower BI DownloadsBuy nowStart freeSign inMoreBuy nowStart freeSign in",
+        "Power PlatformPower BIAbout Power PlatformBuild an agentic enterpriseGet StartedGuided ToursSecurity & GovernanceDataverseConnectorsProductsPower BIPower BIDesktopProPremiumEmbeddedReport ServerPower AppsPower AutomatePower PagesCopilot StudioPricingPartnersResourcesPower BI LearnDocumentationBusiness Intelligence TopicsData StorytellingPower BI BlogPower BI SupportPower BI CommunityPower BI DownloadsBuy nowStart freeSign inMoreBuy nowStart freeSign in",
+        "Power BIUncover powerful insights and turn them into impact with a unified analytics platform.Visualize any data and use Copilot in Microsoft Fabric to quickly explore, explain, and take action.Try for free",
+        "Uncover powerful insights and turn them into impact with a unified analytics platform.",
+        "Visualize any data and use Copilot in Microsoft Fabric to quickly explore, explain, and take action.Try for free",
+        "Visualize any data and use Copilot in Microsoft Fabric to quickly explore, explain, and take action.",
+        "Product overview",
+        "Research and news",
+        "Interoperability",
+        "Customer stories"
+      ],
+      "ctas": [
+        {
+          "text": "Get Started",
+          "href": "https://www.microsoft.com/en-us/power-platform/try-free"
+        },
+        {
+          "text": "Start free",
+          "href": "https://go.microsoft.com/fwlink/?LinkId=874445&pbi_source=websignup_PBI_Nav"
+        },
+        {
+          "text": "Start free",
+          "href": "https://go.microsoft.com/fwlink/?LinkId=874445&pbi_source=websignup_PBI_Nav"
+        },
+        {
+          "text": "Try for free",
+          "href": "https://go.microsoft.com/fwlink/?LinkId=874445&pbi_source=websignup_PBI_Nav&clcid=0x409&culture=en-us&country=us"
+        },
+        {
+          "text": "Try for free",
+          "href": "https://go.microsoft.com/fwlink/?LinkId=874445&pbi_source=websignup_PBI_Nav&clcid=0x409&culture=en-us&country=us"
+        },
+        {
+          "text": "Try for free",
+          "href": "https://go.microsoft.com/fwlink/?LinkId=874445&pbi_source=websignup_PBI_Nav&clcid=0x409&culture=en-us&country=us"
+        },
+        {
+          "text": "Start free",
+          "href": "https://www.microsoft.com/en-us/power-platform/products/power-bi/getting-started-with-power-bi"
+        },
+        {
+          "text": "Try it for free",
+          "href": "https://www.microsoft.com/en-us/power-platform/products/power-bi/getting-started-with-power-bi"
+        },
+        {
+          "text": "Try it for free",
+          "href": "https://go.microsoft.com/fwlink/?linkid=2207302&clcid=0x409&culture=en-us&country=us"
+        },
+        {
+          "text": "Contact sales",
+          "href": "https://go.microsoft.com/fwlink/?linkid=2250307"
+        }
+      ],
+      "full_text": "Power BI - Data Visualization | Microsoft Power Platform This is the Trace Id: bc77763f6833b13e577e132861798ad5 Skip to main content Power Platform Power BI About Power Platform Build an agentic enterprise Get Started Guided Tours Security & Governance Dataverse Connectors Products Power BI Power BI Desktop Pro Premium Embedded Report Server Power Apps Power Automate Power Pages Copilot Studio Pricing Partners Resources Power BI Learn Documentation Business Intelligence Topics Data Storytelling Power BI Blog Power BI Support Power BI Community Power BI Downloads Buy now Start free Sign in More Buy now Start free Sign in Power BI Uncover powerful insights and turn them into impact with a unified analytics platform. Visualize any data and use Copilot in Microsoft Fabric to quickly explore, explain, and take action. Try for free Features Product overview Use cases Research and news Pricing Interoperability Security Customer stories Resources Try for free Sign in Try for free Sign in Product overview Create a data-driven culture with\u202fbusiness intelligence for all Power BI features Copilot in Microsoft Fabric Power BI in Microsoft Fabric Previous Next Make fast, informed enterprise decisions Connect governed data, trusted metrics, and interactive insights\u202finto one enterprise decision layer\u2014so all your teams can make confident decisions, faster. Take a guided tour Connect and unify all your data Seamlessly\u202fconnect to data from any source, cloud or on-premises, and\u202fbring\u202fit together in one place with OneLake to create\u202fa single source\u202fof truth for your organization. Learn more Drive impact with self-service BI for everyone Give all your people access to an intuitive,\u202feasy-to-use\u202fbusiness intelligence experience for any skill level\u2014whether they\u2019re\u00ad analysts, decision-makers, or new team members. Learn more Empower every data team with AI-driven insights Reshape how your organization accesses, manages, and acts on data by activating Microsoft Fabric in your Power BI experience. Learn more From question to insight, without the manual work Ask questions about your data or describe the report you need in natural language, and Copilot handles the rest \u2014 pulling the right data and generating visualizations and reports automatically, without manual report building. Learn more Get fast AI-generated insights and narratives Use Copilot to generate instant text summaries and easy-to-understand narratives to quickly identify key trends in your data. For example, ask Copilot to add a summary to a dashboard that highlights why sales spiked this quarter\u2014turning raw numbers into meaningful takeaways. Learn more Boost creator productivity Accelerate analytics by turning complex data modeling into a guided, AI-assisted experience\u2014so teams can build trusted, business-ready semantic models faster and with fewer bottlenecks. Learn more Overview Enable users without paid licenses to interact with reports and access the rest of your Microsoft Fabric workloads. Learn more Build "
+    }
+  },
+  "product": {
+    "url": "https://www.microsoft.com/en-us/power-platform/products/power-bi/features",
+    "content": {
+      "title": "We are sorry, the page you requested cannot be found",
+      "meta_description": "",
+      "og_description": "",
+      "headings": [
+        {
+          "level": 2,
+          "text": "We are sorry, the page you requested cannot be found."
+        }
+      ],
+      "hero_texts": [
+        "Microsoft home",
+        "We are sorry, the page you requested cannot be found.The URL may be misspelled or the page you're looking for is no longer available.",
+        "Microsoft Store",
+        "Developer & IT"
+      ],
+      "ctas": [
+        {
+          "text": "Contact\n                                                Microsoft",
+          "href": "https://support.microsoft.com/contactus"
+        }
+      ],
+      "full_text": "We are sorry, the page you requested cannot be found Skip to main content Microsoft Microsoft home Microsoft 365 Teams Copilot Windows Surface Xbox Deals Small Business Support More All\n                                                                    Microsoft Search Search Microsoft.com We are sorry, the page you requested cannot be found. The URL may be misspelled or the page you're looking for is no longer available. What's new Surface\n                                                    Pro Surface\n                                                    Laptop Surface\n                                                    Laptop Studio 2 Surface\n                                                    Laptop Go 3 Microsoft\n                                                    Copilot AI\n                                                    in Windows Explore\n                                                    Microsoft products Windows\n                                                    11 apps Microsoft Store Account\n                                                    profile Download\n                                                    Center Microsoft\n                                                    Store support Returns Order\n                                                    tracking Certified\n                                                    Refurbished Microsoft\n                                                    Store Promise Flexible\n                                                    Payments Education Microsoft\n                                                    in education Devices\n                                                    for education Microsoft\n                                                    Teams for Education Microsoft\n                                                    365 Education How\n                                                    to buy for your school Educator\n                                                    training and development Deals\n                                                    for students and parents Azure\n                                                    for students Business Microsoft\n                                                    Cloud Microsoft\n                                                    Security Dynamics\n                                                    365 Microsoft\n                                                    365 Microsoft\n                                                    Power Platform Microsoft\n                                                    Teams Copilot\n                                                    for Microsoft 365 Small\n                                                    Business Developer & IT Azure Developer\n                                                    Center Documentation Microsoft\n                                                    Learn Microsoft\n                                                    Tech Community Azure\n                 "
+    }
+  }
+}

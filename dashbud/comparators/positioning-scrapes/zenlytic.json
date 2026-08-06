@@ -1,0 +1,355 @@
+{
+  "homepage": {
+    "url": "https://www.zenlytic.com",
+    "content": {
+      "title": "Zenlytic \u2014 The AI Data Analyst for Your Entire Org",
+      "meta_description": "Zero to governed in 59 minutes. Verifiable answers. Ready for the questions you didn\u2019t anticipate.",
+      "og_description": "Zero to governed in 59 minutes. Verifiable answers. Ready for the questions you didn\u2019t anticipate.",
+      "headings": [
+        {
+          "level": 1,
+          "text": "The AI Data Analyst that onboards itself ."
+        },
+        {
+          "level": 2,
+          "text": "See Zo\u00eb in Action"
+        },
+        {
+          "level": 2,
+          "text": "Measured Impact, from Day One"
+        },
+        {
+          "level": 2,
+          "text": "Live in Under an Hour"
+        },
+        {
+          "level": 2,
+          "text": "From Warehouse to Governed Answers in Under an Hour"
+        },
+        {
+          "level": 2,
+          "text": "Trusted by the Best Enterprises"
+        },
+        {
+          "level": 2,
+          "text": "Works With What You Have."
+        },
+        {
+          "level": 2,
+          "text": "Enterprise Grade Security"
+        },
+        {
+          "level": 2,
+          "text": "Your team has questions. Zo\u00eb has answers."
+        },
+        {
+          "level": 2,
+          "text": "See Zo\u00eb in action"
+        },
+        {
+          "level": 3,
+          "text": "Answers That Drive Decisions"
+        },
+        {
+          "level": 3,
+          "text": "Support the decisions you didn\u2019t plan for."
+        },
+        {
+          "level": 3,
+          "text": "Try Zo\u00eb with your own data"
+        },
+        {
+          "level": 3,
+          "text": "Try Zo\u00eb with your own data"
+        },
+        {
+          "level": 3,
+          "text": "Every Answer Shows Its Work"
+        },
+        {
+          "level": 3,
+          "text": "Every Answer. Verifiable without knowing SQL."
+        },
+        {
+          "level": 3,
+          "text": "Live in Minutes. Reuse Your Existing Logic."
+        },
+        {
+          "level": 3,
+          "text": "Zo\u00eb onboards herself and governs all her context in Git."
+        },
+        {
+          "level": 3,
+          "text": "Try Zo\u00eb with your own data"
+        },
+        {
+          "level": 3,
+          "text": "<1hr"
+        },
+        {
+          "level": 3,
+          "text": "10x"
+        },
+        {
+          "level": 3,
+          "text": "100\u2019s"
+        },
+        {
+          "level": 3,
+          "text": "Connect Your Data"
+        },
+        {
+          "level": 3,
+          "text": "Connect Your Warehouse"
+        },
+        {
+          "level": 3,
+          "text": "Ask Your First Question"
+        },
+        {
+          "level": 3,
+          "text": "Ask Your First Question"
+        },
+        {
+          "level": 3,
+          "text": "Decisions in Minutes, Not Weeks"
+        },
+        {
+          "level": 3,
+          "text": "Compound Your Value"
+        }
+      ],
+      "hero_texts": [
+        "Case Studies",
+        "ROI Calculator",
+        "Knowledge Zenter",
+        "Don\u2019t just pull your data.Use it.An AI analyst that answers the hard questions and builds the decks, memos, and Excel models to back them up.The AI Data Analyst thatonboards itself.Zero to governed in 59 minutes. Verifiable answers.Ready for the questions you didn\u2019t anticipate.Try for free \u2192Book a Demo",
+        "Don\u2019t just pull your data.Use it.",
+        "An AI analyst that answers the hard questions and builds the decks, memos, and Excel models to back them up.",
+        "The AI Data Analyst thatonboards itself.",
+        "Zero to governed in 59 minutes. Verifiable answers.Ready for the questions you didn\u2019t anticipate.",
+        "Try for free \u2192Book a Demo",
+        "Trusted by data teams at enterprise scale+Case study+Case study+Case study+Case study+Case study+Case study+Case study+Case study"
+      ],
+      "ctas": [
+        {
+          "text": "Try for free \u2192",
+          "href": "https://app.zenlytic.com/signup?utm_source=zenlytic_website&utm_content=nav&utm_campaign=selfserve&utm_medium=website"
+        },
+        {
+          "text": "Try for free \u2192",
+          "href": "https://app.zenlytic.com/signup?utm_source=zenlytic_website&utm_content=nav&utm_campaign=selfserve&utm_medium=website"
+        },
+        {
+          "text": "Try for free \u2192",
+          "href": "https://app.zenlytic.com/signup?utm_source=zenlytic_website&utm_content=hero&utm_campaign=selfserve&utm_medium=website"
+        },
+        {
+          "text": "Book a Demo",
+          "href": "https://zenlytic.com/book-a-demo?utm_source=zenlytic_website&utm_content=hero&utm_campaign=website&utm_medium=website"
+        },
+        {
+          "text": "Talk with Zo\u00eb Yourself \u2192",
+          "href": "https://app.zenlytic.com/signup?utm_source=zenlytic_website&utm_content=inline_cta&utm_campaign=selfserve&utm_medium=website"
+        },
+        {
+          "text": "Try for free \u2192",
+          "href": "https://app.zenlytic.com/signup?utm_source=zenlytic_website&utm_content=mock_overlay&utm_campaign=selfserve&utm_medium=website"
+        },
+        {
+          "text": "Book a Demo",
+          "href": "https://zenlytic.com/book-a-demo?utm_source=zenlytic_website&utm_content=mock_overlay&utm_campaign=website&utm_medium=website"
+        },
+        {
+          "text": "Try for free \u2192",
+          "href": "https://app.zenlytic.com/signup?utm_source=zenlytic_website&utm_content=mock_overlay&utm_campaign=selfserve&utm_medium=website"
+        },
+        {
+          "text": "Book a Demo",
+          "href": "https://zenlytic.com/book-a-demo?utm_source=zenlytic_website&utm_content=mock_overlay&utm_campaign=website&utm_medium=website"
+        },
+        {
+          "text": "Try for free \u2192",
+          "href": "https://app.zenlytic.com/signup?utm_source=zenlytic_website&utm_content=mock_overlay&utm_campaign=selfserve&utm_medium=website"
+        }
+      ],
+      "full_text": "Zenlytic \u2014 The AI Data Analyst for Your Entire Org Product Switching to Zenlytic Resources Case Studies How customers ship faster decisions with Zo\u00eb. ROI Calculator See what slow analytics costs you, in under 3 minutes. Blog Product updates, deep-dives, and data insights. Knowledge Zenter Video guides, walkthroughs, and tutorials. Docs Reference guides and technical documentation. What\u2019s New New features, releases, and product news. We Believe Log In Try for free \u2192 Product Switching to Zenlytic We Believe Resources Case Studies ROI Calculator Blog Knowledge Zenter Docs What\u2019s New Log In Try for free \u2192 I\u2019m a Normal Person Normie I\u2019m a Data Nerd Data Nerd Don\u2019t just pull your data. Use it. An AI analyst that answers the hard questions and builds the decks, memos, and Excel models to back them up. The AI Data Analyst that onboards itself . Zero to governed in 59 minutes. Verifiable answers. Ready for the questions you didn\u2019t anticipate. Try for free \u2192 Book a Demo Trusted by data teams at enterprise scale + Case study + Case study + Case study + Case study + Case study + Case study + Case study + Case study Product See Zo\u00eb in Action app.zenlytic.com Talk with Zo\u00eb Yourself \u2192 Watch a 2-Minute Tour We believe the most impactful questions are the ones no one anticipated. Answers That Drive Decisions Zo\u00eb doesn\u2019t give you data to interpret. She investigates your question, explains what she found, and delivers an analysis you can bring straight to your next meeting, not a chart to decipher, not a number without context. All of Zo\u00eb\u2019s answers are live and refresh with the latest data. We believe the most impactful questions are the ones no one anticipated. Support the decisions you didn\u2019t plan for. Zo\u00eb helps your business teams make decisions, not run data pulls. She produces written analyses, visualizations, Excel models, Word reports, PowerPoint presentations. Each one is grounded in your business logic and verifiable (but not limited by your existing definitions). All of Zo\u00eb\u2019s answers are live and refresh with the latest data. See Artifacts in Action Build me a Q3 marketing deck for Thursday's board. Which channels should we double down on, and which should we cut? P Q3-Marketing-Budget.pptx 12 slides \u00b7 updated just now Channel Allocation Where Q3's $4.2M Landed Paid Search $1.6M Facebook $1.2M Affiliate $780K TikTok $520K Display $148K Sourced from billing_transactions \u00b7 Q3 YTD 1 2 3 4 5 Done, deck attached. Recommendation: double down on Paid Search and Facebook (67% of spend drove 82% of attributed revenue). Cut Display and TikTok (minimal return). Sonnet 4.6 \u2191 \u00d7 Like what you see? Try Zo\u00eb with your own data Connect your warehouse in minutes, or get a guided walkthrough from our team. Try for free \u2192 Book a Demo What is gross revenue and bargain rate by product type year-to-date? FIELDS Product Type Verified Verified by Data Team \u00b7 3 days ago Total Gross Revenue Verified Verified by Data Team \u00b7 3 days ago Bargain Rate Promote to Verified Awaiting review "
+    }
+  },
+  "product": {
+    "url": "https://www.zenlytic.com/product",
+    "content": {
+      "title": "Product \u2014 Zenlytic",
+      "meta_description": "Explore Zenlytic's product \u2014 AI-powered analytics with Zo\u00eb, the data analyst that shows its work. Semantic layers, citations, memories, and governance built in.",
+      "og_description": "Explore Zenlytic's product \u2014 AI-powered analytics with Zo\u00eb, the data analyst that shows its work. Semantic layers, citations, memories, and governance built in.",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Board-ready answers."
+        },
+        {
+          "level": 2,
+          "text": "Finished work. Not data pulls."
+        },
+        {
+          "level": 2,
+          "text": "Insights that find you, not the other way around."
+        },
+        {
+          "level": 2,
+          "text": "Ask Zo\u00eb where your team already works."
+        },
+        {
+          "level": 2,
+          "text": "Every answer explains itself in plain business terms."
+        },
+        {
+          "level": 2,
+          "text": "Inline citations on every figure she returns."
+        },
+        {
+          "level": 2,
+          "text": "See what your business is actually asking."
+        },
+        {
+          "level": 2,
+          "text": "Zo\u00eb sets herself up."
+        },
+        {
+          "level": 2,
+          "text": "Promote what your business actually uses."
+        },
+        {
+          "level": 2,
+          "text": "Your data model lives where your code does."
+        },
+        {
+          "level": 2,
+          "text": "Works With What You Have."
+        },
+        {
+          "level": 2,
+          "text": "Enterprise Grade Security"
+        },
+        {
+          "level": 2,
+          "text": "See Zo\u00eb in action."
+        },
+        {
+          "level": 2,
+          "text": "See Zo\u00eb in action"
+        },
+        {
+          "level": 3,
+          "text": "Try Zo\u00eb with your own data"
+        },
+        {
+          "level": 3,
+          "text": "Try Zo\u00eb with your own data"
+        }
+      ],
+      "hero_texts": [
+        "Case Studies",
+        "ROI Calculator",
+        "Knowledge Zenter",
+        "Enter the Gallery\u2192",
+        "Trusted by data teams at enterprise scale+Case study+Case study+Case study+Case study+Case study+Case study+Case study+Case study",
+        "ArtifactsFinished work.Not data pulls.PowerPoint decks. Interactive memos. Excel models. Word reports. The deliverable, not the rows.PowerPoint deckswith slides, charts, and presenter notesInteractive memoswith charts, narrative, and numbers inlineExcel modelswith live formulas, not just valuesWord reportsfor board prep and executive reviewRead the Artifacts launch",
+        "Proactive AgentsInsights that find you,not the other way around.Zo\u00eb watches the metrics that matter, surfaces what changed, and tells you why. Configure once. Get the read-out where your team works.Anomaly detectionon your governed metricsScheduled investigationsdelivered to Slack or emailRoot cause investigations, not just alertsLive web context, fused with your private data, securely",
+        "Slack & TeamsAsk Zo\u00ebwhere your team already works.Post in Slack or Microsoft Teams. Get the answer inline. No dashboards, no tickets, no context-switching.Native appsfor Slack and Microsoft TeamsThreaded answerswith full citation lineagePermissions enforcedper-user, per-channel",
+        "Interpretable by DesignEvery answerexplains itselfin plain business terms.The Clarity Engine maps every AI-generated query back to your governed context layer. Business users verify the reasoning, not the SQL.Verified fieldsclearly markedDynamic logicspelled out in business termsHover any KPIfor a natural language explanationHow the Clarity Engine works",
+        "FIELDSProduct TypeVerifiedVerified by Data Team \u00b7 3 days agoTotal Gross RevenueVerifiedVerified by Data Team \u00b7 3 days agoBargain RatePromote to VerifiedAwaiting review from Data Team.FILTERSOrder DateVerifiedVerified by Data Team \u00b7 3 days agoisYear to Date"
+      ],
+      "ctas": [
+        {
+          "text": "Try for free \u2192",
+          "href": "https://app.zenlytic.com/signup?utm_source=zenlytic_website&utm_content=nav&utm_campaign=selfserve&utm_medium=website"
+        },
+        {
+          "text": "Try for free \u2192",
+          "href": "https://app.zenlytic.com/signup?utm_source=zenlytic_website&utm_content=nav&utm_campaign=selfserve&utm_medium=website"
+        },
+        {
+          "text": "Try for free \u2192",
+          "href": "https://app.zenlytic.com/signup?utm_source=zenlytic_website&utm_content=mock_overlay&utm_campaign=selfserve&utm_medium=website"
+        },
+        {
+          "text": "Book a Demo",
+          "href": "https://zenlytic.com/book-a-demo?utm_source=zenlytic_website&utm_content=mock_overlay&utm_campaign=website&utm_medium=website"
+        },
+        {
+          "text": "Try for free \u2192",
+          "href": "https://app.zenlytic.com/signup?utm_source=zenlytic_website&utm_content=mock_overlay&utm_campaign=selfserve&utm_medium=website"
+        },
+        {
+          "text": "Book a Demo",
+          "href": "https://zenlytic.com/book-a-demo?utm_source=zenlytic_website&utm_content=mock_overlay&utm_campaign=website&utm_medium=website"
+        },
+        {
+          "text": "Try for free \u2192",
+          "href": "https://app.zenlytic.com/signup?utm_source=zenlytic_website&utm_content=bottom_cta&utm_campaign=selfserve&utm_medium=website"
+        },
+        {
+          "text": "Get a Demo \u2192",
+          "href": "https://zenlytic.com/book-a-demo?utm_source=zenlytic_website&utm_content=bottom_cta&utm_campaign=website&utm_medium=website"
+        },
+        {
+          "text": "Launch the interactive demo \u2192",
+          "href": "https://app.arcade.software/share/tvbWUDY7xHI2seaPA82j"
+        }
+      ],
+      "full_text": "Product \u2014 Zenlytic Product Switching to Zenlytic Resources Case Studies How customers ship faster decisions with Zo\u00eb. ROI Calculator See what slow analytics costs you, in under 3 minutes. Blog Product updates, deep-dives, and data insights. Knowledge Zenter Video guides, walkthroughs, and tutorials. Docs Reference guides and technical documentation. What\u2019s New New features, releases, and product news. We Believe Log In Try for free \u2192 Product Switching to Zenlytic We Believe Resources Case Studies ROI Calculator Blog Knowledge Zenter Docs What\u2019s New Log In Try for free \u2192 Product Board-ready answers. Zo\u00eb investigates, explains, and delivers. Every time. Every answer is cited, every insight verified, and your team walks away ready to act, not to dig. Now Showing Enter the Gallery \u2192 Trusted by data teams at enterprise scale + Case study + Case study + Case study + Case study + Case study + Case study + Case study + Case study Artifacts Finished work. Not data pulls. PowerPoint decks. Interactive memos. Excel models. Word reports. The deliverable, not the rows. PowerPoint decks with slides, charts, and presenter notes Interactive memos with charts, narrative, and numbers inline Excel models with live formulas, not just values Word reports for board prep and executive review Read the Artifacts launch Proactive Agents Insights that find you, not the other way around. Zo\u00eb watches the metrics that matter, surfaces what changed, and tells you why. Configure once. Get the read-out where your team works. Anomaly detection on your governed metrics Scheduled investigations delivered to Slack or email Root cause investigations , not just alerts Live web context , fused with your private data, securely Slack & Teams Ask Zo\u00eb where your team already works. Post in Slack or Microsoft Teams. Get the answer inline. No dashboards, no tickets, no context-switching. Native apps for Slack and Microsoft Teams Threaded answers with full citation lineage Permissions enforced per-user, per-channel Interpretable by Design Every answer explains itself in plain business terms. The Clarity Engine maps every AI-generated query back to your governed context layer. Business users verify the reasoning, not the SQL. Verified fields clearly marked Dynamic logic spelled out in business terms Hover any KPI for a natural language explanation How the Clarity Engine works What is gross revenue and bargain rate by product type year-to-date? FIELDS Product Type Verified Verified by Data Team \u00b7 3 days ago Total Gross Revenue Verified Verified by Data Team \u00b7 3 days ago Bargain Rate Promote to Verified Awaiting review from Data Team. FILTERS Order Date Verified Verified by Data Team \u00b7 3 days ago is Year to Date Product Type Total Gross Revenue Bargain Rate Face $15.1M 60.7% Eye $7.22M 57.6% Cheek $2.32M 62.7% Face led with $15.1M in YTD revenue \u2014 58% of gross across all product types. 1 Source Tables orders, line_items Warehouse Snowflake \u00b7 prod Refreshed 2 min ago Sonnet 4.6 \u2191 \u00d7 Like what you "
+    }
+  },
+  "why": {
+    "url": "https://www.zenlytic.com/why-zenlytic",
+    "content": {
+      "title": "Page not found",
+      "meta_description": "",
+      "og_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Page not found"
+        }
+      ],
+      "hero_texts": [],
+      "ctas": [],
+      "full_text": "Page not found Page not found Looks like you\u2019ve followed a broken link or entered a URL that doesn\u2019t\n          exist on this site. If this is your site, and you weren\u2019t expecting a 404 for this path,\n          please visit Netlify\u2019s \u201cpage not found\u201d support guide for troubleshooting tips."
+    }
+  },
+  "solutions": {
+    "url": "https://www.zenlytic.com/solutions",
+    "content": {
+      "title": "Page not found",
+      "meta_description": "",
+      "og_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Page not found"
+        }
+      ],
+      "hero_texts": [],
+      "ctas": [],
+      "full_text": "Page not found Page not found Looks like you\u2019ve followed a broken link or entered a URL that doesn\u2019t\n          exist on this site. If this is your site, and you weren\u2019t expecting a 404 for this path,\n          please visit Netlify\u2019s \u201cpage not found\u201d support guide for troubleshooting tips."
+    }
+  },
+  "agents": {
+    "url": "https://www.zenlytic.com/product/agents",
+    "content": {
+      "title": "Page not found",
+      "meta_description": "",
+      "og_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Page not found"
+        }
+      ],
+      "hero_texts": [],
+      "ctas": [],
+      "full_text": "Page not found Page not found Looks like you\u2019ve followed a broken link or entered a URL that doesn\u2019t\n          exist on this site. If this is your site, and you weren\u2019t expecting a 404 for this path,\n          please visit Netlify\u2019s \u201cpage not found\u201d support guide for troubleshooting tips."
+    }
+  }
+}

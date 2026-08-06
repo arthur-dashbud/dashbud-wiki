@@ -1,0 +1,417 @@
+{
+  "homepage": {
+    "url": "https://omni.co",
+    "content": {
+      "title": "The AI analytics platform - Omni Analytics",
+      "meta_description": "Omni Analytics turns your data into a source of truth for AI, so anyone can get answers they trust.",
+      "og_description": "Omni Analytics turns your data into a source of truth for AI, so anyone can get answers they trust.",
+      "headings": [
+        {
+          "level": 1,
+          "text": "The AI analytics platform"
+        },
+        {
+          "level": 2,
+          "text": "Omni turns your data into a source of truth for AI, so anyone can get answers they trust."
+        },
+        {
+          "level": 2,
+          "text": "Get insights without waiting in line."
+        },
+        {
+          "level": 2,
+          "text": "Make decisions faster with AI"
+        },
+        {
+          "level": 2,
+          "text": "Use familiar analytics tools, all in one place"
+        },
+        {
+          "level": 2,
+          "text": "Ship AI analytics without slowing down your roadmap"
+        },
+        {
+          "level": 2,
+          "text": "Accelerate your AI & analytics journey"
+        },
+        {
+          "level": 2,
+          "text": "Capture your team's knowledge in a semantic model"
+        },
+        {
+          "level": 2,
+          "text": "Access your semantic layer from any AI platform"
+        },
+        {
+          "level": 2,
+          "text": "Model data and generate AI context with agents"
+        },
+        {
+          "level": 2,
+          "text": "Safely launch and scale AI in your organization"
+        },
+        {
+          "level": 2,
+          "text": "Start analyzing with AI\u00a0immediately"
+        },
+        {
+          "level": 2,
+          "text": "See Omni in Action"
+        },
+        {
+          "level": 2,
+          "text": "Hear from our customers"
+        },
+        {
+          "level": 2,
+          "text": "Peek at what we\u2019re building"
+        },
+        {
+          "level": 2,
+          "text": "Read more about our approach"
+        },
+        {
+          "level": 2,
+          "text": "Try Omni today"
+        },
+        {
+          "level": 3,
+          "text": "Trusted by"
+        },
+        {
+          "level": 3,
+          "text": "Ask"
+        },
+        {
+          "level": 3,
+          "text": "Refine"
+        },
+        {
+          "level": 3,
+          "text": "Summarize"
+        },
+        {
+          "level": 3,
+          "text": "Follow up"
+        },
+        {
+          "level": 3,
+          "text": "Keep exploring"
+        },
+        {
+          "level": 3,
+          "text": "Dashboards"
+        },
+        {
+          "level": 3,
+          "text": "Spreadsheets"
+        },
+        {
+          "level": 3,
+          "text": "Point-and-click"
+        },
+        {
+          "level": 3,
+          "text": "SQL"
+        },
+        {
+          "level": 3,
+          "text": "Data Teams"
+        },
+        {
+          "level": 3,
+          "text": "Business teams"
+        },
+        {
+          "level": 3,
+          "text": "Product teams"
+        },
+        {
+          "level": 3,
+          "text": "Data security"
+        },
+        {
+          "level": 3,
+          "text": "Branch mode"
+        },
+        {
+          "level": 3,
+          "text": "Git & version control"
+        },
+        {
+          "level": 3,
+          "text": "Apps Demos"
+        },
+        {
+          "level": 3,
+          "text": "Deployment Guides"
+        },
+        {
+          "level": 3,
+          "text": "Integrations Visibility in Agent"
+        },
+        {
+          "level": 3,
+          "text": "Benchmarking Omni\u2019s agentic analytics harness"
+        },
+        {
+          "level": 3,
+          "text": "Introducing Routines: an AI analyst that works in the background"
+        },
+        {
+          "level": 3,
+          "text": "Look No Further: Guide to Looker migrations"
+        },
+        {
+          "level": 3,
+          "text": "Run your agent like a data product with AI Evals"
+        },
+        {
+          "level": 3,
+          "text": "How Checkr built a data foundation for AI with structured context"
+        },
+        {
+          "level": 3,
+          "text": "Performance culture is back"
+        }
+      ],
+      "hero_texts": [
+        "Request DemoFree TrialMenu",
+        "ProductSolutionsResourcesEngineering DemosCompany",
+        "Request DemoFree Trial",
+        "The AI analytics platform",
+        "DashboardsCustom visualizations, drill-downs, filters, and more.",
+        "SpreadsheetsFamiliar formulas, forecasting, and modeling on top of live, governed data.",
+        "Point-and-clickAn intuitive field picker and chart editor anyone can use.",
+        "SQLRaw SQL in an IDE with intelligent autocomplete.",
+        "Data securityPrevent data leakage by enforcing permissions.",
+        "Branch modeTune AI context without impacting what\u2019s live."
+      ],
+      "ctas": [
+        {
+          "text": "Request Demo",
+          "href": "/request-demo"
+        },
+        {
+          "text": "Engineering Demos",
+          "href": "https://docs.omni.co/demos"
+        },
+        {
+          "text": "Request Demo",
+          "href": "/request-demo"
+        },
+        {
+          "text": "Engineering Demos",
+          "href": "https://docs.omni.co/demos"
+        },
+        {
+          "text": "Get a Demo",
+          "href": "/request-demo"
+        },
+        {
+          "text": "Schedule a 1:1 Demo",
+          "href": "/request-demo"
+        },
+        {
+          "text": "See 18 More Demos from LastWeek",
+          "href": "https://docs.omni.co/demos"
+        },
+        {
+          "text": "Try for Free",
+          "href": "/demo"
+        },
+        {
+          "text": "Get a Demo",
+          "href": "/request-demo"
+        },
+        {
+          "text": "Engineering Demos",
+          "href": "https://docs.omni.co/demos"
+        }
+      ],
+      "full_text": "The AI analytics platform - Omni Analytics Request Demo Free Trial Menu Product Solutions Resources Engineering Demos Company Request Demo Free Trial Product Solutions Resources Engineering Demos Company The AI analytics platform Omni turns your data into a source of truth for AI, so anyone can get answers they trust. Free Trial how many deals have we closed so far this year Thinking... Trusted by Get insights without waiting in line. Ask Chat like you\u2019d ask a teammate. Refine Filter, add fields, and calculate metrics. Summarize Get insights to inform decisions. Follow up Ask another question. Context carries over. Keep exploring Start a workbook and use our full analytics UI. Make decisions faster with AI Put your analysis on autopilot. Instantly diagnose metric changes and schedule AI-written summaries to go out where your team works. Learn more Analyze drivers & drags Get insights delivered Diagnose changes Look up data quickly Use familiar analytics tools, all in one place Dashboards Custom visualizations, drill-downs, filters, and more. Spreadsheets Familiar formulas, forecasting, and modeling on top of live, governed data. Point-and-click An intuitive field picker and chart editor anyone can use. SQL Raw SQL in an IDE with intelligent autocomplete. Ship AI analytics without slowing down your roadmap White label Omni in your product with SSO embedding, APIs, and our MCP server. Get a Demo Accelerate your AI & analytics journey Our big lesson with AI is that it\u2019s about control. When you constrain it and give it context, like Omni\u2019s semantic layer does, you get predictable, reliable results that drive action. Data Teams Drowning in ad-hoc requests? Help users self-serve with AI they can trust, and free up time for your team. Choosing Omni is solving for more than just BI. We\u2019ve also primed ourselves to leap forward into AI because the semantic model is at the heart of the platform. That\u2019s not true for many other tools. Business teams Tired of waiting for answers? Ask a question with AI chat and get a response instantly. Our customers can build custom reports and dashboards in minutes without ever leaving the BambooHR platform. Our team is pushing the business forward because Omni has unlocked capacity for us. Product teams Need an AI win? Implement AI analytics with Omni in weeks instead of derailing core product work. Capture your team's knowledge in a semantic model Experts define core logic, while everyone else contributes domain expertise. AI gets better with every use. Learn more Access your semantic layer from any AI platform Query data via Omni's MCP server, APIs, and integrations. See Claude connector See ChatGPT app Set up Omni's MCP server in Cursor Set up Omni's MCP server Model data and generate AI context with agents Built-in Modeling Agent Omni's built-in agent helps you build metrics, add AI context, incorporate existing documentation, and more. Learn more Skills Invoke pre-packaged agent behaviors directly in your chat interfac"
+    }
+  },
+  "product": {
+    "url": "https://omni.co/product",
+    "content": {
+      "title": "The fast and scalable analytics platform - Omni Analytics",
+      "meta_description": "Omni is the one business intelligence platform that lets you start analyzing data quickly without the upfront cost of modeling. Focus on answering data questions, and Omni will build a data model as you go, allowing for reusability, governance, and performance optimization.",
+      "og_description": "Omni is the one business intelligence platform that lets you start analyzing data quickly without the upfront cost of modeling. Focus on answering data questions, and Omni will build a data model as you go, allowing for reusability, governance, and performance optimization.",
+      "headings": [
+        {
+          "level": 1,
+          "text": "The fast and scalable analytics platform"
+        },
+        {
+          "level": 2,
+          "text": "Analyze, define, and visualize key metrics, and build exceptional customer-facing data products \u2014 all on a single platform."
+        },
+        {
+          "level": 2,
+          "text": "Try Omni today"
+        },
+        {
+          "level": 3,
+          "text": "Trusted by"
+        },
+        {
+          "level": 3,
+          "text": "What makes Omni different"
+        },
+        {
+          "level": 3,
+          "text": "One platform to meet all your analytics needs"
+        },
+        {
+          "level": 3,
+          "text": "How does Omni work?"
+        },
+        {
+          "level": 3,
+          "text": "Easy data exploration"
+        },
+        {
+          "level": 3,
+          "text": "Flexible components"
+        },
+        {
+          "level": 3,
+          "text": "Scalable platform administration"
+        },
+        {
+          "level": 3,
+          "text": "Expert data support"
+        },
+        {
+          "level": 3,
+          "text": "Learn more about Omni"
+        }
+      ],
+      "hero_texts": [
+        "Request DemoFree TrialMenu",
+        "ProductSolutionsResourcesEngineering DemosCompany",
+        "Request DemoFree Trial"
+      ],
+      "ctas": [
+        {
+          "text": "Request Demo",
+          "href": "/request-demo"
+        },
+        {
+          "text": "Engineering Demos",
+          "href": "https://docs.omni.co/demos"
+        },
+        {
+          "text": "Request Demo",
+          "href": "/request-demo"
+        },
+        {
+          "text": "Engineering Demos",
+          "href": "https://docs.omni.co/demos"
+        },
+        {
+          "text": "Try for Free",
+          "href": "/demo"
+        },
+        {
+          "text": "Get a Demo",
+          "href": "/request-demo"
+        },
+        {
+          "text": "Engineering Demos",
+          "href": "https://docs.omni.co/demos"
+        },
+        {
+          "text": "Engineering Demos",
+          "href": "https://docs.omni.co/demos"
+        }
+      ],
+      "full_text": "The fast and scalable analytics platform - Omni Analytics Request Demo Free Trial Menu Product Solutions Resources Engineering Demos Company Request Demo Free Trial Product Solutions Resources Engineering Demos Company The fast and scalable analytics platform Analyze, define, and visualize key metrics, and build exceptional customer-facing data products \u2014 all on a single platform. Free Trial Trusted by Fast Explore your data immediately and get instant query results with analytics run on modern architecture. Flexible Easily communicate findings with beautiful out-of-the-box visualizations and customizable components, including links, texts, and images. Governed Define, standardize, and maintain metrics in a shared data model so your team can use them anywhere and always trust the results. Scalable Quickly build, maintain, reuse, and iterate on internal and external-facing reports without wasting engineering resources or paying enterprise prices. Secure Meet all industry-leading security and privacy requirements with row- and column-level permissions, content controls, user attributes, and SSO authentication. Supported Get expert advice and hands-on support from a team with decades of experience in data infrastructure, delivery, analysis, and monetization. What makes Omni different Analytics without compromises \u2014 or an enterprise price tag. Flexible Fast time-to-value Simple ad hoc analysis Easy data integrations Democratized access Governed Reliable, curated metrics Clear permissions Centralized management Operational workflows Best of both worlds Our intuitive point-and-click UI enables business users to explore data independently. Power users can choose between SQL or familiar Excel formulas . A data model that doesn't slow you down Start exploring data immediately and build governance as you query. You can also use your existing dbt model. Instant results Our intelligent cache uses in-database and in-memory compute to load query results and dashboards instantly, so your team never has to wait. Hands-on support With Omni, you get more than just great software. Our expert team replies in real-time to answer your team's questions and help you get the most out of your data. One platform to meet all your analytics needs Everyone wants data, but not everyone wants to log into a BI tool to get it. The Omni Platform powers internal reporting, operationalizes data into workflows, and puts dashboards and visualizations directly into your product. Internal Analytics Operational Analytics Embedded Analytics Workbook Workbook Workbook Shared Model Schema Materialized How does Omni work? Direct connections to your data Omni has native integrations with the most common data warehouses, including AWS Redshift, Google BigQuery, Snowflake, Databricks, MySQL, Postgres, and MotherDuck. Our intelligent cache uses in-database and in-memory compute to optimize query performance at every level, deliver instant results, and drill into row-level detail in the database."
+    }
+  },
+  "why": {
+    "url": "https://omni.co/why-omni",
+    "content": {
+      "title": "Omni Analytics",
+      "meta_description": "",
+      "og_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Not Found"
+        },
+        {
+          "level": 2,
+          "text": "The page you are looking for does not appear to exist."
+        },
+        {
+          "level": 2,
+          "text": "Try Omni today"
+        }
+      ],
+      "hero_texts": [],
+      "ctas": [
+        {
+          "text": "Try for Free",
+          "href": "/demo"
+        },
+        {
+          "text": "Get a Demo",
+          "href": "/request-demo"
+        },
+        {
+          "text": "Engineering Demos",
+          "href": "https://docs.omni.co/demos"
+        },
+        {
+          "text": "Engineering Demos",
+          "href": "https://docs.omni.co/demos"
+        }
+      ],
+      "full_text": "Omni Analytics Not Found The page you are looking for does not appear to exist. Try Omni today Schedule a 1:1 meeting with our team to try Omni with your data. Try for Free Get a Demo \u00a9 2026 Omni Analytics . Privacy | Terms Product AI Business Intelligence Embedded Analytics Integrations Solutions Media & Advertising SaaS Financial Services Retail Learn Blog Documentation User Guides Community Changelog Engineering Demos Security Articles Customers Case Studies Customer Support Partners Partner Program Omni + Snowflake Omni + Databricks Compare Omni vs Tableau Omni vs Looker Omni vs Hex Omni vs Sigma Omni vs Power BI Omni vs ThoughtSpot Omni vs Metabase Company About Careers WE\u2019RE HIRING Subscribe Omnivision Explo Transition Product AI Business Intelligence Embedded Analytics Integrations Customers Case Studies Customer Support Partners Partner Program Omni + Snowflake Omni + Databricks Compare Omni vs Tableau Omni vs Looker Omni vs Hex Omni vs Sigma Omni vs Power BI Omni vs ThoughtSpot Omni vs Metabase Solutions Media & Advertising SaaS Financial Services Retail Learn Blog Documentation User Guides Community Changelog Engineering Demos Security Articles Company About Careers WE\u2019RE HIRING Subscribe Omnivision Explo Transition"
+    }
+  },
+  "solutions": {
+    "url": "https://omni.co/solutions",
+    "content": {
+      "title": "Omni Analytics",
+      "meta_description": "",
+      "og_description": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Not Found"
+        },
+        {
+          "level": 2,
+          "text": "The page you are looking for does not appear to exist."
+        },
+        {
+          "level": 2,
+          "text": "Try Omni today"
+        }
+      ],
+      "hero_texts": [],
+      "ctas": [
+        {
+          "text": "Try for Free",
+          "href": "/demo"
+        },
+        {
+          "text": "Get a Demo",
+          "href": "/request-demo"
+        },
+        {
+          "text": "Engineering Demos",
+          "href": "https://docs.omni.co/demos"
+        },
+        {
+          "text": "Engineering Demos",
+          "href": "https://docs.omni.co/demos"
+        }
+      ],
+      "full_text": "Omni Analytics Not Found The page you are looking for does not appear to exist. Try Omni today Schedule a 1:1 meeting with our team to try Omni with your data. Try for Free Get a Demo \u00a9 2026 Omni Analytics . Privacy | Terms Product AI Business Intelligence Embedded Analytics Integrations Solutions Media & Advertising SaaS Financial Services Retail Learn Blog Documentation User Guides Community Changelog Engineering Demos Security Articles Customers Case Studies Customer Support Partners Partner Program Omni + Snowflake Omni + Databricks Compare Omni vs Tableau Omni vs Looker Omni vs Hex Omni vs Sigma Omni vs Power BI Omni vs ThoughtSpot Omni vs Metabase Company About Careers WE\u2019RE HIRING Subscribe Omnivision Explo Transition Product AI Business Intelligence Embedded Analytics Integrations Customers Case Studies Customer Support Partners Partner Program Omni + Snowflake Omni + Databricks Compare Omni vs Tableau Omni vs Looker Omni vs Hex Omni vs Sigma Omni vs Power BI Omni vs ThoughtSpot Omni vs Metabase Solutions Media & Advertising SaaS Financial Services Retail Learn Blog Documentation User Guides Community Changelog Engineering Demos Security Articles Company About Careers WE\u2019RE HIRING Subscribe Omnivision Explo Transition"
+    }
+  }
+}

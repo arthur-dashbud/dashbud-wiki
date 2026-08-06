@@ -1,0 +1,31 @@
+# zenlytic — Site Map
+_Base: https://www.zenlytic.com | Discovered: 2026-07-30T12:41:01 | 28 pages_
+
+- `/book-a-demo` — [sitemap] /book-a-demo
+- `/case-studies/` [NAV] — Case StudiesHow customers ship faster decisions with Zoë.
+- `/case-studies/` — [sitemap] /case-studies/
+- `/case-studies/ad-fontes-media` — [sitemap] /case-studies/ad-fontes-media
+- `/case-studies/jcrew` — [sitemap] /case-studies/jcrew
+- `/case-studies/stanley-black-decker` — [sitemap] /case-studies/stanley-black-decker
+- `/case-studies/verizon` — [sitemap] /case-studies/verizon
+- `/compare` — [sitemap] /compare
+- `/interview` — [sitemap] /interview
+- `/manifesto` — [sitemap] /manifesto
+- `/product` [NAV] — Product
+- `/product` — [sitemap] /product
+- `/roi-calculator` [NAV] — ROI CalculatorSee what slow analytics costs you, in under 3 minutes.
+- `/switching-to-zenlytic` [NAV] — Switching to Zenlytic
+- `/switching-to-zenlytic` — [sitemap] /switching-to-zenlytic
+- `/we-believe` [NAV] — We Believe
+- `/we-believe` — [sitemap] /we-believe
+- `/zenlytic-vs-dbt` — [sitemap] /zenlytic-vs-dbt
+- `/zenlytic-vs-fluent-hq` — [sitemap] /zenlytic-vs-fluent-hq
+- `/zenlytic-vs-getdot-ai` — [sitemap] /zenlytic-vs-getdot-ai
+- `/zenlytic-vs-lightdash` — [sitemap] /zenlytic-vs-lightdash
+- `/zenlytic-vs-looker` — [sitemap] /zenlytic-vs-looker
+- `/zenlytic-vs-power-bi` — [sitemap] /zenlytic-vs-power-bi
+- `/zenlytic-vs-snowflake` — [sitemap] /zenlytic-vs-snowflake
+- `/zenlytic-vs-tableau-agent` — [sitemap] /zenlytic-vs-tableau-agent
+- `/zenlytic-vs-textql` — [sitemap] /zenlytic-vs-textql
+- `/zenlytic-vs-thoughtspot` — [sitemap] /zenlytic-vs-thoughtspot
+- `/zenlytic-vs-wisdom` — [sitemap] /zenlytic-vs-wisdom
