@@ -11,21 +11,23 @@ Working document for MKT-55. Structure: universal convictions + who we're buildi
 
 ## Part 1: What We Believe
 
-### 1. The analytics problem is end-to-end
+### 1. Business data has come a long way, but access is still uneven
 
-Most businesses that struggle with analytics don't have a "last mile" problem. They have an everything problem. The data lives in multiple systems — SaaS platforms, databases, file exports — in different formats, with different conventions, often without anyone who knows how to bring it together. Before you can ask a question, you need to get the data out, clean it, and make it usable. That's the work that eats the hours, and most tools skip it entirely.
+Businesses and their people today have 10–100x more data than they did a generation ago, and some organizations have done remarkable things with it: clean shared resources, embedded analysts on every team, ML pipelines surfacing insights and feeding automated processes. It's an incredible story.
 
-### 2. You need a system, not just an agent
+But for many companies, the data landscape is still challenging and bottlenecked. Getting at the numbers you need means filing a ticket with the data team, getting special access from IT, or spending hours pulling exports and cleaning them up. The data lives across multiple systems in different formats with different conventions. Before anyone can do analysis, someone has to get the data out, make it usable, and keep it governed.
 
-An AI agent that can answer a question is useful. But it doesn't solve anything durable on its own. To move from one-off answers to reliable, shared analytics, you need a system: connected data sources, shared business rules, governed outputs that persist and compound over time. The managed self-service model — centralized data, federated analysis — has always been the right approach. AI makes it affordable for organizations that could never justify the data engineering it used to require.
+### 2. AI can help, but requires a system, not just an agent
+
+An AI agent can write you a script to pull from an API and answer a question or deliver a report. But reliable, shared analytics requires more: multiple data source connections, shared business rules, governed access. The free-for-all model that we all avoid for people doesn't work better with agents, but worse. Managed self-service — centralized data, federated analysis — works well, and AI makes it affordable for organizations that could never justify the costs it used to entail.
 
 ### 3. AI should be applied from the bottom up
 
-AI's role in analytics follows a natural hierarchy. First, encode data semantics and business rules — what the data means and how it relates. Second, apply that knowledge to answer business questions with accurate, sourced analysis. These two levels deliver immediate, verifiable impact. Higher levels — generating synthetic reports, planning analysis, participating in decisions — are real possibilities, but they require progressively more oversight and carry progressively more risk. You build from the foundation, not the roof.
+AI's role in analytics follows a hierarchy. First, encode data semantics and business rules. Second, apply that knowledge to answer questions with accurate, sourced analysis. These two levels deliver immediate, verifiable impact. Higher levels — synthetic reports, autonomous analysis, decision-making — are real possibilities, but each requires more oversight and carries more risk.
 
-### 4. Privacy is architecture, not policy
+### 4. Privacy and security must be encoded in architecture, not just policy
 
-If AI never touches your raw data, you don't need to trust it not to leak your data. This isn't a feature you add — it's a design decision that shapes everything else. Dashbud's AI works through a semantic layer: it knows the structure and meaning of your data, but it generates queries rather than reading rows. The privacy guarantee is structural, not a setting you toggle.
+If AI never touches your raw data, you don't need to trust it not to train on or leak your data. Agents should in the first instance serve as a translation layer turning business questions into correct queries based on metadata and business rules, not inspecting row-level data. Higher-level AI data-analysis roles may be valuable, but they are best not mixed in with your core data access infrastructure.
 
 ---
 
